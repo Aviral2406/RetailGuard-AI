@@ -1,0 +1,79 @@
+{
+  "gross_positive_sales_value": 20913891.47,
+  "net_transaction_value": 19231800.52,
+  "recorded_negative_adjustments": -1523414.81,
+  "total_valid_orders": 40077,
+  "order_definition": "Unique Invoice IDs with at least one PositivePurchaseFlag line",
+  "total_identified_customers": 5878,
+  "total_valid_products": 5278,
+  "average_order_value": 521.84,
+  "aov_definition": "Gross positive sales / unique positive-purchase invoices",
+  "repeat_customer_rate_pct": 72.39,
+  "repeat_definition": "Identified customers with Frequency >= 2 distinct purchase invoices",
+  "cancellation_rate_pct": 15.46,
+  "cancellation_rate_definition": "Unique C-prefix invoices / unique valid invoices",
+  "anonymous_share_of_gross_positive_sales_pct": 15.44,
+  "year_over_year": {
+    "period_a": "2009-12-01 to 2010-11-30",
+    "period_b": "2010-12-01 to 2011-11-30",
+    "net_a": 9129508.74,
+    "net_b": 9669572.71,
+    "net_change_pct": 5.92,
+    "gross_a": 9834131.64,
+    "gross_b": 10441951.49,
+    "gross_change_pct": 6.18,
+    "note": "Aligned 12-month windows; incomplete trailing December 2011 is not in period B."
+  },
+  "product_rank_cancellation_effect": {
+    "top20_abs_net_vs_gross_overlap": 19,
+    "mean_abs_rank_shift_among_top30_net": 1.43
+  },
+  "monthly_acquisition_first_observed": {
+    "note": "Counts customers by month of first purchase in this dataset. That is first observed purchase, not proof the customer is new to the business.",
+    "by_yearmonth": {
+      "2009-12": 955,
+      "2010-01": 383,
+      "2010-02": 374,
+      "2010-03": 443,
+      "2010-04": 294,
+      "2010-05": 254,
+      "2010-06": 270,
+      "2010-07": 186,
+      "2010-08": 162,
+      "2010-09": 243,
+      "2010-10": 377,
+      "2010-11": 325,
+      "2010-12": 76,
+      "2011-01": 71,
+      "2011-02": 124,
+      "2011-03": 179,
+      "2011-04": 106,
+      "2011-05": 111,
+      "2011-06": 108,
+      "2011-07": 102,
+      "2011-08": 106,
+      "2011-09": 189,
+      "2011-10": 221,
+      "2011-11": 191,
+      "2011-12": 28
+    }
+  },
+  "observations": [
+    "Gross positive sales are 20,913,891.47 vs net transaction value 19,231,800.52; the gap is recorded cancellations/adjustments plus other signed lines, not profit.",
+    "22.92% of positive-purchase lines have no Customer ID (15.44% of gross positive sales). Repeat-buying and RFM ignore those lines.",
+    "Among 5878 identified customers, 4255 (72.39%) have 2+ distinct purchase invoices.",
+    "Comparable windows 2009-12-01\u20132010-11-30 vs 2010-12-01\u20132011-11-30: net 9,129,508.74 \u2192 9,669,572.71 (5.92%). December 2011 after 30 Nov is excluded from YoY so both sides are 12 complete months.",
+    "Largest absolute net product move: 23084 (RABBIT NIGHT LIGHT) \u0394net=57,058.18; gross rank 2 vs net rank 1."
+  ],
+  "rfm": {
+    "reference_date": "2011-12-10",
+    "eligible_customers": 5878,
+    "chosen_k": 2,
+    "inertia": 8881.311860105285,
+    "silhouette": 0.41860077705894516,
+    "silhouette_sampling": null,
+    "naming_rule": "Compared to the median of cluster-level means: recent = recency_mean <= median; frequent = frequency_mean >= median; valuable = monetary_mean >= median. Champions = recent+frequent+valuable; Loyal = recent+frequent; Potential Loyalists = recent+valuable; Regular = recent; At-Risk = not recent but frequent+valuable; Inactive = not recent and not frequent; else Low-Frequency. Duplicate names get a suffix. Names describe this fit only \u2014 they are not a universal taxonomy.",
+    "model_path": "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\models\\rfm_kmeans.joblib",
+    "note": "K-Means is unsupervised; classification accuracy is not a valid metric."
+  }
+}

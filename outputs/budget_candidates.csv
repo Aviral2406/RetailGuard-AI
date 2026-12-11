@@ -1,0 +1,813 @@
+CustomerID,RFMSegment,Monetary,Frequency,AverageOrderValue,Recency,InactivityRatio,RiskScore,RiskCategory,EvidenceLevel,PriorityScore,PriorityRank,ContactCost,SelectedForCampaign,SelectionReason
+16754,Champions,67502.47,29,2327.671379310345,373,33.90909090909091,100.0,Critical,Moderate,98.22044334975371,1,15.0,True,"Selected (Rank 1/812 via priority_score): Critical (ratio=33.91, Monetary=£67,502.47, Evidence=Moderate)"
+12482,Champions,23691.4,29,816.944827586207,577,52.45454545454545,100.0,Critical,Limited,97.2229064039409,2,15.0,True,"Selected (Rank 2/812 via priority_score): Critical (ratio=52.45, Monetary=£23,691.40, Evidence=Limited)"
+13093,Champions,54943.65,55,998.9754545454546,276,25.09090909090909,100.0,Critical,Moderate,96.52093596059115,3,15.0,True,"Selected (Rank 3/812 via priority_score): Critical (ratio=25.09, Monetary=£54,943.65, Evidence=Moderate)"
+14063,Champions,22710.2,9,2523.355555555556,439,62.71428571428572,100.0,Critical,Limited,95.95135467980296,4,15.0,True,"Selected (Rank 4/812 via priority_score): Critical (ratio=62.71, Monetary=£22,710.20, Evidence=Limited)"
+12346,Champions,77556.46,12,6463.038333333334,326,19.176470588235293,100.0,Critical,Limited,94.15024630541872,5,15.0,True,"Selected (Rank 5/812 via priority_score): Critical (ratio=19.18, Monetary=£77,556.46, Evidence=Limited)"
+14160,Champions,8421.47,7,1203.0671428571427,611,42.13793103448276,100.0,Critical,Strong,92.59852216748769,6,15.0,True,"Selected (Rank 6/812 via priority_score): Critical (ratio=42.14, Monetary=£8,421.47, Evidence=Strong)"
+17850,Champions,56600.08,155,365.1618064516129,373,248.66666666666663,100.0,Critical,Limited,92.35221674876847,7,15.0,True,"Selected (Rank 7/812 via priority_score): Critical (ratio=248.67, Monetary=£56,600.08, Evidence=Limited)"
+15808,Champions,18133.3,21,863.4904761904761,307,14.61904761904762,100.0,Critical,Strong,92.00738916256157,8,15.0,True,"Selected (Rank 8/812 via priority_score): Critical (ratio=14.62, Monetary=£18,133.30, Evidence=Strong)"
+13206,Champions,8308.19,13,639.0915384615384,401,19.09523809523809,100.0,Critical,Moderate,90.7481527093596,9,15.0,True,"Selected (Rank 9/812 via priority_score): Critical (ratio=19.10, Monetary=£8,308.19, Evidence=Moderate)"
+15413,Inactive Customers,6798.72,5,1359.744,692,98.85714285714286,100.0,Critical,Moderate,89.92918719211822,10,15.0,True,"Selected (Rank 10/812 via priority_score): Critical (ratio=98.86, Monetary=£6,798.72, Evidence=Moderate)"
+14134,Champions,11123.35,15,741.5566666666667,383,14.185185185185183,100.0,Critical,Moderate,89.86145320197045,11,15.0,True,"Selected (Rank 11/812 via priority_score): Critical (ratio=14.19, Monetary=£11,123.35, Evidence=Moderate)"
+15369,Champions,6251.26,11,568.2963636363637,493,21.43478260869565,100.0,Critical,Moderate,89.65209359605912,12,15.0,True,"Selected (Rank 12/812 via priority_score): Critical (ratio=21.43, Monetary=£6,251.26, Evidence=Moderate)"
+13902,Champions,34095.26,5,6819.052000000001,633,23.88679245283019,100.0,Critical,Moderate,89.49199507389163,13,15.0,True,"Selected (Rank 13/812 via priority_score): Critical (ratio=23.89, Monetary=£34,095.26, Evidence=Moderate)"
+17448,Champions,14523.67,46,315.7319565217391,498,124.5,100.0,Critical,Limited,89.0024630541872,14,15.0,True,"Selected (Rank 14/812 via priority_score): Critical (ratio=124.50, Monetary=£14,523.67, Evidence=Limited)"
+17509,Champions,6083.64,8,760.455,58,19.33333333333333,100.0,Critical,Limited,88.8423645320197,15,15.0,True,"Selected (Rank 15/812 via priority_score): Critical (ratio=19.33, Monetary=£6,083.64, Evidence=Limited)"
+12755,Champions,9030.66,11,820.9690909090909,281,14.05,100.0,Critical,Limited,88.83312807881775,16,15.0,True,"Selected (Rank 16/812 via priority_score): Critical (ratio=14.05, Monetary=£9,030.66, Evidence=Limited)"
+15768,Champions,15308.89,34,450.2614705882353,116,16.571428571428573,100.0,Critical,Limited,88.80541871921183,17,15.0,True,"Selected (Rank 17/812 via priority_score): Critical (ratio=16.57, Monetary=£15,308.89, Evidence=Limited)"
+17230,Champions,9388.49,18,521.5827777777778,265,13.25,100.0,Critical,Limited,87.4045566502463,18,15.0,True,"Selected (Rank 18/812 via priority_score): Critical (ratio=13.25, Monetary=£9,388.49, Evidence=Limited)"
+14025,Champions,4057.9,8,507.2375,465,31.0,100.0,Critical,Moderate,87.3399014778325,19,15.0,True,"Selected (Rank 19/812 via priority_score): Critical (ratio=31.00, Monetary=£4,057.90, Evidence=Moderate)"
+13715,Champions,8425.69,17,495.6288235294118,282,14.1,100.0,Critical,Moderate,87.26293103448275,20,15.0,True,"Selected (Rank 20/812 via priority_score): Critical (ratio=14.10, Monetary=£8,425.69, Evidence=Moderate)"
+14685,Champions,4536.64,8,567.08,577,15.594594594594597,100.0,Critical,Moderate,84.91995073891626,21,15.0,True,"Selected (Rank 21/812 via priority_score): Critical (ratio=15.59, Monetary=£4,536.64, Evidence=Moderate)"
+15538,Inactive Customers,3358.4,6,559.7333333333332,538,29.88888888888889,100.0,Critical,Moderate,84.91379310344827,22,15.0,True,"Selected (Rank 22/812 via priority_score): Critical (ratio=29.89, Monetary=£3,358.40, Evidence=Moderate)"
+15633,Champions,4335.96,13,333.5353846153846,510,30.90909090909091,100.0,Critical,Moderate,84.87992610837438,23,15.0,True,"Selected (Rank 23/812 via priority_score): Critical (ratio=30.91, Monetary=£4,335.96, Evidence=Moderate)"
+13564,Champions,17035.02,37,460.405945945946,145,9.666666666666666,100.0,Critical,Limited,84.16871921182268,24,15.0,True,"Selected (Rank 24/812 via priority_score): Critical (ratio=9.67, Monetary=£17,035.02, Evidence=Limited)"
+15332,Champions,6553.74,6,1092.29,367,11.838709677419354,100.0,Critical,Limited,83.86083743842364,25,15.0,True,"Selected (Rank 25/812 via priority_score): Critical (ratio=11.84, Monetary=£6,553.74, Evidence=Limited)"
+13802,Champions,26259.11,19,1382.0584210526315,139,6.619047619047619,100.0,Critical,Moderate,83.38054187192118,26,15.0,True,"Selected (Rank 26/812 via priority_score): Critical (ratio=6.62, Monetary=£26,259.11, Evidence=Moderate)"
+15100,Champions,2894.7,7,413.5285714285714,334,47.71428571428572,100.0,Critical,Limited,83.26970443349755,27,15.0,True,"Selected (Rank 27/812 via priority_score): Critical (ratio=47.71, Monetary=£2,894.70, Evidence=Limited)"
+13446,Champions,3881.89,11,352.8990909090909,431,22.102564102564106,100.0,Critical,Moderate,83.23583743842364,28,15.0,True,"Selected (Rank 28/812 via priority_score): Critical (ratio=22.10, Monetary=£3,881.89, Evidence=Moderate)"
+13044,Champions,4848.05,11,440.7318181818182,292,12.425531914893616,100.0,Critical,Limited,82.28756157635469,29,15.0,True,"Selected (Rank 29/812 via priority_score): Critical (ratio=12.43, Monetary=£4,848.05, Evidence=Limited)"
+18260,Champions,9947.26,23,432.4895652173913,173,9.105263157894736,100.0,Critical,Limited,81.66871921182266,30,15.0,True,"Selected (Rank 30/812 via priority_score): Critical (ratio=9.11, Monetary=£9,947.26, Evidence=Limited)"
+13935,Inactive Customers,6116.92,3,2038.9733333333331,597,21.321428571428573,100.0,Critical,Limited,81.36083743842364,31,15.0,True,"Selected (Rank 31/812 via priority_score): Critical (ratio=21.32, Monetary=£6,116.92, Evidence=Limited)"
+12967,Champions,4306.92,3,1435.64,359,28.72,100.0,Critical,Limited,81.2807881773399,32,15.0,True,"Selected (Rank 32/812 via priority_score): Critical (ratio=28.72, Monetary=£4,306.92, Evidence=Limited)"
+13819,Champions,2642.35,6,440.39166666666665,302,30.2,100.0,Critical,Limited,81.1268472906404,33,15.0,True,"Selected (Rank 33/812 via priority_score): Critical (ratio=30.20, Monetary=£2,642.35, Evidence=Limited)"
+14648,Champions,4466.65,15,297.77666666666664,417,19.857142857142858,100.0,Critical,Moderate,81.01293103448278,34,15.0,True,"Selected (Rank 34/812 via priority_score): Critical (ratio=19.86, Monetary=£4,466.65, Evidence=Moderate)"
+17307,Champions,3999.89,11,363.6263636363637,396,14.142857142857142,100.0,Critical,Moderate,80.86514778325125,35,15.0,True,"Selected (Rank 35/812 via priority_score): Critical (ratio=14.14, Monetary=£3,999.89, Evidence=Moderate)"
+16812,Inactive Customers,2392.0,4,598.0,361,120.33333333333331,100.0,Critical,Limited,80.79741379310344,36,15.0,True,"Selected (Rank 36/812 via priority_score): Critical (ratio=120.33, Monetary=£2,392.00, Evidence=Limited)"
+14249,Champions,5400.461,12,450.0384166666667,411,9.785714285714286,100.0,Critical,Moderate,80.62192118226602,37,15.0,True,"Selected (Rank 37/812 via priority_score): Critical (ratio=9.79, Monetary=£5,400.46, Evidence=Moderate)"
+13786,Champions,3358.39,6,559.7316666666667,368,13.62962962962963,100.0,Critical,Limited,80.20320197044335,38,15.0,True,"Selected (Rank 38/812 via priority_score): Critical (ratio=13.63, Monetary=£3,358.39, Evidence=Limited)"
+16125,Champions,4581.7,14,327.2642857142857,368,13.62962962962963,100.0,Critical,Moderate,80.14778325123154,39,15.0,True,"Selected (Rank 39/812 via priority_score): Critical (ratio=13.63, Monetary=£4,581.70, Evidence=Moderate)"
+16858,Champions,4668.28,10,466.828,369,9.972972972972974,100.0,Critical,Moderate,79.82758620689656,40,15.0,True,"Selected (Rank 40/812 via priority_score): Critical (ratio=9.97, Monetary=£4,668.28, Evidence=Moderate)"
+12980,Champions,16245.78,21,773.6085714285715,158,5.745454545454545,100.0,Critical,Moderate,79.64285714285714,41,15.0,True,"Selected (Rank 41/812 via priority_score): Critical (ratio=5.75, Monetary=£16,245.78, Evidence=Moderate)"
+16029,Champions,122035.14,107,1140.5153271028037,39,4.875,100.0,Critical,Moderate,79.03325123152709,42,15.0,True,"Selected (Rank 42/812 via priority_score): Critical (ratio=4.88, Monetary=£122,035.14, Evidence=Moderate)"
+13734,Champions,6695.6900000000005,4,1673.9225,509,10.829787234042554,100.0,Critical,Limited,79.00554187192118,43,15.0,True,"Selected (Rank 43/812 via priority_score): Critical (ratio=10.83, Monetary=£6,695.69, Evidence=Limited)"
+16467,Champions,2869.16,7,409.88,509,16.419354838709676,100.0,Critical,Moderate,78.81773399014779,44,15.0,True,"Selected (Rank 44/812 via priority_score): Critical (ratio=16.42, Monetary=£2,869.16, Evidence=Moderate)"
+14081,Champions,5291.09,10,529.109,303,8.18918918918919,100.0,Critical,Moderate,78.6576354679803,45,15.0,True,"Selected (Rank 45/812 via priority_score): Critical (ratio=8.19, Monetary=£5,291.09, Evidence=Moderate)"
+16553,Champions,16584.01,33,502.54575757575753,164,6.074074074074074,100.0,Critical,Moderate,78.62684729064038,46,15.0,True,"Selected (Rank 46/812 via priority_score): Critical (ratio=6.07, Monetary=£16,584.01, Evidence=Moderate)"
+17113,Inactive Customers,2305.59,6,384.265,575,26.13636363636364,100.0,Critical,Moderate,78.58374384236454,47,15.0,True,"Selected (Rank 47/812 via priority_score): Critical (ratio=26.14, Monetary=£2,305.59, Evidence=Moderate)"
+18051,Inactive Customers,2282.28,7,326.04,635,40.96774193548387,100.0,Critical,Strong,78.56527093596061,48,15.0,True,"Selected (Rank 48/812 via priority_score): Critical (ratio=40.97, Monetary=£2,282.28, Evidence=Strong)"
+16335,Inactive Customers,2753.52,7,393.36,552,15.771428571428572,100.0,Critical,Strong,78.09729064039409,49,15.0,True,"Selected (Rank 49/812 via priority_score): Critical (ratio=15.77, Monetary=£2,753.52, Evidence=Strong)"
+15222,Champions,3550.91,11,322.81,319,13.869565217391305,100.0,Critical,Limited,77.89716748768473,50,15.0,True,"Selected (Rank 50/812 via priority_score): Critical (ratio=13.87, Monetary=£3,550.91, Evidence=Limited)"
+16499,Champions,2578.34,8,322.2925,361,21.235294117647054,100.0,Critical,Moderate,77.78940886699507,51,15.0,True,"Selected (Rank 51/812 via priority_score): Critical (ratio=21.24, Monetary=£2,578.34, Evidence=Moderate)"
+17406,Champions,4889.05,13,376.0807692307693,334,9.150684931506849,100.0,Critical,Moderate,77.78017241379311,52,15.0,True,"Selected (Rank 52/812 via priority_score): Critical (ratio=9.15, Monetary=£4,889.05, Evidence=Moderate)"
+15379,Champions,4877.84,8,609.73,170,7.727272727272727,100.0,Critical,Moderate,77.75246305418719,53,15.0,True,"Selected (Rank 53/812 via priority_score): Critical (ratio=7.73, Monetary=£4,877.84, Evidence=Moderate)"
+15649,Champions,2170.35,4,542.5875,337,28.08333333333333,100.0,Critical,Moderate,77.7185960591133,54,15.0,True,"Selected (Rank 54/812 via priority_score): Critical (ratio=28.08, Monetary=£2,170.35, Evidence=Moderate)"
+12457,Champions,2995.91,8,374.48875,67,13.4,100.0,Critical,Limited,77.56773399014779,55,15.0,True,"Selected (Rank 55/812 via priority_score): Critical (ratio=13.40, Monetary=£2,995.91, Evidence=Limited)"
+18231,Champions,6854.17,28,244.7917857142857,193,14.846153846153848,100.0,Critical,Limited,77.49692118226602,56,15.0,True,"Selected (Rank 56/812 via priority_score): Critical (ratio=14.85, Monetary=£6,854.17, Evidence=Limited)"
+17504,Champions,9490.17,18,527.2316666666667,207,5.914285714285715,100.0,Critical,Moderate,77.42918719211823,57,15.0,True,"Selected (Rank 57/812 via priority_score): Critical (ratio=5.91, Monetary=£9,490.17, Evidence=Moderate)"
+17732,Champions,2470.39,8,308.79875,373,22.60606060606061,100.0,Critical,Strong,77.10591133004925,58,15.0,True,"Selected (Rank 58/812 via priority_score): Critical (ratio=22.61, Monetary=£2,470.39, Evidence=Strong)"
+16745,Champions,7180.7,17,422.3941176470588,87,6.96,100.0,Critical,Strong,76.99815270935962,59,15.0,True,"Selected (Rank 59/812 via priority_score): Critical (ratio=6.96, Monetary=£7,180.70, Evidence=Strong)"
+17032,Champions,2984.32,8,373.04,548,12.043956043956044,100.0,Critical,Moderate,76.64408866995073,60,15.0,True,"Selected (Rank 60/812 via priority_score): Critical (ratio=12.04, Monetary=£2,984.32, Evidence=Moderate)"
+13542,Champions,3959.49,17,232.91117647058823,377,19.84210526315789,100.0,Critical,Moderate,76.59790640394088,61,15.0,True,"Selected (Rank 61/812 via priority_score): Critical (ratio=19.84, Monetary=£3,959.49, Evidence=Moderate)"
+13952,Champions,12823.521,14,915.9657857142856,218,4.898876404494382,100.0,Critical,Moderate,76.43472906403942,62,15.0,True,"Selected (Rank 62/812 via priority_score): Critical (ratio=4.90, Monetary=£12,823.52, Evidence=Moderate)"
+13214,Champions,3264.23,7,466.3185714285714,418,10.072289156626503,100.0,Critical,Strong,76.36083743842366,63,15.0,True,"Selected (Rank 63/812 via priority_score): Critical (ratio=10.07, Monetary=£3,264.23, Evidence=Strong)"
+13031,Champions,3292.84,5,658.568,408,9.714285714285714,100.0,Critical,Moderate,75.91440886699507,64,15.0,True,"Selected (Rank 64/812 via priority_score): Critical (ratio=9.71, Monetary=£3,292.84, Evidence=Moderate)"
+18073,Champions,3859.82,12,321.6516666666667,115,10.454545454545457,100.0,Critical,Moderate,75.87438423645321,65,15.0,True,"Selected (Rank 65/812 via priority_score): Critical (ratio=10.45, Monetary=£3,859.82, Evidence=Moderate)"
+12835,Champions,5996.83,41,146.2641463414634,428,57.06666666666667,100.0,Critical,Moderate,75.76354679802955,66,15.0,True,"Selected (Rank 66/812 via priority_score): Critical (ratio=57.07, Monetary=£5,996.83, Evidence=Moderate)"
+16065,Champions,2359.27,8,294.90875,366,22.875,100.0,Critical,Strong,75.70812807881774,67,15.0,True,"Selected (Rank 67/812 via priority_score): Critical (ratio=22.88, Monetary=£2,359.27, Evidence=Strong)"
+18214,Inactive Customers,1780.34,4,445.085,531,106.2,100.0,Critical,Moderate,75.64963054187193,68,15.0,True,"Selected (Rank 68/812 via priority_score): Critical (ratio=106.20, Monetary=£1,780.34, Evidence=Moderate)"
+16919,Champions,5108.01,24,212.83375,157,17.444444444444443,100.0,Critical,Limited,75.44950738916256,69,15.0,True,"Selected (Rank 69/812 via priority_score): Critical (ratio=17.44, Monetary=£5,108.01, Evidence=Limited)"
+16736,Inactive Customers,2956.56,5,591.312,506,10.22222222222222,100.0,Critical,Limited,75.17549261083745,70,15.0,True,"Selected (Rank 70/812 via priority_score): Critical (ratio=10.22, Monetary=£2,956.56, Evidence=Limited)"
+16032,Inactive Customers,1965.72,6,327.62,457,26.88235294117647,100.0,Critical,Moderate,75.16625615763547,71,15.0,True,"Selected (Rank 71/812 via priority_score): Critical (ratio=26.88, Monetary=£1,965.72, Evidence=Moderate)"
+15939,Champions,9060.39,16,566.274375,90,5.142857142857143,100.0,Critical,Moderate,75.1262315270936,72,15.0,True,"Selected (Rank 72/812 via priority_score): Critical (ratio=5.14, Monetary=£9,060.39, Evidence=Moderate)"
+16546,Champions,5606.47,5,1121.294,291,6.928571428571429,100.0,Critical,Moderate,74.87992610837438,73,15.0,True,"Selected (Rank 73/812 via priority_score): Critical (ratio=6.93, Monetary=£5,606.47, Evidence=Moderate)"
+13027,Champions,17239.2,19,907.3263157894736,114,4.1454545454545455,100.0,Critical,Moderate,74.77216748768474,74,15.0,True,"Selected (Rank 74/812 via priority_score): Critical (ratio=4.15, Monetary=£17,239.20, Evidence=Moderate)"
+13659,Champions,4884.68,12,407.0566666666667,206,6.983050847457627,100.0,Critical,Moderate,74.77216748768473,75,15.0,True,"Selected (Rank 75/812 via priority_score): Critical (ratio=6.98, Monetary=£4,884.68, Evidence=Moderate)"
+16290,Inactive Customers,1957.7,4,489.425,465,22.142857142857142,100.0,Critical,Moderate,74.65825123152709,76,15.0,True,"Selected (Rank 76/812 via priority_score): Critical (ratio=22.14, Monetary=£1,957.70, Evidence=Moderate)"
+13615,Champions,6272.53,8,784.06625,319,5.5,100.0,Critical,Moderate,74.5935960591133,77,15.0,True,"Selected (Rank 77/812 via priority_score): Critical (ratio=5.50, Monetary=£6,272.53, Evidence=Moderate)"
+16636,Champions,3802.04,4,950.51,439,9.145833333333334,100.0,Critical,Moderate,74.43041871921183,78,15.0,True,"Selected (Rank 78/812 via priority_score): Critical (ratio=9.15, Monetary=£3,802.04, Evidence=Moderate)"
+16180,Champions,16249.87,13,1249.99,101,4.122448979591836,100.0,Critical,Limited,74.4057881773399,79,15.0,True,"Selected (Rank 79/812 via priority_score): Critical (ratio=4.12, Monetary=£16,249.87, Evidence=Limited)"
+14828,Champions,9839.46,13,756.8815384615385,197,4.5813953488372094,100.0,Critical,Strong,74.36268472906404,80,15.0,True,"Selected (Rank 80/812 via priority_score): Critical (ratio=4.58, Monetary=£9,839.46, Evidence=Strong)"
+18258,Inactive Customers,2059.67,6,343.27833333333336,465,17.547169811320753,100.0,Critical,Moderate,73.86699507389163,81,15.0,True,"Selected (Rank 81/812 via priority_score): Critical (ratio=17.55, Monetary=£2,059.67, Evidence=Moderate)"
+14634,Inactive Customers,2124.46,4,531.115,438,15.642857142857142,100.0,Critical,Moderate,73.86391625615764,82,15.0,True,"Selected (Rank 82/812 via priority_score): Critical (ratio=15.64, Monetary=£2,124.46, Evidence=Moderate)"
+12978,Champions,2502.82,5,500.564,386,11.028571428571428,100.0,Critical,Limited,73.80849753694581,83,15.0,True,"Selected (Rank 83/812 via priority_score): Critical (ratio=11.03, Monetary=£2,502.82, Evidence=Limited)"
+14364,Champions,3717.35,8,464.66875,109,7.266666666666667,100.0,Critical,Moderate,73.74384236453203,84,15.0,True,"Selected (Rank 84/812 via priority_score): Critical (ratio=7.27, Monetary=£3,717.35, Evidence=Moderate)"
+14740,Champions,4161.06,11,378.27818181818185,198,7.071428571428571,100.0,Critical,Moderate,73.31588669950739,85,15.0,True,"Selected (Rank 85/812 via priority_score): Critical (ratio=7.07, Monetary=£4,161.06, Evidence=Moderate)"
+17085,Champions,7847.67,28,280.2739285714286,124,8.0,100.0,Critical,Limited,73.15578817733991,86,15.0,True,"Selected (Rank 86/812 via priority_score): Critical (ratio=8.00, Monetary=£7,847.67, Evidence=Limited)"
+17444,Champions,2940.04,3,980.0133333333332,148,11.84,100.0,Critical,Limited,73.13423645320198,87,15.0,True,"Selected (Rank 87/812 via priority_score): Critical (ratio=11.84, Monetary=£2,940.04, Evidence=Limited)"
+16351,Champions,3330.03,13,256.1561538461538,333,12.333333333333334,100.0,Critical,Moderate,72.9094827586207,88,15.0,True,"Selected (Rank 88/812 via priority_score): Critical (ratio=12.33, Monetary=£3,330.03, Evidence=Moderate)"
+15523,Champions,17259.19,16,1078.699375,85,3.695652173913044,92.3913043478261,Critical,Limited,72.73091133004925,89,15.0,True,"Selected (Rank 89/812 via priority_score): Critical (ratio=3.70, Monetary=£17,259.19, Evidence=Limited)"
+15476,Inactive Customers,2209.98,4,552.495,381,12.290322580645162,100.0,Critical,Limited,72.58312807881774,90,15.0,True,"Selected (Rank 90/812 via priority_score): Critical (ratio=12.29, Monetary=£2,209.98, Evidence=Limited)"
+17723,Champions,3378.4000000000005,7,482.6285714285715,128,7.111111111111111,100.0,Critical,Limited,72.50615763546799,91,15.0,True,"Selected (Rank 91/812 via priority_score): Critical (ratio=7.11, Monetary=£3,378.40, Evidence=Limited)"
+17241,Champions,2736.64,12,228.0533333333333,386,18.38095238095238,100.0,Critical,Moderate,72.44458128078819,92,15.0,True,"Selected (Rank 92/812 via priority_score): Critical (ratio=18.38, Monetary=£2,736.64, Evidence=Moderate)"
+16718,Champions,3612.13,5,722.426,370,7.047619047619048,100.0,Critical,Moderate,72.37992610837438,93,15.0,True,"Selected (Rank 93/812 via priority_score): Critical (ratio=7.05, Monetary=£3,612.13, Evidence=Moderate)"
+15638,Champions,2265.2,6,377.5333333333333,379,11.313432835820896,100.0,Critical,Limited,72.3706896551724,94,15.0,True,"Selected (Rank 94/812 via priority_score): Critical (ratio=11.31, Monetary=£2,265.20, Evidence=Limited)"
+16331,Champions,2037.7,6,339.6166666666667,433,14.433333333333334,100.0,Critical,Limited,72.30911330049261,95,15.0,True,"Selected (Rank 95/812 via priority_score): Critical (ratio=14.43, Monetary=£2,037.70, Evidence=Limited)"
+13407,Inactive Customers,2244.7,3,748.2333333333332,579,13.951807228915662,100.0,Critical,Limited,71.96428571428571,96,15.0,True,"Selected (Rank 96/812 via priority_score): Critical (ratio=13.95, Monetary=£2,244.70, Evidence=Limited)"
+17138,Champions,4417.27,7,631.0385714285715,276,5.575757575757576,100.0,Critical,Moderate,71.89039408866996,97,15.0,True,"Selected (Rank 97/812 via priority_score): Critical (ratio=5.58, Monetary=£4,417.27, Evidence=Moderate)"
+12377,Champions,3426.32,4,856.58,316,8.102564102564102,100.0,Critical,Limited,71.85036945812809,98,15.0,True,"Selected (Rank 98/812 via priority_score): Critical (ratio=8.10, Monetary=£3,426.32, Evidence=Limited)"
+16067,Inactive Customers,3269.11,3,1089.7033333333334,563,9.964601769911503,100.0,Critical,Limited,71.82266009852218,99,15.0,True,"Selected (Rank 99/812 via priority_score): Critical (ratio=9.96, Monetary=£3,269.11, Evidence=Limited)"
+12872,Champions,3662.49,12,305.20750000000004,327,8.605263157894736,100.0,Critical,Strong,71.81650246305419,100,15.0,True,"Selected (Rank 100/812 via priority_score): Critical (ratio=8.61, Monetary=£3,662.49, Evidence=Strong)"
+14590,Champions,2993.37,20,149.6685,425,30.357142857142858,100.0,Critical,Moderate,71.69950738916258,101,15.0,True,"Selected (Rank 101/812 via priority_score): Critical (ratio=30.36, Monetary=£2,993.37, Evidence=Moderate)"
+15629,Inactive Customers,2240.9,4,560.225,451,11.0,100.0,Critical,Limited,71.59174876847291,102,15.0,True,"Selected (Rank 102/812 via priority_score): Critical (ratio=11.00, Monetary=£2,240.90, Evidence=Limited)"
+14496,Champions,2668.23,7,381.1757142857143,312,8.914285714285715,100.0,Critical,Limited,71.52093596059113,103,15.0,True,"Selected (Rank 103/812 via priority_score): Critical (ratio=8.91, Monetary=£2,668.23, Evidence=Limited)"
+14492,Champions,1921.91,7,274.55857142857144,431,21.02439024390244,100.0,Critical,Moderate,71.42241379310346,104,15.0,True,"Selected (Rank 104/812 via priority_score): Critical (ratio=21.02, Monetary=£1,921.91, Evidence=Moderate)"
+15581,Champions,7752.74,38,204.0194736842105,121,10.083333333333334,100.0,Critical,Limited,71.39778325123154,105,15.0,True,"Selected (Rank 105/812 via priority_score): Critical (ratio=10.08, Monetary=£7,752.74, Evidence=Limited)"
+15972,Inactive Customers,1769.33,5,353.866,457,17.576923076923077,100.0,Critical,Moderate,71.38854679802955,106,15.0,True,"Selected (Rank 106/812 via priority_score): Critical (ratio=17.58, Monetary=£1,769.33, Evidence=Moderate)"
+18087,Champions,14761.52,17,868.3247058823529,99,3.5357142857142856,88.39285714285714,Critical,Limited,71.37007389162562,107,15.0,True,"Selected (Rank 107/812 via priority_score): Critical (ratio=3.54, Monetary=£14,761.52, Evidence=Limited)"
+18251,Champions,26278.86,9,2919.873333333333,88,3.6666666666666665,91.66666666666666,Critical,Limited,71.32697044334975,108,15.0,True,"Selected (Rank 108/812 via priority_score): Critical (ratio=3.67, Monetary=£26,278.86, Evidence=Limited)"
+17508,Champions,4579.23,8,572.40375,281,5.203703703703703,100.0,Critical,Strong,71.2192118226601,109,15.0,True,"Selected (Rank 109/812 via priority_score): Critical (ratio=5.20, Monetary=£4,579.23, Evidence=Strong)"
+12982,Champions,2744.81,8,343.10125,243,8.678571428571429,100.0,Critical,Moderate,70.87438423645321,110,15.0,True,"Selected (Rank 110/812 via priority_score): Critical (ratio=8.68, Monetary=£2,744.81, Evidence=Moderate)"
+18008,Champions,19759.08,23,859.0904347826087,71,3.380952380952381,84.52380952380952,Critical,Limited,70.86822660098522,111,15.0,True,"Selected (Rank 111/812 via priority_score): Critical (ratio=3.38, Monetary=£19,759.08, Evidence=Limited)"
+12802,Champions,2416.42,7,345.2028571428572,187,9.58974358974359,100.0,Critical,Limited,70.76354679802955,112,15.0,True,"Selected (Rank 112/812 via priority_score): Critical (ratio=9.59, Monetary=£2,416.42, Evidence=Limited)"
+12725,Champions,2694.56,4,673.64,372,8.651162790697674,100.0,Critical,Limited,70.61268472906403,113,15.0,True,"Selected (Rank 113/812 via priority_score): Critical (ratio=8.65, Monetary=£2,694.56, Evidence=Limited)"
+12986,Champions,2729.84,10,272.98400000000004,429,11.142857142857142,100.0,Critical,Moderate,70.56034482758622,114,15.0,True,"Selected (Rank 114/812 via priority_score): Critical (ratio=11.14, Monetary=£2,729.84, Evidence=Moderate)"
+13963,Champions,3011.87,17,177.16882352941175,309,17.65714285714286,100.0,Critical,Strong,70.42179802955665,115,15.0,True,"Selected (Rank 115/812 via priority_score): Critical (ratio=17.66, Monetary=£3,011.87, Evidence=Strong)"
+12454,Champions,16679.78,5,3335.956,57,4.56,100.0,Critical,Limited,70.24322660098522,116,15.0,True,"Selected (Rank 116/812 via priority_score): Critical (ratio=4.56, Monetary=£16,679.78, Evidence=Limited)"
+12549,Inactive Customers,1575.68,6,262.61333333333334,576,67.76470588235294,100.0,Critical,Limited,70.22783251231527,117,15.0,True,"Selected (Rank 117/812 via priority_score): Critical (ratio=67.76, Monetary=£1,575.68, Evidence=Limited)"
+12975,Champions,2100.09,6,350.01500000000004,437,10.658536585365852,100.0,Critical,Limited,70.0307881773399,118,15.0,True,"Selected (Rank 118/812 via priority_score): Critical (ratio=10.66, Monetary=£2,100.09, Evidence=Limited)"
+15015,Champions,2354.97,13,181.15153846153845,502,22.818181818181817,100.0,Critical,Strong,70.02770935960591,119,15.0,True,"Selected (Rank 119/812 via priority_score): Critical (ratio=22.82, Monetary=£2,354.97, Evidence=Strong)"
+14465,Champions,3925.85,11,356.8954545454545,247,6.024390243902439,100.0,Critical,Moderate,69.95997536945812,120,15.0,True,"Selected (Rank 120/812 via priority_score): Critical (ratio=6.02, Monetary=£3,925.85, Evidence=Moderate)"
+15260,Champions,9188.23,25,367.5292,101,4.590909090909091,100.0,Critical,Moderate,69.88300492610837,121,15.0,True,"Selected (Rank 121/812 via priority_score): Critical (ratio=4.59, Monetary=£9,188.23, Evidence=Moderate)"
+15235,Champions,2937.81,16,183.613125,218,16.76923076923077,100.0,Critical,Moderate,69.85529556650248,122,15.0,True,"Selected (Rank 122/812 via priority_score): Critical (ratio=16.77, Monetary=£2,937.81, Evidence=Moderate)"
+14016,Champions,11403.41,11,1036.6736363636364,162,3.4468085106382977,86.17021276595744,Critical,Strong,69.64593596059113,123,15.0,True,"Selected (Rank 123/812 via priority_score): Critical (ratio=3.45, Monetary=£11,403.41, Evidence=Strong)"
+14770,Champions,3637.64,8,454.705,233,5.682926829268292,100.0,Critical,Moderate,69.59359605911331,124,15.0,True,"Selected (Rank 124/812 via priority_score): Critical (ratio=5.68, Monetary=£3,637.64, Evidence=Moderate)"
+15281,Champions,8543.57,16,533.973125,59,3.806451612903226,95.16129032258064,Critical,Moderate,69.56588669950739,125,15.0,True,"Selected (Rank 125/812 via priority_score): Critical (ratio=3.81, Monetary=£8,543.57, Evidence=Moderate)"
+12623,Champions,3747.84,7,535.4057142857143,277,5.378640776699029,100.0,Critical,Moderate,69.52586206896552,126,15.0,True,"Selected (Rank 126/812 via priority_score): Critical (ratio=5.38, Monetary=£3,747.84, Evidence=Moderate)"
+17145,Inactive Customers,3120.91,4,780.2275,513,7.027397260273973,100.0,Critical,Limited,69.46120689655172,127,15.0,True,"Selected (Rank 127/812 via priority_score): Critical (ratio=7.03, Monetary=£3,120.91, Evidence=Limited)"
+16631,Inactive Customers,1892.52,7,270.36,482,17.214285714285715,100.0,Critical,Strong,69.36576354679804,128,15.0,True,"Selected (Rank 128/812 via priority_score): Critical (ratio=17.21, Monetary=£1,892.52, Evidence=Strong)"
+13958,Champions,4709.2300000000005,8,588.6537500000001,380,4.444444444444445,100.0,Critical,Moderate,69.20566502463055,129,15.0,True,"Selected (Rank 129/812 via priority_score): Critical (ratio=4.44, Monetary=£4,709.23, Evidence=Moderate)"
+15911,Inactive Customers,1700.24,8,212.53,624,33.729729729729726,100.0,Critical,Moderate,69.17487684729065,130,15.0,True,"Selected (Rank 130/812 via priority_score): Critical (ratio=33.73, Monetary=£1,700.24, Evidence=Moderate)"
+16197,Champions,2016.71,9,224.07888888888888,470,18.8,100.0,Critical,Limited,69.17179802955665,131,15.0,True,"Selected (Rank 131/812 via priority_score): Critical (ratio=18.80, Monetary=£2,016.71, Evidence=Limited)"
+15221,Inactive Customers,2465.4500000000003,4,616.3625000000001,367,8.340909090909092,100.0,Critical,Moderate,69.14716748768474,132,15.0,True,"Selected (Rank 132/812 via priority_score): Critical (ratio=8.34, Monetary=£2,465.45, Evidence=Moderate)"
+14532,Champions,3845.78,11,349.61636363636364,237,5.851851851851852,100.0,Critical,Strong,69.13485221674877,133,15.0,True,"Selected (Rank 133/812 via priority_score): Critical (ratio=5.85, Monetary=£3,845.78, Evidence=Strong)"
+13554,Champions,1629.35,7,232.7642857142857,381,31.75,100.0,Critical,Strong,69.08251231527093,134,15.0,True,"Selected (Rank 134/812 via priority_score): Critical (ratio=31.75, Monetary=£1,629.35, Evidence=Strong)"
+13693,Champions,2011.82,9,223.5355555555556,375,18.75,100.0,Critical,Limited,69.01169950738917,135,15.0,True,"Selected (Rank 135/812 via priority_score): Critical (ratio=18.75, Monetary=£2,011.82, Evidence=Limited)"
+13152,Champions,2146.38,7,306.6257142857143,418,10.717948717948715,100.0,Critical,Strong,68.93472906403943,136,15.0,True,"Selected (Rank 136/812 via priority_score): Critical (ratio=10.72, Monetary=£2,146.38, Evidence=Strong)"
+16883,Champions,2374.09,19,124.9521052631579,188,31.33333333333333,100.0,Critical,Limited,68.7807881773399,137,15.0,True,"Selected (Rank 137/812 via priority_score): Critical (ratio=31.33, Monetary=£2,374.09, Evidence=Limited)"
+14399,Champions,2108.21,8,263.52625,395,13.166666666666666,100.0,Critical,Moderate,68.76231527093596,138,15.0,True,"Selected (Rank 138/812 via priority_score): Critical (ratio=13.17, Monetary=£2,108.21, Evidence=Moderate)"
+12932,Inactive Customers,1698.56,8,212.32,540,30.0,100.0,Critical,Moderate,68.62068965517241,139,15.0,True,"Selected (Rank 139/812 via priority_score): Critical (ratio=30.00, Monetary=£1,698.56, Evidence=Moderate)"
+14414,Champions,2399.33,8,299.91625,92,9.2,100.0,Critical,Limited,68.2573891625616,140,15.0,True,"Selected (Rank 140/812 via priority_score): Critical (ratio=9.20, Monetary=£2,399.33, Evidence=Limited)"
+14680,Champions,57369.38,58,989.1272413793102,26,2.888888888888889,72.22222222222221,At Risk,Moderate,68.13423645320196,141,15.0,True,"Selected (Rank 141/812 via priority_score): At Risk (ratio=2.89, Monetary=£57,369.38, Evidence=Moderate)"
+17465,Champions,2542.79,7,363.2557142857143,426,7.1,100.0,Critical,Strong,67.99261083743843,142,15.0,True,"Selected (Rank 142/812 via priority_score): Critical (ratio=7.10, Monetary=£2,542.79, Evidence=Strong)"
+13082,Champions,7335.75,21,349.32142857142856,127,4.379310344827586,100.0,Critical,Moderate,67.89408866995073,143,15.0,True,"Selected (Rank 143/812 via priority_score): Critical (ratio=4.38, Monetary=£7,335.75, Evidence=Moderate)"
+13920,Inactive Customers,1774.68,4,443.67,432,11.36842105263158,100.0,Critical,Moderate,67.87869458128078,144,15.0,True,"Selected (Rank 144/812 via priority_score): Critical (ratio=11.37, Monetary=£1,774.68, Evidence=Moderate)"
+16296,Inactive Customers,1313.67,4,328.4175,627,29.857142857142858,100.0,Critical,Moderate,67.86022167487687,145,15.0,True,"Selected (Rank 145/812 via priority_score): Critical (ratio=29.86, Monetary=£1,313.67, Evidence=Moderate)"
+12806,Inactive Customers,2878.96,4,719.74,436,6.8125,100.0,Critical,Moderate,67.86022167487684,146,15.0,True,"Selected (Rank 146/812 via priority_score): Critical (ratio=6.81, Monetary=£2,878.96, Evidence=Moderate)"
+17897,Champions,2510.56,9,278.9511111111111,173,9.105263157894736,100.0,Critical,Limited,67.69396551724138,147,15.0,True,"Selected (Rank 147/812 via priority_score): Critical (ratio=9.11, Monetary=£2,510.56, Evidence=Limited)"
+14625,Champions,4497.88,11,408.89818181818185,197,4.5813953488372094,100.0,Critical,Moderate,67.3121921182266,148,15.0,True,"Selected (Rank 148/812 via priority_score): Critical (ratio=4.58, Monetary=£4,497.88, Evidence=Moderate)"
+17646,Champions,4149.79,12,345.81583333333333,220,5.116279069767442,100.0,Critical,Strong,67.14901477832514,149,15.0,True,"Selected (Rank 149/812 via priority_score): Critical (ratio=5.12, Monetary=£4,149.79, Evidence=Strong)"
+13162,Champions,9275.49,16,579.718125,123,3.236842105263158,80.92105263157895,Critical,Moderate,66.88731527093597,150,15.0,True,"Selected (Rank 150/812 via priority_score): Critical (ratio=3.24, Monetary=£9,275.49, Evidence=Moderate)"
+14045,Champions,11313.03,16,707.0643749999999,110,3.055555555555556,76.38888888888889,Critical,Limited,66.76416256157636,151,15.0,True,"Selected (Rank 151/812 via priority_score): Critical (ratio=3.06, Monetary=£11,313.03, Evidence=Limited)"
+16010,Champions,1694.86,11,154.0781818181818,246,35.142857142857146,100.0,Critical,Limited,66.58559113300493,152,15.0,True,"Selected (Rank 152/812 via priority_score): Critical (ratio=35.14, Monetary=£1,694.86, Evidence=Limited)"
+16550,Champions,9368.24,18,520.4577777777778,109,3.303030303030303,82.57575757575758,Critical,Moderate,66.560960591133,153,15.0,True,"Selected (Rank 153/812 via priority_score): Critical (ratio=3.30, Monetary=£9,368.24, Evidence=Moderate)"
+13059,Champions,2291.77,10,229.177,250,10.869565217391305,100.0,Critical,Limited,66.33620689655173,154,15.0,True,"Selected (Rank 154/812 via priority_score): Critical (ratio=10.87, Monetary=£2,291.77, Evidence=Limited)"
+14156,Champions,313759.82,156,2011.2808974358973,10,2.5,62.5,At Risk,Limited,66.28694581280789,155,15.0,True,"Selected (Rank 155/812 via priority_score): At Risk (ratio=2.50, Monetary=£313,759.82, Evidence=Limited)"
+15032,Champions,13780.65,8,1722.58125,257,3.0963855421686746,77.40963855421687,Critical,Moderate,66.20689655172414,156,15.0,True,"Selected (Rank 156/812 via priority_score): Critical (ratio=3.10, Monetary=£13,780.65, Evidence=Moderate)"
+12643,Champions,8304.82,12,692.0683333333333,129,3.1463414634146343,78.65853658536585,Critical,Moderate,66.1576354679803,157,15.0,True,"Selected (Rank 157/812 via priority_score): Critical (ratio=3.15, Monetary=£8,304.82, Evidence=Moderate)"
+17061,Champions,5232.2300000000005,11,475.6572727272728,74,3.7948717948717943,94.87179487179486,Critical,Moderate,66.01293103448276,158,15.0,True,"Selected (Rank 158/812 via priority_score): Critical (ratio=3.79, Monetary=£5,232.23, Evidence=Moderate)"
+17610,Inactive Customers,1511.94,5,302.38800000000003,541,14.62162162162162,100.0,Critical,Moderate,65.76662561576354,159,15.0,True,"Selected (Rank 159/812 via priority_score): Critical (ratio=14.62, Monetary=£1,511.94, Evidence=Moderate)"
+16729,Champions,7205.33,21,343.1109523809524,39,3.9,97.5,Critical,Strong,65.72660098522167,160,15.0,True,"Selected (Rank 160/812 via priority_score): Critical (ratio=3.90, Monetary=£7,205.33, Evidence=Strong)"
+15607,Champions,1708.97,9,189.8855555555556,337,19.257142857142856,100.0,Critical,Limited,65.6865763546798,161,15.0,True,"Selected (Rank 161/812 via priority_score): Critical (ratio=19.26, Monetary=£1,708.97, Evidence=Limited)"
+16725,Champions,1810.41,14,129.315,303,25.25,100.0,Critical,Limited,65.49261083743843,162,15.0,True,"Selected (Rank 162/812 via priority_score): Critical (ratio=25.25, Monetary=£1,810.41, Evidence=Limited)"
+15817,Inactive Customers,2766.4,3,922.1333333333332,421,6.845528455284553,100.0,Critical,Limited,65.49261083743842,163,15.0,True,"Selected (Rank 163/812 via priority_score): Critical (ratio=6.85, Monetary=£2,766.40, Evidence=Limited)"
+12754,Champions,3010.74,3,1003.58,236,6.465753424657534,100.0,Critical,Limited,65.49261083743842,164,15.0,True,"Selected (Rank 164/812 via priority_score): Critical (ratio=6.47, Monetary=£3,010.74, Evidence=Limited)"
+13874,Champions,2049.15,7,292.7357142857143,359,9.08860759493671,100.0,Critical,Moderate,65.48645320197045,165,15.0,True,"Selected (Rank 165/812 via priority_score): Critical (ratio=9.09, Monetary=£2,049.15, Evidence=Moderate)"
+14952,Champions,17629.35,32,550.9171875,60,2.926829268292683,73.17073170731707,At Risk,Moderate,65.48029556650246,166,15.0,True,"Selected (Rank 166/812 via priority_score): At Risk (ratio=2.93, Monetary=£17,629.35, Evidence=Moderate)"
+15347,Inactive Customers,1363.6,4,340.9,367,16.681818181818183,100.0,Critical,Moderate,65.38485221674877,167,15.0,True,"Selected (Rank 167/812 via priority_score): Critical (ratio=16.68, Monetary=£1,363.60, Evidence=Moderate)"
+17204,Champions,5504.6900000000005,9,611.6322222222223,176,3.41747572815534,85.43689320388349,Critical,Moderate,65.25554187192118,168,15.0,True,"Selected (Rank 168/812 via priority_score): Critical (ratio=3.42, Monetary=£5,504.69, Evidence=Moderate)"
+18009,Champions,2144.23,8,268.02875,236,9.254901960784316,100.0,Critical,Limited,65.24630541871922,169,15.0,True,"Selected (Rank 169/812 via priority_score): Critical (ratio=9.25, Monetary=£2,144.23, Evidence=Limited)"
+17851,Inactive Customers,1552.35,6,258.725,423,16.26923076923077,100.0,Critical,Limited,65.11083743842364,170,15.0,True,"Selected (Rank 170/812 via priority_score): Critical (ratio=16.27, Monetary=£1,552.35, Evidence=Limited)"
+16004,Inactive Customers,2146.39,5,429.278,475,6.884057971014493,100.0,Critical,Moderate,64.89224137931035,171,15.0,True,"Selected (Rank 171/812 via priority_score): Critical (ratio=6.88, Monetary=£2,146.39, Evidence=Moderate)"
+17146,Champions,5852.64,13,450.20307692307694,106,3.4754098360655736,86.88524590163934,Critical,Moderate,64.73830049261085,172,15.0,True,"Selected (Rank 172/812 via priority_score): Critical (ratio=3.48, Monetary=£5,852.64, Evidence=Moderate)"
+15013,Champions,1610.82,10,161.082,488,23.23809523809524,100.0,Critical,Strong,64.68596059113301,173,15.0,True,"Selected (Rank 173/812 via priority_score): Critical (ratio=23.24, Monetary=£1,610.82, Evidence=Strong)"
+13478,Inactive Customers,2215.78,5,443.15600000000006,470,6.527777777777778,100.0,Critical,Moderate,64.67672413793105,174,15.0,True,"Selected (Rank 174/812 via priority_score): Critical (ratio=6.53, Monetary=£2,215.78, Evidence=Moderate)"
+16087,Inactive Customers,1739.92,5,347.98400000000004,390,8.96551724137931,100.0,Critical,Limited,64.39963054187191,175,15.0,True,"Selected (Rank 175/812 via priority_score): Critical (ratio=8.97, Monetary=£1,739.92, Evidence=Limited)"
+15377,Inactive Customers,1211.75,4,302.9375,383,23.21212121212121,100.0,Critical,Limited,64.27647783251233,176,15.0,True,"Selected (Rank 176/812 via priority_score): Critical (ratio=23.21, Monetary=£1,211.75, Evidence=Limited)"
+14461,Champions,6676.91,13,513.6084615384615,149,3.1702127659574466,79.25531914893617,Critical,Moderate,64.20258620689656,177,15.0,True,"Selected (Rank 177/812 via priority_score): Critical (ratio=3.17, Monetary=£6,676.91, Evidence=Moderate)"
+16692,Champions,1914.7,4,478.675,257,7.787878787878788,100.0,Critical,Moderate,64.18411330049261,178,15.0,True,"Selected (Rank 178/812 via priority_score): Critical (ratio=7.79, Monetary=£1,914.70, Evidence=Moderate)"
+16422,Champions,63589.07,109,583.3859633027523,18,2.571428571428572,64.28571428571429,At Risk,Moderate,64.17487684729065,179,15.0,True,"Selected (Rank 179/812 via priority_score): At Risk (ratio=2.57, Monetary=£63,589.07, Evidence=Moderate)"
+18093,Champions,4452.71,8,556.58875,94,3.4814814814814814,87.03703703703704,Critical,Moderate,63.860837438423644,180,15.0,True,"Selected (Rank 180/812 via priority_score): Critical (ratio=3.48, Monetary=£4,452.71, Evidence=Moderate)"
+15372,Champions,6017.06,8,752.1325,138,3.136363636363636,78.4090909090909,Critical,Limited,63.70689655172414,181,15.0,True,"Selected (Rank 181/812 via priority_score): Critical (ratio=3.14, Monetary=£6,017.06, Evidence=Limited)"
+17589,Champions,13837.94,18,768.7744444444445,61,2.5416666666666665,63.54166666666666,At Risk,Moderate,63.623768472906406,182,15.0,True,"Selected (Rank 182/812 via priority_score): At Risk (ratio=2.54, Monetary=£13,837.94, Evidence=Moderate)"
+13440,Inactive Customers,1295.25,7,185.03571428571428,424,30.285714285714285,100.0,Critical,Limited,63.51600985221676,183,15.0,True,"Selected (Rank 183/812 via priority_score): Critical (ratio=30.29, Monetary=£1,295.25, Evidence=Limited)"
+14988,Champions,2038.65,7,291.2357142857143,212,7.851851851851852,100.0,Critical,Limited,63.485221674876854,184,15.0,True,"Selected (Rank 184/812 via priority_score): Critical (ratio=7.85, Monetary=£2,038.65, Evidence=Limited)"
+17409,Champions,7793.51,10,779.351,185,2.890625,72.265625,At Risk,Moderate,63.47290640394089,185,15.0,True,"Selected (Rank 185/812 via priority_score): At Risk (ratio=2.89, Monetary=£7,793.51, Evidence=Moderate)"
+17829,Champions,4756.74,5,951.348,299,3.6463414634146334,91.15853658536584,Critical,Moderate,63.383620689655174,186,15.0,True,"Selected (Rank 186/812 via priority_score): Critical (ratio=3.65, Monetary=£4,756.74, Evidence=Moderate)"
+17997,Champions,1962.46,8,245.3075,75,9.375,100.0,Critical,Moderate,63.269704433497544,187,15.0,True,"Selected (Rank 187/812 via priority_score): Critical (ratio=9.38, Monetary=£1,962.46, Evidence=Moderate)"
+13052,Champions,3119.33,7,445.6185714285714,213,4.346938775510204,100.0,Critical,Moderate,63.21428571428572,188,15.0,True,"Selected (Rank 188/812 via priority_score): Critical (ratio=4.35, Monetary=£3,119.33, Evidence=Moderate)"
+15291,Champions,13846.56,40,346.164,26,3.25,81.25,Critical,Limited,63.13423645320198,189,15.0,True,"Selected (Rank 189/812 via priority_score): Critical (ratio=3.25, Monetary=£13,846.56, Evidence=Limited)"
+13357,Champions,3805.51,5,761.102,258,3.850746268656717,96.26865671641792,Critical,Moderate,63.08805418719212,190,15.0,True,"Selected (Rank 190/812 via priority_score): Critical (ratio=3.85, Monetary=£3,805.51, Evidence=Moderate)"
+13485,Champions,3019.2200000000003,11,274.4745454545455,234,5.85,100.0,Critical,Moderate,63.05110837438425,191,15.0,True,"Selected (Rank 191/812 via priority_score): Critical (ratio=5.85, Monetary=£3,019.22, Evidence=Moderate)"
+13360,Inactive Customers,1553.65,4,388.4125,432,9.391304347826088,100.0,Critical,Limited,63.014162561576356,192,15.0,True,"Selected (Rank 192/812 via priority_score): Critical (ratio=9.39, Monetary=£1,553.65, Evidence=Limited)"
+14407,Champions,2157.73,6,359.62166666666667,108,6.0,100.0,Critical,Moderate,62.98029556650246,193,15.0,True,"Selected (Rank 193/812 via priority_score): Critical (ratio=6.00, Monetary=£2,157.73, Evidence=Moderate)"
+14573,Champions,2565.12,13,197.31692307692308,180,8.571428571428571,100.0,Critical,Limited,62.93411330049261,194,15.0,True,"Selected (Rank 194/812 via priority_score): Critical (ratio=8.57, Monetary=£2,565.12, Evidence=Limited)"
+15614,Inactive Customers,3147.36,4,786.84,438,4.634920634920635,100.0,Critical,Limited,62.87253694581282,195,15.0,True,"Selected (Rank 195/812 via priority_score): Critical (ratio=4.63, Monetary=£3,147.36, Evidence=Limited)"
+17539,Inactive Customers,1176.84,4,294.21,618,22.071428571428573,100.0,Critical,Moderate,62.84174876847292,196,15.0,True,"Selected (Rank 196/812 via priority_score): Critical (ratio=22.07, Monetary=£1,176.84, Evidence=Moderate)"
+16529,Champions,1986.8,4,496.7,191,6.586206896551724,100.0,Critical,Limited,62.80480295566503,197,15.0,True,"Selected (Rank 197/812 via priority_score): Critical (ratio=6.59, Monetary=£1,986.80, Evidence=Limited)"
+15002,Champions,4769.7300000000005,9,529.97,116,3.267605633802817,81.69014084507043,Critical,Moderate,62.786330049261096,198,15.0,True,"Selected (Rank 198/812 via priority_score): Critical (ratio=3.27, Monetary=£4,769.73, Evidence=Moderate)"
+15173,Champions,1494.6,7,213.5142857142857,381,14.37735849056604,100.0,Critical,Moderate,62.70320197044336,199,15.0,True,"Selected (Rank 199/812 via priority_score): Critical (ratio=14.38, Monetary=£1,494.60, Evidence=Moderate)"
+14918,Champions,5955.81,9,661.7566666666667,116,2.9743589743589745,74.35897435897436,At Risk,Limited,62.67549261083744,200,15.0,True,"Selected (Rank 200/812 via priority_score): At Risk (ratio=2.97, Monetary=£5,955.81, Evidence=Limited)"
+13506,Champions,1639.2,5,327.84000000000003,317,8.929577464788732,100.0,Critical,Moderate,62.66317733990148,201,15.0,True,"Selected (Rank 201/812 via priority_score): Critical (ratio=8.93, Monetary=£1,639.20, Evidence=Moderate)"
+16176,Inactive Customers,2052.69,4,513.1725,422,6.205882352941177,100.0,Critical,Moderate,62.60775862068966,202,15.0,True,"Selected (Rank 202/812 via priority_score): Critical (ratio=6.21, Monetary=£2,052.69, Evidence=Moderate)"
+12765,Inactive Customers,1404.58,6,234.09666666666664,473,15.258064516129032,100.0,Critical,Strong,62.499999999999986,203,15.0,True,"Selected (Rank 203/812 via priority_score): Critical (ratio=15.26, Monetary=£1,404.58, Evidence=Strong)"
+16926,Inactive Customers,1399.86,5,279.97200000000004,372,12.827586206896552,100.0,Critical,Moderate,62.48460591133005,204,15.0,True,"Selected (Rank 204/812 via priority_score): Critical (ratio=12.83, Monetary=£1,399.86, Evidence=Moderate)"
+18095,Champions,2303.09,5,460.61800000000005,313,5.396551724137931,100.0,Critical,Moderate,62.33682266009852,205,15.0,True,"Selected (Rank 205/812 via priority_score): Critical (ratio=5.40, Monetary=£2,303.09, Evidence=Moderate)"
+17969,Champions,2354.29,20,117.7145,167,11.928571428571429,100.0,Critical,Limited,62.25369458128078,206,15.0,True,"Selected (Rank 206/812 via priority_score): Critical (ratio=11.93, Monetary=£2,354.29, Evidence=Limited)"
+18226,Champions,11878.88,26,456.88,45,2.8125,70.3125,At Risk,Moderate,62.087438423645324,207,15.0,True,"Selected (Rank 207/812 via priority_score): At Risk (ratio=2.81, Monetary=£11,878.88, Evidence=Moderate)"
+15590,Inactive Customers,1496.6,5,299.32,383,10.63888888888889,100.0,Critical,Limited,62.08435960591133,208,15.0,True,"Selected (Rank 208/812 via priority_score): Critical (ratio=10.64, Monetary=£1,496.60, Evidence=Limited)"
+16510,Champions,2025.6,6,337.6,373,6.322033898305085,100.0,Critical,Moderate,62.03817733990148,209,15.0,True,"Selected (Rank 209/812 via priority_score): Critical (ratio=6.32, Monetary=£2,025.60, Evidence=Moderate)"
+13762,Champions,2472.48,5,494.496,219,4.921348314606742,100.0,Critical,Limited,61.89963054187192,210,15.0,True,"Selected (Rank 210/812 via priority_score): Critical (ratio=4.92, Monetary=£2,472.48, Evidence=Limited)"
+16314,Inactive Customers,1491.4,3,497.1333333333334,390,9.397590361445785,100.0,Critical,Limited,61.84113300492611,211,15.0,True,"Selected (Rank 211/812 via priority_score): Critical (ratio=9.40, Monetary=£1,491.40, Evidence=Limited)"
+12843,Champions,6583.36,30,219.4453333333333,66,5.076923076923077,100.0,Critical,Limited,61.74568965517242,212,15.0,True,"Selected (Rank 212/812 via priority_score): Critical (ratio=5.08, Monetary=£6,583.36, Evidence=Limited)"
+14186,Inactive Customers,1550.63,5,310.12600000000003,428,9.204301075268818,100.0,Critical,Moderate,61.73337438423645,213,15.0,True,"Selected (Rank 213/812 via priority_score): Critical (ratio=9.20, Monetary=£1,550.63, Evidence=Moderate)"
+13291,Champions,3270.79,11,297.3445454545454,156,4.875,100.0,Critical,Limited,61.63485221674878,214,15.0,True,"Selected (Rank 214/812 via priority_score): Critical (ratio=4.88, Monetary=£3,270.79, Evidence=Limited)"
+13239,Champions,1594.69,5,318.938,262,8.733333333333333,100.0,Critical,Limited,61.616379310344826,215,15.0,True,"Selected (Rank 215/812 via priority_score): Critical (ratio=8.73, Monetary=£1,594.69, Evidence=Limited)"
+17894,Champions,2411.35,18,133.96388888888887,72,10.285714285714286,100.0,Critical,Limited,61.53633004926109,216,15.0,True,"Selected (Rank 216/812 via priority_score): Critical (ratio=10.29, Monetary=£2,411.35, Evidence=Limited)"
+16336,Champions,3517.69,4,879.4225,421,3.990521327014218,99.76303317535546,Critical,Limited,61.38854679802955,217,15.0,True,"Selected (Rank 217/812 via priority_score): Critical (ratio=3.99, Monetary=£3,517.69, Evidence=Limited)"
+17021,Inactive Customers,1182.22,6,197.03666666666663,443,24.61111111111111,100.0,Critical,Moderate,61.293103448275865,218,15.0,True,"Selected (Rank 218/812 via priority_score): Critical (ratio=24.61, Monetary=£1,182.22, Evidence=Moderate)"
+17028,Inactive Customers,1593.83,3,531.2766666666666,582,8.314285714285715,100.0,Critical,Limited,61.27463054187192,219,15.0,True,"Selected (Rank 219/812 via priority_score): Critical (ratio=8.31, Monetary=£1,593.83, Evidence=Limited)"
+15248,Inactive Customers,1893.93,3,631.3100000000001,412,6.699186991869919,100.0,Critical,Limited,61.20689655172414,220,15.0,True,"Selected (Rank 220/812 via priority_score): Critical (ratio=6.70, Monetary=£1,893.93, Evidence=Limited)"
+18085,Inactive Customers,1645.75,4,411.4375,331,7.6976744186046515,100.0,Critical,Limited,61.19766009852218,221,15.0,True,"Selected (Rank 221/812 via priority_score): Critical (ratio=7.70, Monetary=£1,645.75, Evidence=Limited)"
+16456,Champions,6788.34,13,522.1800000000001,100,2.7777777777777777,69.44444444444444,At Risk,Moderate,61.025246305418726,222,15.0,True,"Selected (Rank 222/812 via priority_score): At Risk (ratio=2.78, Monetary=£6,788.34, Evidence=Moderate)"
+15141,Inactive Customers,1388.47,7,198.35285714285715,458,14.3125,100.0,Critical,Moderate,61.0036945812808,223,15.0,True,"Selected (Rank 223/812 via priority_score): Critical (ratio=14.31, Monetary=£1,388.47, Evidence=Moderate)"
+13042,Inactive Customers,1488.59,3,496.19666666666666,599,8.940298507462687,100.0,Critical,Limited,60.8435960591133,224,15.0,True,"Selected (Rank 224/812 via priority_score): Critical (ratio=8.94, Monetary=£1,488.59, Evidence=Limited)"
+13641,Inactive Customers,1016.47,5,203.294,641,58.27272727272727,100.0,Critical,Limited,60.52032019704433,225,15.0,True,"Selected (Rank 225/812 via priority_score): Critical (ratio=58.27, Monetary=£1,016.47, Evidence=Limited)"
+14225,Inactive Customers,2031.07,4,507.7675,435,5.576923076923077,100.0,Critical,Moderate,60.44642857142858,226,15.0,True,"Selected (Rank 226/812 via priority_score): Critical (ratio=5.58, Monetary=£2,031.07, Evidence=Moderate)"
+12510,Champions,5178.02,9,575.3355555555556,143,2.86,71.5,At Risk,Moderate,60.44642857142857,227,15.0,True,"Selected (Rank 227/812 via priority_score): At Risk (ratio=2.86, Monetary=£5,178.02, Evidence=Moderate)"
+14210,Champions,5861.52,16,366.345,106,3.072463768115942,76.81159420289855,Critical,Moderate,60.36022167487685,228,15.0,True,"Selected (Rank 228/812 via priority_score): Critical (ratio=3.07, Monetary=£5,861.52, Evidence=Moderate)"
+14867,Champions,2952.06,16,184.50375,186,6.888888888888889,100.0,Critical,Limited,60.181650246305416,229,15.0,True,"Selected (Rank 229/812 via priority_score): Critical (ratio=6.89, Monetary=£2,952.06, Evidence=Limited)"
+16202,Champions,2501.99,9,277.9988888888889,361,5.428571428571429,100.0,Critical,Moderate,60.095443349753694,230,15.0,True,"Selected (Rank 230/812 via priority_score): Critical (ratio=5.43, Monetary=£2,501.99, Evidence=Moderate)"
+14469,Inactive Customers,2093.46,4,523.365,417,5.346153846153846,100.0,Critical,Moderate,60.08312807881774,231,15.0,True,"Selected (Rank 231/812 via priority_score): Critical (ratio=5.35, Monetary=£2,093.46, Evidence=Moderate)"
+14344,Champions,3333.7000000000003,20,166.685,128,6.7368421052631575,100.0,Critical,Moderate,60.00000000000001,232,15.0,True,"Selected (Rank 232/812 via priority_score): Critical (ratio=6.74, Monetary=£3,333.70, Evidence=Moderate)"
+16320,Champions,5628.99,6,938.165,173,2.8833333333333333,72.08333333333333,At Risk,Moderate,59.96921182266009,233,15.0,True,"Selected (Rank 233/812 via priority_score): At Risk (ratio=2.88, Monetary=£5,628.99, Evidence=Moderate)"
+16170,Champions,6869.0,20,343.45,51,3.0,75.0,Critical,Limited,59.73522167487684,234,15.0,True,"Selected (Rank 234/812 via priority_score): Critical (ratio=3.00, Monetary=£6,869.00, Evidence=Limited)"
+13039,Inactive Customers,1010.73,4,252.6825,585,27.857142857142858,100.0,Critical,Limited,59.732142857142854,235,15.0,True,"Selected (Rank 235/812 via priority_score): Critical (ratio=27.86, Monetary=£1,010.73, Evidence=Limited)"
+12868,Champions,2247.06,8,280.8825,186,5.636363636363637,100.0,Critical,Moderate,59.67980295566502,236,15.0,True,"Selected (Rank 236/812 via priority_score): Critical (ratio=5.64, Monetary=£2,247.06, Evidence=Moderate)"
+16083,Champions,2351.42,4,587.855,101,4.590909090909091,100.0,Critical,Limited,59.664408866995075,237,15.0,True,"Selected (Rank 237/812 via priority_score): Critical (ratio=4.59, Monetary=£2,351.42, Evidence=Limited)"
+18168,Champions,3698.8,16,231.175,177,5.057142857142857,100.0,Critical,Strong,59.65825123152708,238,15.0,True,"Selected (Rank 238/812 via priority_score): Critical (ratio=5.06, Monetary=£3,698.80, Evidence=Strong)"
+13665,Inactive Customers,1711.66,3,570.5533333333333,387,6.559322033898305,100.0,Critical,Limited,59.649014778325125,239,15.0,True,"Selected (Rank 239/812 via priority_score): Critical (ratio=6.56, Monetary=£1,711.66, Evidence=Limited)"
+15353,Champions,3106.12,7,443.7314285714286,255,3.591549295774648,89.7887323943662,Critical,Moderate,59.59975369458128,240,15.0,True,"Selected (Rank 240/812 via priority_score): Critical (ratio=3.59, Monetary=£3,106.12, Evidence=Moderate)"
+16019,Champions,17329.16,27,641.8207407407407,47,2.186046511627907,54.65116279069767,At Risk,Moderate,59.58435960591133,241,15.0,True,"Selected (Rank 241/812 via priority_score): At Risk (ratio=2.19, Monetary=£17,329.16, Evidence=Moderate)"
+13201,Inactive Customers,1233.06,4,308.265,503,11.177777777777775,100.0,Critical,Moderate,59.448891625615765,242,15.0,True,"Selected (Rank 242/812 via priority_score): Critical (ratio=11.18, Monetary=£1,233.06, Evidence=Moderate)"
+18178,Champions,6103.74,11,554.8854545454545,129,2.5544554455445545,63.86138613861386,At Risk,Strong,59.411945812807886,243,15.0,True,"Selected (Rank 243/812 via priority_score): At Risk (ratio=2.55, Monetary=£6,103.74, Evidence=Strong)"
+14130,Inactive Customers,1858.77,4,464.6925,320,5.714285714285714,100.0,Critical,Limited,59.21490147783251,244,15.0,True,"Selected (Rank 244/812 via priority_score): Critical (ratio=5.71, Monetary=£1,858.77, Evidence=Limited)"
+15874,Champions,11284.76,21,537.3695238095238,64,2.2857142857142856,57.14285714285714,At Risk,Moderate,59.10098522167488,245,15.0,True,"Selected (Rank 245/812 via priority_score): At Risk (ratio=2.29, Monetary=£11,284.76, Evidence=Moderate)"
+13631,Champions,3070.42,11,279.1290909090909,100,4.444444444444445,100.0,Critical,Moderate,59.017857142857146,246,15.0,True,"Selected (Rank 246/812 via priority_score): Critical (ratio=4.44, Monetary=£3,070.42, Evidence=Moderate)"
+14154,Champions,6460.7,8,807.5875,240,2.4742268041237114,61.855670103092784,At Risk,Moderate,58.922413793103445,247,15.0,True,"Selected (Rank 247/812 via priority_score): At Risk (ratio=2.47, Monetary=£6,460.70, Evidence=Moderate)"
+13783,Inactive Customers,1542.09,4,385.5225,488,6.971428571428572,100.0,Critical,Moderate,58.83312807881773,248,15.0,True,"Selected (Rank 248/812 via priority_score): Critical (ratio=6.97, Monetary=£1,542.09, Evidence=Moderate)"
+12605,Inactive Customers,1232.95,4,308.2375,377,10.771428571428572,100.0,Critical,Moderate,58.80233990147784,249,15.0,True,"Selected (Rank 249/812 via priority_score): Critical (ratio=10.77, Monetary=£1,232.95, Evidence=Moderate)"
+14439,Champions,9443.04,5,1888.608,320,2.6666666666666665,66.66666666666666,At Risk,Moderate,58.70381773399015,250,15.0,True,"Selected (Rank 250/812 via priority_score): At Risk (ratio=2.67, Monetary=£9,443.04, Evidence=Moderate)"
+15491,Champions,3100.09,6,516.6816666666667,96,3.4285714285714284,85.71428571428571,Critical,Moderate,58.68226600985223,251,15.0,True,"Selected (Rank 251/812 via priority_score): Critical (ratio=3.43, Monetary=£3,100.09, Evidence=Moderate)"
+16129,Inactive Customers,1396.05,3,465.35,408,8.16,100.0,Critical,Limited,58.57142857142858,252,15.0,True,"Selected (Rank 252/812 via priority_score): Critical (ratio=8.16, Monetary=£1,396.05, Evidence=Limited)"
+14068,Inactive Customers,1516.72,4,379.18,321,6.978260869565218,100.0,Critical,Limited,58.54987684729064,253,15.0,True,"Selected (Rank 253/812 via priority_score): Critical (ratio=6.98, Monetary=£1,516.72, Evidence=Limited)"
+17597,Champions,3484.09,5,696.818,214,3.267175572519084,81.67938931297711,Critical,Moderate,58.51908866995073,254,15.0,True,"Selected (Rank 254/812 via priority_score): Critical (ratio=3.27, Monetary=£3,484.09, Evidence=Moderate)"
+15586,Inactive Customers,1139.1,3,379.7,593,10.98148148148148,100.0,Critical,Limited,58.50369458128078,255,15.0,True,"Selected (Rank 255/812 via priority_score): Critical (ratio=10.98, Monetary=£1,139.10, Evidence=Limited)"
+14431,Champions,2614.2,4,653.55,303,3.935064935064935,98.37662337662336,Critical,Moderate,58.439039408866996,256,15.0,True,"Selected (Rank 256/812 via priority_score): Critical (ratio=3.94, Monetary=£2,614.20, Evidence=Moderate)"
+16105,Champions,2386.19,5,477.238,249,4.081967213114754,100.0,Critical,Moderate,58.414408866995075,257,15.0,True,"Selected (Rank 257/812 via priority_score): Critical (ratio=4.08, Monetary=£2,386.19, Evidence=Moderate)"
+15789,Champions,1962.01,6,327.00166666666667,359,5.358208955223881,100.0,Critical,Moderate,58.36822660098522,258,15.0,True,"Selected (Rank 258/812 via priority_score): Critical (ratio=5.36, Monetary=£1,962.01, Evidence=Moderate)"
+15122,Champions,4487.27,11,407.9336363636364,115,2.948717948717949,73.71794871794873,At Risk,Moderate,58.266625615763544,259,15.0,True,"Selected (Rank 259/812 via priority_score): At Risk (ratio=2.95, Monetary=£4,487.27, Evidence=Moderate)"
+17719,Champions,5396.04,15,359.736,38,2.923076923076923,73.07692307692307,At Risk,Moderate,58.248152709359616,260,15.0,True,"Selected (Rank 260/812 via priority_score): At Risk (ratio=2.92, Monetary=£5,396.04, Evidence=Moderate)"
+13649,Champions,1651.48,6,275.24666666666667,257,7.138888888888889,100.0,Critical,Moderate,58.24507389162562,261,15.0,True,"Selected (Rank 261/812 via priority_score): Critical (ratio=7.14, Monetary=£1,651.48, Evidence=Moderate)"
+15326,Champions,1700.52,5,340.104,334,5.964285714285714,100.0,Critical,Limited,58.235837438423644,262,15.0,True,"Selected (Rank 262/812 via priority_score): Critical (ratio=5.96, Monetary=£1,700.52, Evidence=Limited)"
+17525,Inactive Customers,1161.9,3,387.3,360,10.434782608695652,100.0,Critical,Limited,58.214285714285715,263,15.0,True,"Selected (Rank 263/812 via priority_score): Critical (ratio=10.43, Monetary=£1,161.90, Evidence=Limited)"
+17457,Champions,5984.81,14,427.4864285714285,127,2.645833333333333,66.14583333333334,At Risk,Strong,58.03571428571429,264,15.0,True,"Selected (Rank 264/812 via priority_score): At Risk (ratio=2.65, Monetary=£5,984.81, Evidence=Strong)"
+17714,Inactive Customers,1410.18,5,282.036,321,8.56,100.0,Critical,Moderate,57.866379310344826,265,15.0,True,"Selected (Rank 265/812 via priority_score): Critical (ratio=8.56, Monetary=£1,410.18, Evidence=Moderate)"
+17770,Champions,1143.27,5,228.654,199,14.214285714285714,100.0,Critical,Limited,57.85098522167487,266,15.0,True,"Selected (Rank 266/812 via priority_score): Critical (ratio=14.21, Monetary=£1,143.27, Evidence=Limited)"
+15410,Champions,4685.72,10,468.572,85,2.7419354838709675,68.54838709677419,At Risk,Limited,57.79556650246306,267,15.0,True,"Selected (Rank 267/812 via priority_score): At Risk (ratio=2.74, Monetary=£4,685.72, Evidence=Limited)"
+13202,Champions,1580.3,7,225.75714285714284,395,8.58695652173913,100.0,Critical,Strong,57.74014778325123,268,15.0,True,"Selected (Rank 268/812 via priority_score): Critical (ratio=8.59, Monetary=£1,580.30, Evidence=Strong)"
+12739,Champions,2726.73,4,681.6825,79,3.761904761904762,94.04761904761904,Critical,Limited,57.737068965517246,269,15.0,True,"Selected (Rank 269/812 via priority_score): Critical (ratio=3.76, Monetary=£2,726.73, Evidence=Limited)"
+15003,Inactive Customers,1027.03,6,171.17166666666665,474,22.571428571428573,100.0,Critical,Limited,57.72783251231528,270,15.0,True,"Selected (Rank 270/812 via priority_score): Critical (ratio=22.57, Monetary=£1,027.03, Evidence=Limited)"
+18239,Champions,2150.36,6,358.3933333333334,219,4.38,100.0,Critical,Strong,57.56773399014779,271,15.0,True,"Selected (Rank 271/812 via priority_score): Critical (ratio=4.38, Monetary=£2,150.36, Evidence=Strong)"
+18064,Champions,4481.83,11,407.4390909090909,134,2.881720430107527,72.04301075268818,At Risk,Moderate,57.52155172413793,272,15.0,True,"Selected (Rank 272/812 via priority_score): At Risk (ratio=2.88, Monetary=£4,481.83, Evidence=Moderate)"
+15771,Inactive Customers,1006.54,3,335.5133333333333,605,13.595505617977528,100.0,Critical,Limited,57.50615763546798,273,15.0,True,"Selected (Rank 273/812 via priority_score): Critical (ratio=13.60, Monetary=£1,006.54, Evidence=Limited)"
+15983,Champions,3924.02,8,490.5025,23,2.875,71.875,At Risk,Limited,57.426108374384235,274,15.0,True,"Selected (Rank 274/812 via priority_score): At Risk (ratio=2.88, Monetary=£3,924.02, Evidence=Limited)"
+16625,Champions,1654.03,5,330.806,275,5.913978494623656,100.0,Critical,Moderate,57.39839901477832,275,15.0,True,"Selected (Rank 275/812 via priority_score): Critical (ratio=5.91, Monetary=£1,654.03, Evidence=Moderate)"
+17377,Champions,18232.57,78,233.75089743589743,24,3.4285714285714284,85.71428571428571,Critical,Limited,57.389162561576356,276,15.0,True,"Selected (Rank 276/812 via priority_score): Critical (ratio=3.43, Monetary=£18,232.57, Evidence=Limited)"
+16928,Champions,4013.78,29,138.4062068965517,81,5.785714285714286,100.0,Critical,Limited,57.25369458128079,277,15.0,True,"Selected (Rank 277/812 via priority_score): Critical (ratio=5.79, Monetary=£4,013.78, Evidence=Limited)"
+16231,Inactive Customers,1074.47,4,268.6175,380,14.074074074074074,100.0,Critical,Limited,57.12130541871922,278,15.0,True,"Selected (Rank 278/812 via priority_score): Critical (ratio=14.07, Monetary=£1,074.47, Evidence=Limited)"
+14821,Champions,1278.95,7,182.70714285714288,367,11.65079365079365,100.0,Critical,Limited,57.087438423645324,279,15.0,True,"Selected (Rank 279/812 via priority_score): Critical (ratio=11.65, Monetary=£1,278.95, Evidence=Limited)"
+16984,Champions,10350.53,9,1150.058888888889,89,2.094117647058824,52.352941176470594,At Risk,Limited,56.94889162561576,280,15.0,True,"Selected (Rank 280/812 via priority_score): At Risk (ratio=2.09, Monetary=£10,350.53, Evidence=Limited)"
+13074,Inactive Customers,1378.74,4,344.685,512,7.111111111111111,100.0,Critical,Moderate,56.89963054187193,281,15.0,True,"Selected (Rank 281/812 via priority_score): Critical (ratio=7.11, Monetary=£1,378.74, Evidence=Moderate)"
+14316,Inactive Customers,1370.34,5,274.068,423,8.63265306122449,100.0,Critical,Moderate,56.89347290640394,282,15.0,True,"Selected (Rank 282/812 via priority_score): Critical (ratio=8.63, Monetary=£1,370.34, Evidence=Moderate)"
+15889,Champions,1699.67,8,212.45875,157,7.476190476190476,100.0,Critical,Limited,56.80418719211823,283,15.0,True,"Selected (Rank 283/812 via priority_score): Critical (ratio=7.48, Monetary=£1,699.67, Evidence=Limited)"
+12791,Inactive Customers,1056.11,6,176.01833333333337,374,17.80952380952381,100.0,Critical,Limited,56.79802955665024,284,15.0,True,"Selected (Rank 284/812 via priority_score): Critical (ratio=17.81, Monetary=£1,056.11, Evidence=Limited)"
+17978,Inactive Customers,1460.91,4,365.2275,366,6.421052631578948,100.0,Critical,Limited,56.591748768472904,285,15.0,True,"Selected (Rank 285/812 via priority_score): Critical (ratio=6.42, Monetary=£1,460.91, Evidence=Limited)"
+13065,Inactive Customers,1260.91,5,252.182,374,9.58974358974359,100.0,Critical,Moderate,56.27770935960591,286,15.0,True,"Selected (Rank 286/812 via priority_score): Critical (ratio=9.59, Monetary=£1,260.91, Evidence=Moderate)"
+16801,Champions,1594.23,4,398.5575,164,5.655172413793103,100.0,Critical,Moderate,56.24692118226601,287,15.0,True,"Selected (Rank 287/812 via priority_score): Critical (ratio=5.66, Monetary=£1,594.23, Evidence=Moderate)"
+13748,Champions,2268.35,9,252.0388888888889,96,5.052631578947368,100.0,Critical,Limited,56.22844827586208,288,15.0,True,"Selected (Rank 288/812 via priority_score): Critical (ratio=5.05, Monetary=£2,268.35, Evidence=Limited)"
+15107,Champions,940.35,9,104.48333333333332,312,24.0,100.0,Critical,Limited,56.129926108374384,289,15.0,True,"Selected (Rank 289/812 via priority_score): Critical (ratio=24.00, Monetary=£940.35, Evidence=Limited)"
+15508,Champions,1000.27,6,166.71166666666667,190,19.0,100.0,Critical,Moderate,56.114532019704434,290,15.0,True,"Selected (Rank 290/812 via priority_score): Critical (ratio=19.00, Monetary=£1,000.27, Evidence=Moderate)"
+14065,Inactive Customers,891.02,3,297.00666666666666,390,18.571428571428573,100.0,Critical,Limited,56.077586206896555,291,15.0,True,"Selected (Rank 291/812 via priority_score): Critical (ratio=18.57, Monetary=£891.02, Evidence=Limited)"
+17322,Inactive Customers,922.59,5,184.518,377,23.5625,100.0,Critical,Limited,56.03756157635469,292,15.0,True,"Selected (Rank 292/812 via priority_score): Critical (ratio=23.56, Monetary=£922.59, Evidence=Limited)"
+12591,Inactive Customers,1338.95,3,446.31666666666666,318,6.989010989010989,100.0,Critical,Limited,56.00985221674877,293,15.0,True,"Selected (Rank 293/812 via priority_score): Critical (ratio=6.99, Monetary=£1,338.95, Evidence=Limited)"
+15973,Inactive Customers,988.44,3,329.48,367,11.65079365079365,100.0,Critical,Limited,55.892857142857146,294,15.0,True,"Selected (Rank 294/812 via priority_score): Critical (ratio=11.65, Monetary=£988.44, Evidence=Limited)"
+12976,Champions,3156.38,8,394.5475,212,3.050359712230216,76.2589928057554,Critical,Moderate,55.8743842364532,295,15.0,True,"Selected (Rank 295/812 via priority_score): Critical (ratio=3.05, Monetary=£3,156.38, Evidence=Moderate)"
+15580,Champions,1375.39,8,171.92375,377,9.666666666666666,100.0,Critical,Strong,55.73891625615764,296,15.0,True,"Selected (Rank 296/812 via priority_score): Critical (ratio=9.67, Monetary=£1,375.39, Evidence=Strong)"
+16503,Champions,3614.34,11,328.5763636363636,107,3.057142857142857,76.42857142857142,Critical,Moderate,55.625,297,15.0,True,"Selected (Rank 297/812 via priority_score): Critical (ratio=3.06, Monetary=£3,614.34, Evidence=Moderate)"
+17968,Inactive Customers,855.54,4,213.885,374,24.933333333333334,100.0,Critical,Limited,55.57573891625616,298,15.0,True,"Selected (Rank 298/812 via priority_score): Critical (ratio=24.93, Monetary=£855.54, Evidence=Limited)"
+15751,Champions,1380.44,11,125.49454545454546,461,10.976190476190476,100.0,Critical,Moderate,55.55726600985223,299,15.0,True,"Selected (Rank 299/812 via priority_score): Critical (ratio=10.98, Monetary=£1,380.44, Evidence=Moderate)"
+15812,Champions,5201.47,12,433.4558333333334,108,2.4545454545454546,61.36363636363637,At Risk,Strong,55.53571428571429,300,15.0,True,"Selected (Rank 300/812 via priority_score): At Risk (ratio=2.45, Monetary=£5,201.47, Evidence=Strong)"
+17062,Champions,1179.14,6,196.5233333333333,314,11.214285714285714,100.0,Critical,Moderate,55.51724137931034,301,15.0,True,"Selected (Rank 301/812 via priority_score): Critical (ratio=11.21, Monetary=£1,179.14, Evidence=Moderate)"
+12813,Inactive Customers,1687.8,3,562.6,502,5.229166666666667,100.0,Critical,Limited,55.504926108374384,302,15.0,True,"Selected (Rank 302/812 via priority_score): Critical (ratio=5.23, Monetary=£1,687.80, Evidence=Limited)"
+14693,Champions,1165.36,7,166.48,265,12.045454545454543,100.0,Critical,Limited,55.39408866995073,303,15.0,True,"Selected (Rank 303/812 via priority_score): Critical (ratio=12.05, Monetary=£1,165.36, Evidence=Limited)"
+14136,Inactive Customers,1570.81,5,314.162,401,5.76978417266187,100.0,Critical,Moderate,55.26169950738916,304,15.0,True,"Selected (Rank 304/812 via priority_score): Critical (ratio=5.77, Monetary=£1,570.81, Evidence=Moderate)"
+14040,Champions,12523.81,35,357.82314285714284,41,2.2777777777777777,56.94444444444444,At Risk,Moderate,55.16625615763547,305,15.0,True,"Selected (Rank 305/812 via priority_score): At Risk (ratio=2.28, Monetary=£12,523.81, Evidence=Moderate)"
+13648,Champions,1764.02,8,220.5025,401,6.122137404580153,100.0,Critical,Moderate,55.147783251231516,306,15.0,True,"Selected (Rank 306/812 via priority_score): Critical (ratio=6.12, Monetary=£1,764.02, Evidence=Moderate)"
+16174,Champions,2246.75,7,320.9642857142857,127,3.8484848484848486,96.21212121212122,Critical,Limited,55.03078817733991,307,15.0,True,"Selected (Rank 307/812 via priority_score): Critical (ratio=3.85, Monetary=£2,246.75, Evidence=Limited)"
+14669,Champions,3216.78,7,459.54,242,2.8982035928143715,72.45508982035929,At Risk,Moderate,55.01847290640395,308,15.0,True,"Selected (Rank 308/812 via priority_score): At Risk (ratio=2.90, Monetary=£3,216.78, Evidence=Moderate)"
+13929,Champions,3494.1,11,317.6454545454545,170,3.1192660550458715,77.98165137614679,Critical,Moderate,54.898399014778335,309,15.0,True,"Selected (Rank 309/812 via priority_score): Critical (ratio=3.12, Monetary=£3,494.10, Evidence=Moderate)"
+18025,Inactive Customers,1177.72,6,196.28666666666663,380,10.857142857142858,100.0,Critical,Limited,54.88916256157636,310,15.0,True,"Selected (Rank 310/812 via priority_score): Critical (ratio=10.86, Monetary=£1,177.72, Evidence=Limited)"
+13295,Inactive Customers,1101.97,4,275.4925,360,10.285714285714286,100.0,Critical,Limited,54.873768472906406,311,15.0,True,"Selected (Rank 311/812 via priority_score): Critical (ratio=10.29, Monetary=£1,101.97, Evidence=Limited)"
+13869,Champions,7996.87,10,799.687,124,2.0327868852459017,50.81967213114754,At Risk,Moderate,54.82758620689655,312,15.0,True,"Selected (Rank 312/812 via priority_score): At Risk (ratio=2.03, Monetary=£7,996.87, Evidence=Moderate)"
+17656,Champions,1674.69,5,334.938,74,5.103448275862069,100.0,Critical,Moderate,54.732142857142854,313,15.0,True,"Selected (Rank 313/812 via priority_score): Critical (ratio=5.10, Monetary=£1,674.69, Evidence=Moderate)"
+12383,Champions,1850.56,5,370.112,185,4.3023255813953485,100.0,Critical,Moderate,54.69519704433499,314,15.0,True,"Selected (Rank 314/812 via priority_score): Critical (ratio=4.30, Monetary=£1,850.56, Evidence=Moderate)"
+15600,Inactive Customers,1199.31,4,299.8275,429,8.411764705882353,100.0,Critical,Moderate,54.627463054187196,315,15.0,True,"Selected (Rank 315/812 via priority_score): Critical (ratio=8.41, Monetary=£1,199.31, Evidence=Moderate)"
+12793,Inactive Customers,1017.33,3,339.11,335,10.0,100.0,Critical,Limited,54.60591133004926,316,15.0,True,"Selected (Rank 316/812 via priority_score): Critical (ratio=10.00, Monetary=£1,017.33, Evidence=Limited)"
+15732,Champions,1682.07,10,168.207,213,7.220338983050848,100.0,Critical,Limited,54.482758620689665,317,15.0,True,"Selected (Rank 317/812 via priority_score): Critical (ratio=7.22, Monetary=£1,682.07, Evidence=Limited)"
+17726,Inactive Customers,1092.06,7,156.00857142857143,396,12.571428571428571,100.0,Critical,Limited,54.41502463054187,318,15.0,True,"Selected (Rank 318/812 via priority_score): Critical (ratio=12.57, Monetary=£1,092.06, Evidence=Limited)"
+14817,Champions,3959.86,7,565.6942857142857,201,2.4363636363636365,60.909090909090914,At Risk,Moderate,54.378078817734,319,15.0,True,"Selected (Rank 319/812 via priority_score): At Risk (ratio=2.44, Monetary=£3,959.86, Evidence=Moderate)"
+13799,Champions,2803.57,9,311.5077777777778,117,3.342857142857143,83.57142857142857,Critical,Moderate,54.356527093596064,320,15.0,True,"Selected (Rank 320/812 via priority_score): Critical (ratio=3.34, Monetary=£2,803.57, Evidence=Moderate)"
+15425,Inactive Customers,1941.12,4,485.28,401,4.01,100.0,Critical,Moderate,54.35036945812808,321,15.0,True,"Selected (Rank 321/812 via priority_score): Critical (ratio=4.01, Monetary=£1,941.12, Evidence=Moderate)"
+13593,Champions,5493.29,14,392.3778571428571,109,2.3440860215053765,58.602150537634415,At Risk,Moderate,54.30418719211823,322,15.0,True,"Selected (Rank 322/812 via priority_score): At Risk (ratio=2.34, Monetary=£5,493.29, Evidence=Moderate)"
+15777,Champions,1762.61,7,251.80142857142852,242,5.5,100.0,Critical,Moderate,54.1564039408867,323,15.0,True,"Selected (Rank 323/812 via priority_score): Critical (ratio=5.50, Monetary=£1,762.61, Evidence=Moderate)"
+12823,Champions,6501.5,18,361.19444444444446,75,2.3076923076923075,57.692307692307686,At Risk,Moderate,54.122536945812804,324,15.0,True,"Selected (Rank 324/812 via priority_score): At Risk (ratio=2.31, Monetary=£6,501.50, Evidence=Moderate)"
+16889,Champions,2526.65,6,421.10833333333335,195,3.19672131147541,79.91803278688525,Critical,Strong,54.0948275862069,325,15.0,True,"Selected (Rank 325/812 via priority_score): Critical (ratio=3.20, Monetary=£2,526.65, Evidence=Strong)"
+13561,Champions,1803.4,11,163.94545454545457,216,6.75,100.0,Critical,Limited,54.04864532019704,326,15.0,True,"Selected (Rank 326/812 via priority_score): Critical (ratio=6.75, Monetary=£1,803.40, Evidence=Limited)"
+12926,Inactive Customers,1523.97,4,380.9925,412,5.282051282051282,100.0,Critical,Moderate,54.03633004926108,327,15.0,True,"Selected (Rank 327/812 via priority_score): Critical (ratio=5.28, Monetary=£1,523.97, Evidence=Moderate)"
+14161,Champions,3280.08,7,468.5828571428571,216,2.6832298136645965,67.08074534161491,At Risk,Strong,53.99630541871922,328,15.0,True,"Selected (Rank 328/812 via priority_score): At Risk (ratio=2.68, Monetary=£3,280.08, Evidence=Strong)"
+17756,Inactive Customers,728.75,3,242.91666666666663,376,39.578947368421055,100.0,Critical,Limited,53.99014778325123,329,15.0,True,"Selected (Rank 329/812 via priority_score): Critical (ratio=39.58, Monetary=£728.75, Evidence=Limited)"
+17127,Inactive Customers,1155.0300000000002,5,231.00600000000003,429,9.640449438202246,100.0,Critical,Limited,53.97475369458128,330,15.0,True,"Selected (Rank 330/812 via priority_score): Critical (ratio=9.64, Monetary=£1,155.03, Evidence=Limited)"
+13443,Inactive Customers,1273.16,6,212.19333333333336,449,8.634615384615385,100.0,Critical,Moderate,53.91009852216748,331,15.0,True,"Selected (Rank 331/812 via priority_score): Critical (ratio=8.63, Monetary=£1,273.16, Evidence=Moderate)"
+16661,Inactive Customers,932.76,4,233.19,541,14.236842105263158,100.0,Critical,Moderate,53.83312807881774,332,15.0,True,"Selected (Rank 332/812 via priority_score): Critical (ratio=14.24, Monetary=£932.76, Evidence=Moderate)"
+15795,Champions,1979.87,8,247.48375,150,4.918032786885246,100.0,Critical,Limited,53.8115763546798,333,15.0,True,"Selected (Rank 333/812 via priority_score): Critical (ratio=4.92, Monetary=£1,979.87, Evidence=Limited)"
+17203,Champions,5564.09,10,556.409,36,2.117647058823529,52.94117647058824,At Risk,Limited,53.731527093596064,334,15.0,False,Not selected: rank 334 exceeds budget capacity (333)
+16329,Inactive Customers,1664.92,4,416.23,428,4.602150537634409,100.0,Critical,Moderate,53.6545566502463,335,15.0,False,Not selected: rank 335 exceeds budget capacity (333)
+13293,Inactive Customers,1192.94,6,198.82333333333332,393,9.357142857142858,100.0,Critical,Moderate,53.62068965517241,336,15.0,False,Not selected: rank 336 exceeds budget capacity (333)
+15129,Champions,6860.18,23,298.2686956521739,51,2.55,63.74999999999999,At Risk,Moderate,53.58990147783251,337,15.0,False,Not selected: rank 337 exceeds budget capacity (333)
+17787,Champions,2553.82,4,638.455,153,3.1875,79.6875,Critical,Moderate,53.58682266009852,338,15.0,False,Not selected: rank 338 exceeds budget capacity (333)
+16520,Champions,2474.14,6,412.3566666666666,187,3.169491525423729,79.23728813559322,Critical,Moderate,53.546798029556655,339,15.0,False,Not selected: rank 339 exceeds budget capacity (333)
+15798,Inactive Customers,1535.37,3,511.79,493,5.216931216931217,100.0,Critical,Limited,53.50369458128079,340,15.0,False,Not selected: rank 340 exceeds budget capacity (333)
+14882,Champions,3546.65,14,253.33214285714288,27,3.375,84.375,Critical,Limited,53.497536945812804,341,15.0,False,Not selected: rank 341 exceeds budget capacity (333)
+18116,Champions,2134.49,13,164.19153846153847,68,5.666666666666667,100.0,Critical,Limited,53.47598522167488,342,15.0,False,Not selected: rank 342 exceeds budget capacity (333)
+16183,Champions,1077.81,4,269.4525,68,9.714285714285714,100.0,Critical,Limited,53.46366995073891,343,15.0,False,Not selected: rank 343 exceeds budget capacity (333)
+14584,Champions,1738.16,8,217.27,170,5.666666666666667,100.0,Critical,Limited,53.38669950738917,344,15.0,False,Not selected: rank 344 exceeds budget capacity (333)
+17931,Champions,3402.24,14,243.01714285714283,135,3.5064935064935066,87.66233766233766,Critical,Moderate,53.368226600985224,345,15.0,False,Not selected: rank 345 exceeds budget capacity (333)
+16391,Inactive Customers,1052.26,4,263.065,401,10.282051282051285,100.0,Critical,Moderate,53.33435960591133,346,15.0,False,Not selected: rank 346 exceeds budget capacity (333)
+14370,Inactive Customers,1175.78,6,195.9633333333333,451,9.595744680851064,100.0,Critical,Moderate,53.32512315270937,347,15.0,False,Not selected: rank 347 exceeds budget capacity (333)
+15674,Champions,6948.2300000000005,13,534.4792307692308,74,2.0,50.0,At Risk,Moderate,53.285098522167495,348,15.0,False,Not selected: rank 348 exceeds budget capacity (333)
+15079,Champions,3767.35,11,342.48636363636365,213,2.6625,66.5625,At Risk,Strong,53.20504926108374,349,15.0,False,Not selected: rank 349 exceeds budget capacity (333)
+13037,Champions,3914.95,12,326.24583333333334,139,2.673076923076923,66.82692307692307,At Risk,Moderate,53.20197044334976,350,15.0,False,Not selected: rank 350 exceeds budget capacity (333)
+16797,Inactive Customers,1802.02,5,360.404,394,3.97979797979798,99.4949494949495,Critical,Moderate,53.118842364532014,351,15.0,False,Not selected: rank 351 exceeds budget capacity (333)
+15309,Inactive Customers,797.96,4,199.49,611,21.06896551724138,100.0,Critical,Moderate,53.0942118226601,352,15.0,False,Not selected: rank 352 exceeds budget capacity (333)
+17692,Champions,2975.8,12,247.98333333333332,128,3.6056338028169015,90.14084507042254,Critical,Moderate,53.07881773399015,353,15.0,False,Not selected: rank 353 exceeds budget capacity (333)
+13393,Inactive Customers,1131.45,4,282.8625,584,8.46376811594203,100.0,Critical,Moderate,53.051108374384235,354,15.0,False,Not selected: rank 354 exceeds budget capacity (333)
+12422,Champions,5231.8,17,307.7529411764706,96,2.526315789473684,63.1578947368421,At Risk,Moderate,52.89716748768474,355,15.0,False,Not selected: rank 355 exceeds budget capacity (333)
+16034,Champions,911.32,6,151.88666666666666,197,16.416666666666668,100.0,Critical,Limited,52.8448275862069,356,15.0,False,Not selected: rank 356 exceeds budget capacity (333)
+17496,Inactive Customers,1412.89,4,353.2225,359,5.358208955223881,100.0,Critical,Moderate,52.7801724137931,357,15.0,False,Not selected: rank 357 exceeds budget capacity (333)
+15301,Champions,7583.04,17,446.0611764705882,51,2.04,51.0,At Risk,Moderate,52.74938423645321,358,15.0,False,Not selected: rank 358 exceeds budget capacity (333)
+15661,Champions,1215.95,8,151.99375,318,9.352941176470589,100.0,Critical,Strong,52.63546798029557,359,15.0,False,Not selected: rank 359 exceeds budget capacity (333)
+17126,Champions,2016.43,9,224.04777777777775,153,4.78125,100.0,Critical,Moderate,52.5646551724138,360,15.0,False,Not selected: rank 360 exceeds budget capacity (333)
+13707,Champions,3365.86,5,673.172,268,2.504672897196261,62.61682242990653,At Risk,Moderate,52.527709359605915,361,15.0,False,Not selected: rank 361 exceeds budget capacity (333)
+14734,Inactive Customers,1056.42,4,264.105,426,9.466666666666669,100.0,Critical,Moderate,52.51539408866995,362,15.0,False,Not selected: rank 362 exceeds budget capacity (333)
+13019,Inactive Customers,1229.95,6,204.99166666666667,380,8.26086956521739,100.0,Critical,Moderate,52.50615763546798,363,15.0,False,Not selected: rank 363 exceeds budget capacity (333)
+16588,Inactive Customers,1361.28,4,340.32,387,5.608695652173913,100.0,Critical,Moderate,52.47229064039409,364,15.0,False,Not selected: rank 364 exceeds budget capacity (333)
+16975,Inactive Customers,926.12,3,308.70666666666665,424,10.341463414634148,100.0,Critical,Limited,52.45689655172414,365,15.0,False,Not selected: rank 365 exceeds budget capacity (333)
+16727,Inactive Customers,1377.77,4,344.4425,365,5.447761194029851,100.0,Critical,Moderate,52.43534482758621,366,15.0,False,Not selected: rank 366 exceeds budget capacity (333)
+15361,Inactive Customers,689.07,4,172.2675,362,40.22222222222222,100.0,Critical,Limited,52.42302955665025,367,15.0,False,Not selected: rank 367 exceeds budget capacity (333)
+13475,Champions,1431.78,4,357.945,192,5.1891891891891895,100.0,Critical,Moderate,52.41071428571429,368,15.0,False,Not selected: rank 368 exceeds budget capacity (333)
+15641,Champions,5345.55,12,445.4625,106,2.12,53.0,At Risk,Moderate,52.37068965517242,369,15.0,False,Not selected: rank 369 exceeds budget capacity (333)
+17955,Champions,949.9,6,158.31666666666666,199,13.266666666666667,100.0,Critical,Limited,52.364532019704434,370,15.0,False,Not selected: rank 370 exceeds budget capacity (333)
+16130,Inactive Customers,987.48,4,246.87,423,10.846153846153848,100.0,Critical,Moderate,52.318349753694584,371,15.0,False,Not selected: rank 371 exceeds budget capacity (333)
+15456,Champions,2091.52,10,209.152,284,4.733333333333333,100.0,Critical,Moderate,52.30295566502463,372,15.0,False,Not selected: rank 372 exceeds budget capacity (333)
+17848,Champions,3559.11,30,118.637,82,4.823529411764706,100.0,Critical,Moderate,52.281403940886705,373,15.0,False,Not selected: rank 373 exceeds budget capacity (333)
+16316,Champions,5744.91,13,441.91615384615386,65,2.096774193548387,52.41935483870967,At Risk,Moderate,52.20751231527095,374,15.0,False,Not selected: rank 374 exceeds budget capacity (333)
+13753,Champions,2094.57,4,523.6425,288,3.388235294117647,84.70588235294117,Critical,Moderate,52.10899014778325,375,15.0,False,Not selected: rank 375 exceeds budget capacity (333)
+17167,Inactive Customers,867.11,3,289.0366666666667,380,11.515151515151516,100.0,Critical,Limited,52.03817733990148,376,15.0,False,Not selected: rank 376 exceeds budget capacity (333)
+13916,Inactive Customers,1275.81,4,318.9525,464,5.948717948717949,100.0,Critical,Moderate,51.96120689655173,377,15.0,False,Not selected: rank 377 exceeds budget capacity (333)
+17332,Inactive Customers,838.27,5,167.654,529,16.276923076923076,100.0,Critical,Moderate,51.72105911330049,378,15.0,False,Not selected: rank 378 exceeds budget capacity (333)
+16860,Inactive Customers,1610.62,3,536.8733333333333,453,4.314285714285714,100.0,Critical,Limited,51.674876847290655,379,15.0,False,Not selected: rank 379 exceeds budget capacity (333)
+16158,Inactive Customers,628.32,9,69.81333333333333,523,20.92,100.0,Critical,Moderate,51.49322660098522,380,15.0,False,Not selected: rank 380 exceeds budget capacity (333)
+16199,Inactive Customers,942.75,7,134.67857142857142,393,12.28125,100.0,Critical,Moderate,51.47783251231528,381,15.0,False,Not selected: rank 381 exceeds budget capacity (333)
+17505,Champions,2435.48,5,487.096,162,2.9454545454545453,73.63636363636363,At Risk,Limited,51.456280788177345,382,15.0,False,Not selected: rank 382 exceeds budget capacity (333)
+17876,Inactive Customers,3424.02,3,1141.34,400,2.898550724637681,72.46376811594203,At Risk,Limited,51.37931034482759,383,15.0,False,Not selected: rank 383 exceeds budget capacity (333)
+17165,Champions,1794.32,6,299.05333333333334,285,4.014084507042254,100.0,Critical,Moderate,51.360837438423644,384,15.0,False,Not selected: rank 384 exceeds budget capacity (333)
+12947,Champions,1908.03,6,318.005,144,3.692307692307693,92.3076923076923,Critical,Moderate,51.3115763546798,385,15.0,False,Not selected: rank 385 exceeds budget capacity (333)
+13857,Inactive Customers,1001.01,6,166.835,394,10.794520547945206,100.0,Critical,Moderate,51.29310344827586,386,15.0,False,Not selected: rank 386 exceeds budget capacity (333)
+12857,Champions,3688.0,6,614.6666666666666,211,2.24468085106383,56.11702127659575,At Risk,Strong,51.237684729064036,387,15.0,False,Not selected: rank 387 exceeds budget capacity (333)
+14275,Inactive Customers,1189.38,6,198.23,396,7.92,100.0,Critical,Moderate,51.108374384236456,388,15.0,False,Not selected: rank 388 exceeds budget capacity (333)
+16772,Inactive Customers,3698.05,3,1232.6833333333332,424,2.8456375838926173,71.14093959731544,At Risk,Limited,51.077586206896555,389,15.0,False,Not selected: rank 389 exceeds budget capacity (333)
+14556,Inactive Customers,815.69,3,271.8966666666667,597,12.978260869565217,100.0,Critical,Limited,51.06527093596059,390,15.0,False,Not selected: rank 390 exceeds budget capacity (333)
+16823,Champions,2243.09,7,320.4414285714286,228,3.234042553191489,80.85106382978722,Critical,Moderate,51.009852216748776,391,15.0,False,Not selected: rank 391 exceeds budget capacity (333)
+14808,Champions,2718.6,8,339.825,40,2.857142857142857,71.42857142857143,At Risk,Limited,51.00985221674876,392,15.0,False,Not selected: rank 392 exceeds budget capacity (333)
+16307,Inactive Customers,1194.92,3,398.3066666666667,430,5.8108108108108105,100.0,Critical,Limited,50.88669950738917,393,15.0,False,Not selected: rank 393 exceeds budget capacity (333)
+15359,Inactive Customers,181.35,8,22.66875,663,60.27272727272727,100.0,Critical,Moderate,50.8128078817734,394,15.0,False,Not selected: rank 394 exceeds budget capacity (333)
+15704,Champions,3734.66,6,622.4433333333334,141,2.203125,55.078125,At Risk,Limited,50.812807881773395,395,15.0,False,Not selected: rank 395 exceeds budget capacity (333)
+17713,Inactive Customers,1198.09,4,299.5225,383,6.278688524590164,100.0,Critical,Moderate,50.77894088669951,396,15.0,False,Not selected: rank 396 exceeds budget capacity (333)
+13696,Inactive Customers,2020.4,3,673.4666666666667,422,3.444897959183673,86.12244897959184,Critical,Limited,50.769704433497544,397,15.0,False,Not selected: rank 397 exceeds budget capacity (333)
+17681,Inactive Customers,731.2,5,146.24,598,19.29032258064516,100.0,Critical,Moderate,50.71120689655172,398,15.0,False,Not selected: rank 398 exceeds budget capacity (333)
+15183,Inactive Customers,639.93,3,213.31,548,29.62162162162162,100.0,Critical,Limited,50.62807881773399,399,15.0,False,Not selected: rank 399 exceeds budget capacity (333)
+15279,Inactive Customers,1580.54,5,316.108,355,4.251497005988024,100.0,Critical,Moderate,50.52647783251232,400,15.0,False,Not selected: rank 400 exceeds budget capacity (333)
+13288,Inactive Customers,927.61,5,185.522,444,11.1,100.0,Critical,Limited,50.4094827586207,401,15.0,False,Not selected: rank 401 exceeds budget capacity (333)
+13855,Inactive Customers,1310.34,4,327.58500000000004,501,5.21875,100.0,Critical,Moderate,50.298645320197046,402,15.0,False,Not selected: rank 402 exceeds budget capacity (333)
+13413,Inactive Customers,429.44,6,71.57333333333334,640,71.11111111111111,100.0,Critical,Limited,50.289408866995075,403,15.0,False,Not selected: rank 403 exceeds budget capacity (333)
+12369,Inactive Customers,1791.15,3,597.0500000000001,414,3.631578947368421,90.78947368421052,Critical,Limited,50.24014778325123,404,15.0,False,Not selected: rank 404 exceeds budget capacity (333)
+15057,Champions,3255.96,5,651.192,276,2.329113924050633,58.22784810126582,At Risk,Moderate,50.187807881773395,405,15.0,False,Not selected: rank 405 exceeds budget capacity (333)
+15716,Champions,3014.66,11,274.06,146,2.979591836734694,74.48979591836735,At Risk,Moderate,50.1570197044335,406,15.0,False,Not selected: rank 406 exceeds budget capacity (333)
+13567,Inactive Customers,1079.29,4,269.8225,429,7.592920353982301,100.0,Critical,Limited,50.10160098522167,407,15.0,False,Not selected: rank 407 exceeds budget capacity (333)
+12972,Inactive Customers,1161.2,4,290.3,414,6.369230769230769,100.0,Critical,Moderate,50.040024630541865,408,15.0,False,Not selected: rank 408 exceeds budget capacity (333)
+14746,Inactive Customers,593.5,4,148.375,407,47.88235294117647,100.0,Critical,Limited,50.02770935960591,409,15.0,False,Not selected: rank 409 exceeds budget capacity (333)
+15422,Champions,1619.97,7,231.42428571428573,324,4.835820895522388,100.0,Critical,Moderate,49.93226600985222,410,15.0,False,Not selected: rank 410 exceeds budget capacity (333)
+14896,Champions,2083.2200000000003,8,260.40250000000003,205,3.6607142857142856,91.51785714285714,Critical,Moderate,49.926108374384235,411,15.0,False,Not selected: rank 411 exceeds budget capacity (333)
+15658,Champions,2423.4700000000003,8,302.93375000000003,191,3.031746031746032,75.79365079365078,Critical,Moderate,49.91379310344828,412,15.0,False,Not selected: rank 412 exceeds budget capacity (333)
+17548,Inactive Customers,731.26,4,182.815,234,18.0,100.0,Critical,Limited,49.91071428571429,413,15.0,False,Not selected: rank 413 exceeds budget capacity (333)
+12960,Inactive Customers,1322.07,4,330.5175,414,4.928571428571429,100.0,Critical,Moderate,49.775246305418726,414,15.0,False,Not selected: rank 414 exceeds budget capacity (333)
+17635,Inactive Customers,1265.58,3,421.86,425,5.120481927710843,100.0,Critical,Limited,49.70443349753695,415,15.0,False,Not selected: rank 415 exceeds budget capacity (333)
+12855,Inactive Customers,650.9399999999999,4,162.735,373,24.866666666666667,100.0,Critical,Limited,49.627463054187196,416,15.0,False,Not selected: rank 416 exceeds budget capacity (333)
+15259,Inactive Customers,1182.38,4,295.595,513,6.035294117647059,100.0,Critical,Limited,49.627463054187196,417,15.0,False,Not selected: rank 417 exceeds budget capacity (333)
+13711,Champions,1792.26,9,199.14,219,4.5625,100.0,Critical,Limited,49.45504926108375,418,15.0,False,Not selected: rank 418 exceeds budget capacity (333)
+17837,Champions,1541.23,8,192.65375,43,5.375,100.0,Critical,Limited,49.396551724137936,419,15.0,False,Not selected: rank 419 exceeds budget capacity (333)
+15985,Champions,2715.28,7,387.8971428571429,124,2.48,62.0,At Risk,Moderate,49.32881773399015,420,15.0,False,Not selected: rank 420 exceeds budget capacity (333)
+15596,Champions,3130.04,9,347.78222222222223,101,2.4047619047619047,60.11904761904761,At Risk,Moderate,49.32573891625616,421,15.0,False,Not selected: rank 421 exceeds budget capacity (333)
+13287,Inactive Customers,781.59,3,260.53000000000003,604,11.96039603960396,100.0,Critical,Limited,49.21182266009853,422,15.0,False,Not selected: rank 422 exceeds budget capacity (333)
+17223,Inactive Customers,850.88,3,283.62666666666667,311,9.569230769230767,100.0,Critical,Limited,49.187192118226605,423,15.0,False,Not selected: rank 423 exceeds budget capacity (333)
+16997,Inactive Customers,702.0,3,234.0,289,15.62162162162162,100.0,Critical,Limited,49.05788177339902,424,15.0,False,Not selected: rank 424 exceeds budget capacity (333)
+17862,Inactive Customers,1254.89,4,313.7225,324,5.225806451612903,100.0,Critical,Limited,49.042487684729075,425,15.0,False,Not selected: rank 425 exceeds budget capacity (333)
+16455,Champions,4376.87,11,397.8972727272727,64,2.064516129032258,51.61290322580645,At Risk,Moderate,49.04248768472906,426,15.0,False,Not selected: rank 426 exceeds budget capacity (333)
+17912,Inactive Customers,374.55,6,62.425,311,41.46666666666667,100.0,Critical,Limited,49.00862068965517,427,15.0,False,Not selected: rank 427 exceeds budget capacity (333)
+16946,Inactive Customers,1222.04,5,244.408,384,6.0,100.0,Critical,Moderate,48.99322660098523,428,15.0,False,Not selected: rank 428 exceeds budget capacity (333)
+14176,Inactive Customers,916.01,5,183.202,298,10.275862068965518,100.0,Critical,Moderate,48.99322660098522,429,15.0,False,Not selected: rank 429 exceeds budget capacity (333)
+16072,Champions,4180.09,4,1045.0225,289,2.21455938697318,55.3639846743295,At Risk,Limited,48.962438423645324,430,15.0,False,Not selected: rank 430 exceeds budget capacity (333)
+12669,Champions,2744.03,3,914.6766666666666,151,2.849056603773585,71.22641509433963,At Risk,Limited,48.95320197044335,431,15.0,False,Not selected: rank 431 exceeds budget capacity (333)
+14170,Inactive Customers,570.18,3,190.06,376,37.6,100.0,Critical,Limited,48.947044334975374,432,15.0,False,Not selected: rank 432 exceeds budget capacity (333)
+13856,Champions,1142.03,11,103.82090909090908,169,8.24390243902439,100.0,Critical,Limited,48.86391625615763,433,15.0,False,Not selected: rank 433 exceeds budget capacity (333)
+15167,Champions,1627.62,5,325.524,321,3.689655172413793,92.24137931034484,Critical,Moderate,48.64839901477833,434,15.0,False,Not selected: rank 434 exceeds budget capacity (333)
+14994,Inactive Customers,946.72,5,189.344,383,9.11904761904762,100.0,Critical,Moderate,48.383620689655174,435,15.0,False,Not selected: rank 435 exceeds budget capacity (333)
+17578,Champions,1047.33,7,149.6185714285714,219,8.264150943396226,100.0,Critical,Limited,48.38054187192119,436,15.0,False,Not selected: rank 436 exceeds budget capacity (333)
+12502,Champions,3723.87,5,744.774,96,2.0869565217391304,52.17391304347826,At Risk,Moderate,48.30357142857143,437,15.0,False,Not selected: rank 437 exceeds budget capacity (333)
+15261,Champions,1508.0,4,377.0,136,3.7777777777777777,94.44444444444444,Critical,Limited,48.17426108374384,438,15.0,False,Not selected: rank 438 exceeds budget capacity (333)
+15064,Inactive Customers,1254.41,4,313.6025,411,4.951807228915663,100.0,Critical,Moderate,48.14963054187193,439,15.0,False,Not selected: rank 439 exceeds budget capacity (333)
+14558,Inactive Customers,655.5,3,218.5,655,17.01298701298701,100.0,Critical,Limited,48.04187192118227,440,15.0,False,Not selected: rank 440 exceeds budget capacity (333)
+14615,Inactive Customers,951.76,5,190.352,395,8.876404494382022,100.0,Critical,Moderate,48.014162561576356,441,15.0,False,Not selected: rank 441 exceeds budget capacity (333)
+15715,Inactive Customers,658.02,5,131.60399999999998,556,17.375,100.0,Critical,Limited,48.00800492610837,442,15.0,False,Not selected: rank 442 exceeds budget capacity (333)
+12525,Inactive Customers,973.73,3,324.57666666666665,499,6.697986577181208,100.0,Critical,Limited,47.94950738916257,443,15.0,False,Not selected: rank 443 exceeds budget capacity (333)
+16306,Champions,1192.82,7,170.40285714285713,214,6.484848484848484,100.0,Critical,Moderate,47.94950738916256,444,15.0,False,Not selected: rank 444 exceeds budget capacity (333)
+14283,Inactive Customers,628.4399999999999,4,157.11,464,19.33333333333333,100.0,Critical,Moderate,47.91564039408867,445,15.0,False,Not selected: rank 445 exceeds budget capacity (333)
+12734,Inactive Customers,639.65,3,213.21666666666667,353,17.65,100.0,Critical,Limited,47.91256157635468,446,15.0,False,Not selected: rank 446 exceeds budget capacity (333)
+15606,Champions,5230.99,17,307.70529411764704,62,2.101694915254237,52.54237288135594,At Risk,Moderate,47.84174876847291,447,15.0,False,Not selected: rank 447 exceeds budget capacity (333)
+17691,Inactive Customers,780.0500000000001,4,195.0125,359,11.580645161290322,100.0,Critical,Limited,47.737068965517246,448,15.0,False,Not selected: rank 448 exceeds budget capacity (333)
+12811,Inactive Customers,1033.9,5,206.78000000000003,261,7.25,100.0,Critical,Moderate,47.7185960591133,449,15.0,False,Not selected: rank 449 exceeds budget capacity (333)
+17343,Inactive Customers,1259.94,6,209.99,356,5.650793650793651,100.0,Critical,Moderate,47.610837438423644,450,15.0,False,Not selected: rank 450 exceeds budget capacity (333)
+12805,Inactive Customers,1434.95,4,358.7375,382,3.82,95.5,Critical,Moderate,47.5954433497537,451,15.0,False,Not selected: rank 451 exceeds budget capacity (333)
+13785,Inactive Customers,542.49,4,135.6225,429,26.8125,100.0,Critical,Limited,47.53386699507389,452,15.0,False,Not selected: rank 452 exceeds budget capacity (333)
+16634,Champions,1814.61,6,302.435,223,3.328358208955224,83.2089552238806,Critical,Moderate,47.51847290640394,453,15.0,False,Not selected: rank 453 exceeds budget capacity (333)
+17150,Inactive Customers,1357.95,6,226.325,377,5.164383561643835,100.0,Critical,Moderate,47.46305418719212,454,15.0,False,Not selected: rank 454 exceeds budget capacity (333)
+17137,Inactive Customers,1099.81,6,183.30166666666665,417,6.95,100.0,Critical,Moderate,47.395320197044335,455,15.0,False,Not selected: rank 455 exceeds budget capacity (333)
+14909,Inactive Customers,1404.68,3,468.2266666666667,438,3.876106194690265,96.90265486725664,Critical,Limited,47.358374384236456,456,15.0,False,Not selected: rank 456 exceeds budget capacity (333)
+16742,Champions,2799.87,14,199.9907142857143,47,3.1333333333333333,78.33333333333333,Critical,Limited,47.025862068965516,457,15.0,False,Not selected: rank 457 exceeds budget capacity (333)
+14472,Champions,2118.72,9,235.4133333333333,104,3.3015873015873014,82.53968253968253,Critical,Limited,46.99815270935961,458,15.0,False,Not selected: rank 458 exceeds budget capacity (333)
+17908,Inactive Customers,1374.5,5,274.9,374,4.4,100.0,Critical,Moderate,46.985837438423644,459,15.0,False,Not selected: rank 459 exceeds budget capacity (333)
+14455,Inactive Customers,617.72,4,154.43,433,18.041666666666668,100.0,Critical,Moderate,46.96120689655173,460,15.0,False,Not selected: rank 460 exceeds budget capacity (333)
+13752,Champions,1579.8300000000002,7,225.69000000000003,125,4.166666666666667,100.0,Critical,Limited,46.84729064039409,461,15.0,False,Not selected: rank 461 exceeds budget capacity (333)
+14327,Champions,1894.93,6,315.82166666666666,164,3.037037037037037,75.92592592592592,Critical,Moderate,46.822660098522164,462,15.0,False,Not selected: rank 462 exceeds budget capacity (333)
+15723,Inactive Customers,930.7,4,232.675,365,7.76595744680851,100.0,Critical,Moderate,46.42549261083744,463,15.0,False,Not selected: rank 463 exceeds budget capacity (333)
+13280,Champions,2293.33,7,327.61857142857144,123,2.510204081632653,62.755102040816325,At Risk,Moderate,46.403940886699516,464,15.0,False,Not selected: rank 464 exceeds budget capacity (333)
+13041,Inactive Customers,799.13,4,199.7825,451,9.595744680851064,100.0,Critical,Moderate,46.30233990147784,465,15.0,False,Not selected: rank 465 exceeds budget capacity (333)
+15887,Inactive Customers,1027.15,3,342.3833333333334,407,5.463087248322148,100.0,Critical,Limited,46.2192118226601,466,15.0,False,Not selected: rank 466 exceeds budget capacity (333)
+18062,Champions,1632.67,6,272.1116666666667,174,3.5510204081632653,88.77551020408163,Critical,Moderate,46.083743842364534,467,15.0,False,Not selected: rank 467 exceeds budget capacity (333)
+12845,Inactive Customers,354.09,4,88.5225,268,134.0,100.0,Critical,Limited,46.000615763546804,468,15.0,False,Not selected: rank 468 exceeds budget capacity (333)
+18268,Champions,1490.23,6,248.37166666666667,135,3.9705882352941178,99.26470588235294,Critical,Limited,45.929802955665025,469,15.0,False,Not selected: rank 469 exceeds budget capacity (333)
+17312,Inactive Customers,644.3,3,214.76666666666665,139,13.238095238095235,100.0,Critical,Limited,45.923645320197046,470,15.0,False,Not selected: rank 470 exceeds budget capacity (333)
+15160,Inactive Customers,589.27,4,147.3175,358,17.047619047619047,100.0,Critical,Moderate,45.852832512315274,471,15.0,False,Not selected: rank 471 exceeds budget capacity (333)
+15706,Champions,1060.56,4,265.14,64,5.818181818181818,100.0,Critical,Limited,45.809729064039416,472,15.0,False,Not selected: rank 472 exceeds budget capacity (333)
+12788,Inactive Customers,444.9,4,111.225,464,29.0,100.0,Critical,Moderate,45.67426108374384,473,15.0,False,Not selected: rank 473 exceeds budget capacity (333)
+13057,Inactive Customers,709.59,3,236.53,531,10.514851485148515,100.0,Critical,Limited,45.59729064039409,474,15.0,False,Not selected: rank 474 exceeds budget capacity (333)
+17209,Inactive Customers,595.7,3,198.5666666666667,650,14.942528735632184,100.0,Critical,Limited,45.59113300492611,475,15.0,False,Not selected: rank 475 exceeds budget capacity (333)
+16837,Champions,3170.98,11,288.2709090909091,32,2.2857142857142856,57.14285714285714,At Risk,Limited,45.581896551724135,476,15.0,False,Not selected: rank 476 exceeds budget capacity (333)
+15754,Champions,3037.61,9,337.51222222222225,52,2.122448979591837,53.06122448979592,At Risk,Limited,45.514162561576356,477,15.0,False,Not selected: rank 477 exceeds budget capacity (333)
+14437,Inactive Customers,936.34,5,187.268,366,7.393939393939394,100.0,Critical,Moderate,45.35406403940886,478,15.0,False,Not selected: rank 478 exceeds budget capacity (333)
+12998,Inactive Customers,920.08,3,306.6933333333333,493,6.124223602484472,100.0,Critical,Limited,45.29556650246305,479,15.0,False,Not selected: rank 479 exceeds budget capacity (333)
+16935,Inactive Customers,530.86,3,176.95333333333335,382,19.1,100.0,Critical,Limited,45.12315270935961,480,15.0,False,Not selected: rank 480 exceeds budget capacity (333)
+15625,Champions,3236.4,9,359.6,104,2.0194174757281558,50.48543689320388,At Risk,Moderate,45.052339901477836,481,15.0,False,Not selected: rank 481 exceeds budget capacity (333)
+17918,Inactive Customers,396.39,3,132.13,501,200.4,100.0,Critical,Limited,45.04926108374384,482,15.0,False,Not selected: rank 482 exceeds budget capacity (333)
+17994,Champions,2270.03,11,206.3663636363636,122,3.128205128205128,78.2051282051282,Critical,Moderate,44.99692118226601,483,15.0,False,Not selected: rank 483 exceeds budget capacity (333)
+12870,Inactive Customers,1676.95,3,558.9833333333333,376,3.0200803212851404,75.50200803212851,Critical,Limited,44.98768472906404,484,15.0,False,Not selected: rank 484 exceeds budget capacity (333)
+17808,Inactive Customers,262.64,4,65.66,549,61.0,100.0,Critical,Limited,44.92918719211823,485,15.0,False,Not selected: rank 485 exceeds budget capacity (333)
+13797,Inactive Customers,1179.45,3,393.15,437,4.14218009478673,100.0,Critical,Limited,44.83990147783251,486,15.0,False,Not selected: rank 486 exceeds budget capacity (333)
+14114,Champions,1364.09,7,194.87,274,4.566666666666666,100.0,Critical,Moderate,44.78448275862069,487,15.0,False,Not selected: rank 487 exceeds budget capacity (333)
+17337,Champions,1981.06,4,495.265,152,2.533333333333333,63.33333333333333,At Risk,Moderate,44.75677339901478,488,15.0,False,Not selected: rank 488 exceeds budget capacity (333)
+16300,Inactive Customers,1367.32,3,455.7733333333333,431,3.5183673469387755,87.95918367346938,Critical,Limited,44.73522167487685,489,15.0,False,Not selected: rank 489 exceeds budget capacity (333)
+15960,Inactive Customers,410.95,4,102.7375,375,26.785714285714285,100.0,Critical,Moderate,44.689039408867,490,15.0,False,Not selected: rank 490 exceeds budget capacity (333)
+15574,Champions,1450.48,6,241.74666666666667,178,3.869565217391304,96.7391304347826,Critical,Limited,44.679802955665025,491,15.0,False,Not selected: rank 491 exceeds budget capacity (333)
+16037,Champions,1509.34,5,301.868,270,3.4177215189873418,85.44303797468355,Critical,Moderate,44.627463054187196,492,15.0,False,Not selected: rank 492 exceeds budget capacity (333)
+15617,Inactive Customers,828.5500000000001,3,276.18333333333334,397,7.153153153153153,100.0,Critical,Limited,44.6243842364532,493,15.0,False,Not selected: rank 493 exceeds budget capacity (333)
+15223,Champions,1417.95,5,283.59000000000003,226,3.616,90.4,Critical,Limited,44.59051724137932,494,15.0,False,Not selected: rank 494 exceeds budget capacity (333)
+14322,Inactive Customers,474.1,4,118.525,430,19.545454545454547,100.0,Critical,Limited,44.448891625615765,495,15.0,False,Not selected: rank 495 exceeds budget capacity (333)
+15944,Champions,2164.24,4,541.06,277,2.3675213675213675,59.18803418803419,At Risk,Moderate,44.381157635467986,496,15.0,False,Not selected: rank 496 exceeds budget capacity (333)
+12402,Champions,1256.9,6,209.48333333333332,324,4.628571428571429,100.0,Critical,Strong,44.32881773399014,497,15.0,False,Not selected: rank 497 exceeds budget capacity (333)
+16862,Inactive Customers,662.33,4,165.5825,548,11.183673469387756,100.0,Critical,Moderate,44.2826354679803,498,15.0,False,Not selected: rank 498 exceeds budget capacity (333)
+15266,Inactive Customers,852.21,5,170.442,339,7.793103448275862,100.0,Critical,Limited,44.27647783251232,499,15.0,False,Not selected: rank 499 exceeds budget capacity (333)
+18220,Champions,1921.76,6,320.2933333333333,227,2.670588235294117,66.76470588235294,At Risk,Moderate,44.26724137931034,500,15.0,False,Not selected: rank 500 exceeds budget capacity (333)
+15823,Champions,3897.17,3,1299.0566666666666,373,2.0779944289693595,51.94986072423399,At Risk,Limited,44.070197044334975,501,15.0,False,Not selected: rank 501 exceeds budget capacity (333)
+13595,Inactive Customers,784.48,3,261.49333333333334,517,7.953846153846154,100.0,Critical,Limited,44.02093596059113,502,15.0,False,Not selected: rank 502 exceeds budget capacity (333)
+17550,Champions,2506.64,9,278.5155555555555,198,2.414634146341464,60.36585365853659,At Risk,Moderate,43.96859605911331,503,15.0,False,Not selected: rank 503 exceeds budget capacity (333)
+17582,Champions,1446.95,5,289.39,237,3.4347826086956523,85.86956521739131,Critical,Moderate,43.95628078817734,504,15.0,False,Not selected: rank 504 exceeds budget capacity (333)
+15623,Champions,2437.05,8,304.63125,142,2.3278688524590163,58.19672131147541,At Risk,Moderate,43.92857142857143,505,15.0,False,Not selected: rank 505 exceeds budget capacity (333)
+14195,Champions,2615.6,6,435.9333333333333,202,2.071794871794872,51.7948717948718,At Risk,Moderate,43.92857142857143,506,15.0,False,Not selected: rank 506 exceeds budget capacity (333)
+17963,Inactive Customers,643.16,4,160.79,472,11.238095238095235,100.0,Critical,Moderate,43.814655172413794,507,15.0,False,Not selected: rank 507 exceeds budget capacity (333)
+12352,Champions,2849.84,10,284.98400000000004,37,2.242424242424242,56.060606060606055,At Risk,Limited,43.79926108374384,508,15.0,False,Not selected: rank 508 exceeds budget capacity (333)
+16795,Inactive Customers,2477.29,3,825.7633333333333,366,2.30188679245283,57.54716981132076,At Risk,Limited,43.73152709359607,509,15.0,False,Not selected: rank 509 exceeds budget capacity (333)
+17239,Inactive Customers,1189.45,4,297.3625,313,4.173333333333333,100.0,Critical,Moderate,43.660714285714285,510,15.0,False,Not selected: rank 510 exceeds budget capacity (333)
+14478,Inactive Customers,1276.66,4,319.165,383,3.682692307692308,92.0673076923077,Critical,Moderate,43.64224137931035,511,15.0,False,Not selected: rank 511 exceeds budget capacity (333)
+15420,Inactive Customers,743.0,6,123.83333333333331,435,9.0625,100.0,Critical,Moderate,43.63916256157635,512,15.0,False,Not selected: rank 512 exceeds budget capacity (333)
+16699,Inactive Customers,994.6,7,142.0857142857143,381,6.145161290322581,100.0,Critical,Moderate,43.608374384236456,513,15.0,False,Not selected: rank 513 exceeds budget capacity (333)
+15108,Champions,1300.25,4,325.0625,142,3.55,88.75,Critical,Moderate,43.58682266009852,514,15.0,False,Not selected: rank 514 exceeds budget capacity (333)
+16702,Inactive Customers,1110.83,4,277.7075,416,4.674157303370786,100.0,Critical,Moderate,43.57450738916256,515,15.0,False,Not selected: rank 515 exceeds budget capacity (333)
+13447,Champions,1129.14,3,376.38000000000005,24,4.0,100.0,Critical,Limited,43.47906403940887,516,15.0,False,Not selected: rank 516 exceeds budget capacity (333)
+13922,Inactive Customers,865.2,3,288.40000000000003,352,6.068965517241379,100.0,Critical,Limited,43.46059113300493,517,15.0,False,Not selected: rank 517 exceeds budget capacity (333)
+14745,Champions,2551.41,12,212.6175,113,2.6904761904761907,67.26190476190477,At Risk,Limited,43.4051724137931,518,15.0,False,Not selected: rank 518 exceeds budget capacity (333)
+12389,Inactive Customers,1433.33,3,477.7766666666666,403,3.185770750988142,79.64426877470355,Critical,Limited,43.38054187192118,519,15.0,False,Not selected: rank 519 exceeds budget capacity (333)
+13492,Champions,1269.84,3,423.28,137,3.5128205128205128,87.82051282051282,Critical,Limited,43.36206896551724,520,15.0,False,Not selected: rank 520 exceeds budget capacity (333)
+17356,Inactive Customers,946.47,5,189.294,312,6.303030303030303,100.0,Critical,Limited,43.352832512315274,521,15.0,False,Not selected: rank 521 exceeds budget capacity (333)
+13346,Inactive Customers,299.4,6,49.9,463,14.030303030303031,100.0,Critical,Moderate,43.32512315270935,522,15.0,False,Not selected: rank 522 exceeds budget capacity (333)
+16798,Inactive Customers,841.16,3,280.38666666666666,555,6.342857142857143,100.0,Critical,Limited,43.2512315270936,523,15.0,False,Not selected: rank 523 exceeds budget capacity (333)
+15381,Champions,1890.57,5,378.114,214,2.4739884393063583,61.84971098265896,At Risk,Moderate,43.24199507389162,524,15.0,False,Not selected: rank 524 exceeds budget capacity (333)
+17358,Inactive Customers,861.01,5,172.202,304,6.988505747126437,100.0,Critical,Limited,43.21120689655173,525,15.0,False,Not selected: rank 525 exceeds budget capacity (333)
+14228,Inactive Customers,745.5,3,248.5,438,8.036697247706423,100.0,Critical,Limited,43.14039408866995,526,15.0,False,Not selected: rank 526 exceeds budget capacity (333)
+14403,Champions,1880.51,6,313.4183333333333,131,2.62,65.5,At Risk,Limited,43.09729064039409,527,15.0,False,Not selected: rank 527 exceeds budget capacity (333)
+13491,Champions,4566.56,27,169.13185185185188,52,2.4761904761904763,61.90476190476191,At Risk,Moderate,43.014162561576356,528,15.0,False,Not selected: rank 528 exceeds budget capacity (333)
+15976,Champions,1694.41,6,282.4016666666667,166,2.9642857142857144,74.10714285714286,At Risk,Moderate,42.9679802955665,529,15.0,False,Not selected: rank 529 exceeds budget capacity (333)
+14343,Inactive Customers,1079.66,4,269.915,422,4.795454545454546,100.0,Critical,Moderate,42.96490147783251,530,15.0,False,Not selected: rank 530 exceeds budget capacity (333)
+14172,Inactive Customers,369.02,3,123.00666666666666,606,32.75675675675676,100.0,Critical,Limited,42.93103448275862,531,15.0,False,Not selected: rank 531 exceeds budget capacity (333)
+16756,Champions,1312.37,7,187.48142857142855,215,4.174757281553398,100.0,Critical,Moderate,42.80788177339902,532,15.0,False,Not selected: rank 532 exceeds budget capacity (333)
+14256,Champions,2460.79,5,492.158,261,2.0551181102362204,51.37795275590551,At Risk,Moderate,42.73091133004926,533,15.0,False,Not selected: rank 533 exceeds budget capacity (333)
+16787,Inactive Customers,1017.53,4,254.3825,398,5.1688311688311686,100.0,Critical,Moderate,42.66317733990148,534,15.0,False,Not selected: rank 534 exceeds budget capacity (333)
+17317,Champions,2600.34,3,866.7800000000001,47,2.186046511627907,54.65116279069767,At Risk,Limited,42.62315270935961,535,15.0,False,Not selected: rank 535 exceeds budget capacity (333)
+13811,Inactive Customers,814.5,3,271.5,184,6.571428571428571,100.0,Critical,Limited,42.58620689655172,536,15.0,False,Not selected: rank 536 exceeds budget capacity (333)
+15881,Inactive Customers,501.39,5,100.278,313,12.038461538461538,100.0,Critical,Limited,42.54002463054187,537,15.0,False,Not selected: rank 537 exceeds budget capacity (333)
+16167,Inactive Customers,1386.12,5,277.22400000000005,415,3.4297520661157024,85.74380165289256,Critical,Moderate,42.48460591133005,538,15.0,False,Not selected: rank 538 exceeds budget capacity (333)
+13872,Inactive Customers,919.57,3,306.52333333333337,528,5.333333333333333,100.0,Critical,Limited,42.45073891625616,539,15.0,False,Not selected: rank 539 exceeds budget capacity (333)
+14872,Inactive Customers,816.6,3,272.2,484,6.453333333333333,100.0,Critical,Limited,42.43226600985221,540,15.0,False,Not selected: rank 540 exceeds budget capacity (333)
+14850,Champions,1770.96,7,252.99428571428567,312,2.943396226415094,73.58490566037736,At Risk,Moderate,42.19211822660098,541,15.0,False,Not selected: rank 541 exceeds budget capacity (333)
+16155,Inactive Customers,796.9,5,159.38,382,7.346153846153846,100.0,Critical,Moderate,42.189039408866996,542,15.0,False,Not selected: rank 542 exceeds budget capacity (333)
+17179,Champions,1507.26,6,251.21,179,3.314814814814815,82.87037037037037,Critical,Moderate,42.112068965517246,543,15.0,False,Not selected: rank 543 exceeds budget capacity (333)
+15827,Champions,3794.07,28,135.5025,74,2.740740740740741,68.51851851851852,At Risk,Moderate,42.09051724137931,544,15.0,False,Not selected: rank 544 exceeds budget capacity (333)
+16395,Champions,3518.41,14,251.315,61,2.103448275862069,52.58620689655172,At Risk,Limited,41.99507389162561,545,15.0,False,Not selected: rank 545 exceeds budget capacity (333)
+13442,Inactive Customers,419.87,3,139.95666666666668,668,18.816901408450704,100.0,Critical,Limited,41.92118226600986,546,15.0,False,Not selected: rank 546 exceeds budget capacity (333)
+14182,Inactive Customers,678.77,4,169.6925,444,9.06122448979592,100.0,Critical,Moderate,41.918103448275865,547,15.0,False,Not selected: rank 547 exceeds budget capacity (333)
+14413,Inactive Customers,764.52,4,191.13,363,7.5625,100.0,Critical,Limited,41.801108374384235,548,15.0,False,Not selected: rank 548 exceeds budget capacity (333)
+17454,Champions,1547.94,10,154.794,193,3.7115384615384617,92.78846153846156,Critical,Strong,41.79802955665025,549,15.0,False,Not selected: rank 549 exceeds budget capacity (333)
+12745,Inactive Customers,925.41,3,308.47,487,4.969387755102041,100.0,Critical,Limited,41.71182266009853,550,15.0,False,Not selected: rank 550 exceeds budget capacity (333)
+16827,Inactive Customers,392.13,5,78.426,394,12.3125,100.0,Critical,Limited,41.67179802955665,551,15.0,False,Not selected: rank 551 exceeds budget capacity (333)
+16835,Champions,1538.41,6,256.4016666666667,129,3.1463414634146343,78.65853658536585,Critical,Limited,41.650246305418726,552,15.0,False,Not selected: rank 552 exceeds budget capacity (333)
+17961,Champions,2994.29,100,29.9429,22,3.142857142857143,78.57142857142857,Critical,Moderate,41.650246305418726,553,15.0,False,Not selected: rank 553 exceeds budget capacity (333)
+15312,Champions,2930.19,12,244.1825,76,2.235294117647059,55.88235294117647,At Risk,Moderate,41.508620689655174,554,15.0,False,Not selected: rank 554 exceeds budget capacity (333)
+15402,Champions,1830.54,6,305.09,149,2.4833333333333334,62.083333333333336,At Risk,Moderate,41.42241379310345,555,15.0,False,Not selected: rank 555 exceeds budget capacity (333)
+16980,Inactive Customers,1422.8300000000002,3,474.2766666666667,256,2.959537572254335,73.98843930635837,At Risk,Limited,41.3423645320197,556,15.0,False,Not selected: rank 556 exceeds budget capacity (333)
+13965,Inactive Customers,996.61,3,332.2033333333333,477,4.202643171806168,100.0,Critical,Limited,41.330049261083744,557,15.0,False,Not selected: rank 557 exceeds budget capacity (333)
+13501,Champions,2885.11,3,961.7033333333334,289,2.049645390070922,51.24113475177305,At Risk,Limited,41.330049261083744,558,15.0,False,Not selected: rank 558 exceeds budget capacity (333)
+14021,Champions,1716.58,7,245.22571428571428,156,2.9158878504672896,72.89719626168224,At Risk,Strong,41.206896551724135,559,15.0,False,Not selected: rank 559 exceeds budget capacity (333)
+17380,Inactive Customers,645.0,3,215.0,435,8.7,100.0,Critical,Limited,41.15147783251231,560,15.0,False,Not selected: rank 560 exceeds budget capacity (333)
+16048,Inactive Customers,1075.23,4,268.8075,374,4.25,100.0,Critical,Limited,40.92056650246306,561,15.0,False,Not selected: rank 561 exceeds budget capacity (333)
+16387,Inactive Customers,882.46,5,176.49200000000002,323,5.872727272727273,100.0,Critical,Moderate,40.89593596059113,562,15.0,False,Not selected: rank 562 exceeds budget capacity (333)
+13479,Inactive Customers,851.37,4,212.8425,201,5.911764705882353,100.0,Critical,Limited,40.84051724137932,563,15.0,False,Not selected: rank 563 exceeds budget capacity (333)
+13156,Inactive Customers,1586.54,3,528.8466666666667,386,2.6529209621993126,66.32302405498281,At Risk,Limited,40.83128078817734,564,15.0,False,Not selected: rank 564 exceeds budget capacity (333)
+15439,Inactive Customers,1269.05,4,317.2625,405,3.253012048192771,81.32530120481928,Critical,Limited,40.729679802955665,565,15.0,False,Not selected: rank 565 exceeds budget capacity (333)
+14949,Inactive Customers,515.0,4,128.75,470,11.19047619047619,100.0,Critical,Moderate,40.65578817733991,566,15.0,False,Not selected: rank 566 exceeds budget capacity (333)
+16619,Champions,1938.33,4,484.5825,264,2.2,55.00000000000001,At Risk,Moderate,40.35406403940887,567,15.0,False,Not selected: rank 567 exceeds budget capacity (333)
+13304,Inactive Customers,1217.99,4,304.4975,352,3.3846153846153846,84.61538461538461,Critical,Moderate,40.274014778325125,568,15.0,False,Not selected: rank 568 exceeds budget capacity (333)
+14231,Champions,1235.62,4,308.90500000000003,184,3.2857142857142856,82.14285714285714,Critical,Moderate,40.26169950738917,569,15.0,False,Not selected: rank 569 exceeds budget capacity (333)
+13911,Champions,4234.99,20,211.7495,58,2.071428571428572,51.78571428571429,At Risk,Moderate,40.258620689655174,570,15.0,False,Not selected: rank 570 exceeds budget capacity (333)
+14127,Champions,1900.08,6,316.68,123,2.2777777777777777,56.94444444444444,At Risk,Moderate,40.1847290640394,571,15.0,False,Not selected: rank 571 exceeds budget capacity (333)
+14692,Champions,1715.14,12,142.9283333333333,138,3.2857142857142856,82.14285714285714,Critical,Moderate,40.11699507389162,572,15.0,False,Not selected: rank 572 exceeds budget capacity (333)
+16611,Champions,1785.13,6,297.5216666666667,187,2.460526315789474,61.51315789473685,At Risk,Moderate,40.08004926108374,573,15.0,False,Not selected: rank 573 exceeds budget capacity (333)
+14891,Champions,1106.73,4,276.6825,149,3.8205128205128207,95.51282051282053,Critical,Limited,40.05849753694582,574,15.0,False,Not selected: rank 574 exceeds budget capacity (333)
+16027,Champions,2048.36,15,136.55733333333333,92,3.0163934426229506,75.40983606557377,Critical,Moderate,40.027709359605915,575,15.0,False,Not selected: rank 575 exceeds budget capacity (333)
+16436,Inactive Customers,319.14,3,106.38,669,20.584615384615383,100.0,Critical,Limited,39.9692118226601,576,15.0,False,Not selected: rank 576 exceeds budget capacity (333)
+17853,Inactive Customers,1596.29,3,532.0966666666667,408,2.480243161094225,62.00607902735562,At Risk,Limited,39.90147783251231,577,15.0,False,Not selected: rank 577 exceeds budget capacity (333)
+13863,Inactive Customers,1239.55,4,309.8875,248,3.220779220779221,80.51948051948052,Critical,Moderate,39.89839901477833,578,15.0,False,Not selected: rank 578 exceeds budget capacity (333)
+16214,Champions,2038.25,4,509.5625,171,2.0853658536585367,52.13414634146341,At Risk,Moderate,39.88608374384237,579,15.0,False,Not selected: rank 579 exceeds budget capacity (333)
+14305,Champions,1858.96,3,619.6533333333333,72,2.25,56.25,At Risk,Limited,39.78448275862069,580,15.0,False,Not selected: rank 580 exceeds budget capacity (333)
+12891,Champions,840.5,11,76.4090909090909,186,5.470588235294118,100.0,Critical,Moderate,39.664408866995075,581,15.0,False,Not selected: rank 581 exceeds budget capacity (333)
+13613,Inactive Customers,1039.85,5,207.97000000000003,453,4.355769230769231,100.0,Critical,Limited,39.60899014778325,582,15.0,False,Not selected: rank 582 exceeds budget capacity (333)
+15334,Inactive Customers,350.82,3,116.94,157,18.47058823529412,100.0,Critical,Limited,39.59359605911331,583,15.0,False,Not selected: rank 583 exceeds budget capacity (333)
+16658,Inactive Customers,814.07,6,135.67833333333334,369,5.951612903225806,100.0,Critical,Moderate,39.58743842364532,584,15.0,False,Not selected: rank 584 exceeds budget capacity (333)
+17980,Champions,1012.72,4,253.18,166,4.256410256410256,100.0,Critical,Moderate,39.572044334975374,585,15.0,False,Not selected: rank 585 exceeds budget capacity (333)
+17281,Inactive Customers,797.8499999999999,6,132.975,375,6.048387096774194,100.0,Critical,Strong,39.433497536945815,586,15.0,False,Not selected: rank 586 exceeds budget capacity (333)
+14061,Inactive Customers,917.43,3,305.81,508,4.398268398268399,100.0,Critical,Limited,39.35960591133005,587,15.0,False,Not selected: rank 587 exceeds budget capacity (333)
+16650,Champions,1916.11,7,273.73,72,2.3225806451612905,58.06451612903226,At Risk,Limited,39.03325123152709,588,15.0,False,Not selected: rank 588 exceeds budget capacity (333)
+15879,Inactive Customers,1137.8,4,284.45,405,3.4615384615384617,86.53846153846155,Critical,Moderate,38.98091133004926,589,15.0,False,Not selected: rank 589 exceeds budget capacity (333)
+13497,Champions,1320.33,6,220.055,283,3.2906976744186047,82.26744186046511,Critical,Moderate,38.92857142857142,590,15.0,False,Not selected: rank 590 exceeds budget capacity (333)
+17460,Champions,2228.27,16,139.266875,95,2.794117647058824,69.85294117647058,At Risk,Moderate,38.85775862068965,591,15.0,False,Not selected: rank 591 exceeds budget capacity (333)
+13154,Inactive Customers,1624.84,3,541.6133333333333,400,2.380952380952381,59.523809523809526,At Risk,Limited,38.786945812807886,592,15.0,False,Not selected: rank 592 exceeds budget capacity (333)
+17362,Champions,1024.04,7,146.29142857142855,240,4.444444444444445,100.0,Critical,Moderate,38.71305418719212,593,15.0,False,Not selected: rank 593 exceeds budget capacity (333)
+17742,Champions,2098.48,11,190.7709090909091,114,2.505494505494505,62.63736263736264,At Risk,Moderate,38.70997536945813,594,15.0,False,Not selected: rank 594 exceeds budget capacity (333)
+14870,Champions,1838.95,6,306.4916666666667,262,2.2297872340425533,55.74468085106383,At Risk,Moderate,38.44211822660098,595,15.0,False,Not selected: rank 595 exceeds budget capacity (333)
+15323,Inactive Customers,434.6,3,144.86666666666667,563,11.373737373737374,100.0,Critical,Limited,38.368226600985224,596,15.0,False,Not selected: rank 596 exceeds budget capacity (333)
+17438,Champions,1422.77,5,284.554,254,2.745945945945946,68.64864864864865,At Risk,Moderate,38.30357142857142,597,15.0,False,Not selected: rank 597 exceeds budget capacity (333)
+17372,Champions,4347.31,28,155.26107142857146,41,2.1578947368421053,53.94736842105263,At Risk,Moderate,38.161945812807886,598,15.0,False,Not selected: rank 598 exceeds budget capacity (333)
+15855,Champions,1052.72,6,175.45333333333335,137,4.029411764705882,100.0,Critical,Limited,38.04187192118227,599,15.0,False,Not selected: rank 599 exceeds budget capacity (333)
+16124,Inactive Customers,1772.49,4,443.1225,318,2.134228187919463,53.355704697986575,At Risk,Moderate,38.03879310344828,600,15.0,False,Not selected: rank 600 exceeds budget capacity (333)
+14779,Inactive Customers,386.15,3,128.71666666666667,281,13.069767441860463,100.0,Critical,Limited,38.00492610837439,601,15.0,False,Not selected: rank 601 exceeds budget capacity (333)
+15207,Inactive Customers,683.9200000000001,3,227.97333333333336,417,6.366412213740458,100.0,Critical,Limited,38.004926108374384,602,15.0,False,Not selected: rank 602 exceeds budget capacity (333)
+14454,Inactive Customers,977.3,5,195.46,377,4.308571428571429,100.0,Critical,Moderate,38.00184729064039,603,15.0,False,Not selected: rank 603 exceeds budget capacity (333)
+16654,Champions,1711.47,8,213.93375,142,2.581818181818182,64.54545454545455,At Risk,Strong,37.97413793103448,604,15.0,False,Not selected: rank 604 exceeds budget capacity (333)
+14585,Champions,1143.27,5,228.654,51,3.5172413793103448,87.93103448275862,Critical,Limited,37.90024630541872,605,15.0,False,Not selected: rank 605 exceeds budget capacity (333)
+13399,Inactive Customers,275.4,3,91.8,465,16.90909090909091,100.0,Critical,Limited,37.8756157635468,606,15.0,False,Not selected: rank 606 exceeds budget capacity (333)
+16172,Champions,1884.55,8,235.56875,96,2.4,60.0,At Risk,Limited,37.80788177339902,607,15.0,False,Not selected: rank 607 exceeds budget capacity (333)
+16226,Inactive Customers,672.1700000000001,5,134.43400000000003,204,6.476190476190476,100.0,Critical,Limited,37.66933497536946,608,15.0,False,Not selected: rank 608 exceeds budget capacity (333)
+16112,Inactive Customers,195.74,4,48.935,144,12.0,100.0,Critical,Limited,37.64470443349754,609,15.0,False,Not selected: rank 609 exceeds budget capacity (333)
+17740,Inactive Customers,426.9,6,71.14999999999999,390,7.8,100.0,Critical,Moderate,37.573891625615765,610,15.0,False,Not selected: rank 610 exceeds budget capacity (333)
+14206,Inactive Customers,1185.01,3,395.0033333333333,240,2.9447852760736195,73.61963190184049,At Risk,Limited,37.51847290640394,611,15.0,False,Not selected: rank 611 exceeds budget capacity (333)
+16943,Champions,1299.49,5,259.898,212,2.9859154929577465,74.64788732394366,At Risk,Moderate,37.459975369458135,612,15.0,False,Not selected: rank 612 exceeds budget capacity (333)
+13368,Inactive Customers,1121.5,4,280.375,257,3.3376623376623376,83.44155844155844,Critical,Moderate,37.441502463054185,613,15.0,False,Not selected: rank 613 exceeds budget capacity (333)
+17500,Champions,1138.0,3,379.3333333333333,18,3.0,75.0,Critical,Limited,37.38916256157636,614,15.0,False,Not selected: rank 614 exceeds budget capacity (333)
+16060,Inactive Customers,541.95,3,180.65,401,8.53191489361702,100.0,Critical,Limited,37.24137931034483,615,15.0,False,Not selected: rank 615 exceeds budget capacity (333)
+14350,Inactive Customers,972.03,3,324.01,275,3.525641025641025,88.14102564102564,Critical,Limited,37.22906403940887,616,15.0,False,Not selected: rank 616 exceeds budget capacity (333)
+17429,Champions,1357.46,5,271.492,129,2.8666666666666667,71.66666666666667,At Risk,Moderate,37.17672413793103,617,15.0,False,Not selected: rank 617 exceeds budget capacity (333)
+12889,Inactive Customers,385.46,4,96.365,382,10.052631578947368,100.0,Critical,Moderate,37.00431034482759,618,15.0,False,Not selected: rank 618 exceeds budget capacity (333)
+13333,Inactive Customers,1015.74,3,338.58,412,3.336032388663968,83.40080971659918,Critical,Limited,36.939655172413794,619,15.0,False,Not selected: rank 619 exceeds budget capacity (333)
+14248,Inactive Customers,1032.95,3,344.31666666666666,319,3.238578680203046,80.96446700507614,Critical,Limited,36.87192118226601,620,15.0,False,Not selected: rank 620 exceeds budget capacity (333)
+17683,Inactive Customers,819.01,3,273.00333333333333,386,4.568047337278107,100.0,Critical,Limited,36.83497536945813,621,15.0,False,Not selected: rank 621 exceeds budget capacity (333)
+15885,Champions,1951.82,15,130.12133333333333,93,2.776119402985074,69.40298507462687,At Risk,Limited,36.770320197044335,622,15.0,False,Not selected: rank 622 exceeds budget capacity (333)
+17849,Champions,1063.76,8,132.97,219,3.842105263157895,96.05263157894736,Critical,Moderate,36.57019704433498,623,15.0,False,Not selected: rank 623 exceeds budget capacity (333)
+15945,Inactive Customers,827.27,4,206.8175,366,4.815789473684211,100.0,Critical,Moderate,36.51169950738916,624,15.0,False,Not selected: rank 624 exceeds budget capacity (333)
+16565,Inactive Customers,773.05,4,193.2625,365,5.2898550724637685,100.0,Critical,Moderate,36.4378078817734,625,15.0,False,Not selected: rank 625 exceeds budget capacity (333)
+17342,Inactive Customers,1227.54,4,306.885,380,2.857142857142857,71.42857142857143,At Risk,Moderate,36.39470443349754,626,15.0,False,Not selected: rank 626 exceeds budget capacity (333)
+14220,Champions,1515.0,4,378.75,248,2.234234234234234,55.85585585585585,At Risk,Moderate,36.22844827586207,627,15.0,False,Not selected: rank 627 exceeds budget capacity (333)
+16421,Inactive Customers,526.27,3,175.42333333333332,377,8.10752688172043,100.0,Critical,Limited,36.22536945812808,628,15.0,False,Not selected: rank 628 exceeds budget capacity (333)
+15346,Inactive Customers,596.12,3,198.70666666666668,333,6.727272727272728,100.0,Critical,Limited,36.139162561576356,629,15.0,False,Not selected: rank 629 exceeds budget capacity (333)
+12573,Inactive Customers,717.41,5,143.482,228,5.560975609756097,100.0,Critical,Limited,36.099137931034484,630,15.0,False,Not selected: rank 630 exceeds budget capacity (333)
+12956,Inactive Customers,521.89,4,130.4725,307,7.871794871794871,100.0,Critical,Limited,36.04371921182266,631,15.0,False,Not selected: rank 631 exceeds budget capacity (333)
+13770,Inactive Customers,785.37,4,196.3425,423,4.976470588235294,100.0,Critical,Moderate,35.951354679802954,632,15.0,False,Not selected: rank 632 exceeds budget capacity (333)
+12866,Inactive Customers,1227.35,3,409.1166666666666,284,2.593607305936073,64.84018264840182,At Risk,Limited,35.80665024630542,633,15.0,False,Not selected: rank 633 exceeds budget capacity (333)
+17003,Inactive Customers,828.21,4,207.0525,403,4.579545454545454,100.0,Critical,Limited,35.77894088669951,634,15.0,False,Not selected: rank 634 exceeds budget capacity (333)
+16866,Inactive Customers,207.74,3,69.24666666666666,141,13.428571428571429,100.0,Critical,Limited,35.720443349753694,635,15.0,False,Not selected: rank 635 exceeds budget capacity (333)
+16832,Inactive Customers,417.61,5,83.522,185,7.551020408163265,100.0,Critical,Limited,35.63115763546798,636,15.0,False,Not selected: rank 636 exceeds budget capacity (333)
+16234,Inactive Customers,333.18,3,111.06,477,11.223529411764703,100.0,Critical,Limited,35.46182266009853,637,15.0,False,Not selected: rank 637 exceeds budget capacity (333)
+15591,Inactive Customers,217.9,3,72.63333333333334,583,12.813186813186814,100.0,Critical,Limited,35.45566502463055,638,15.0,False,Not selected: rank 638 exceeds budget capacity (333)
+13725,Champions,1980.56,8,247.57,50,2.083333333333333,52.083333333333336,At Risk,Limited,35.443349753694584,639,15.0,False,Not selected: rank 639 exceeds budget capacity (333)
+18057,Inactive Customers,1188.46,3,396.15333333333336,394,2.653198653198653,66.32996632996633,At Risk,Limited,35.4064039408867,640,15.0,False,Not selected: rank 640 exceeds budget capacity (333)
+18218,Champions,1121.84,4,280.46,212,3.0285714285714285,75.71428571428571,Critical,Moderate,35.360221674876854,641,15.0,False,Not selected: rank 641 exceeds budget capacity (333)
+16138,Inactive Customers,910.35,3,303.45,379,3.5754716981132075,89.38679245283019,Critical,Limited,35.30788177339901,642,15.0,False,Not selected: rank 642 exceeds budget capacity (333)
+14224,Champions,1841.71,9,204.63444444444443,111,2.26530612244898,56.63265306122449,At Risk,Moderate,35.193965517241374,643,15.0,False,Not selected: rank 643 exceeds budget capacity (333)
+14905,Champions,1971.39,8,246.42375,158,2.0789473684210527,51.97368421052632,At Risk,Strong,35.172413793103445,644,15.0,False,Not selected: rank 644 exceeds budget capacity (333)
+13998,Inactive Customers,566.7,3,188.9,447,6.876923076923077,100.0,Critical,Limited,35.104679802955665,645,15.0,False,Not selected: rank 645 exceeds budget capacity (333)
+13891,Inactive Customers,859.21,3,286.40333333333336,379,3.715686274509804,92.8921568627451,Critical,Limited,34.97536945812808,646,15.0,False,Not selected: rank 646 exceeds budget capacity (333)
+17334,Inactive Customers,635.15,3,211.71666666666667,303,5.826923076923077,100.0,Critical,Limited,34.895320197044335,647,15.0,False,Not selected: rank 647 exceeds budget capacity (333)
+17874,Champions,683.46,6,113.91,186,5.314285714285714,100.0,Critical,Limited,34.895320197044335,648,15.0,False,Not selected: rank 648 exceeds budget capacity (333)
+13713,Inactive Customers,740.76,3,246.92,409,4.674285714285714,100.0,Critical,Limited,34.80295566502464,649,15.0,False,Not selected: rank 649 exceeds budget capacity (333)
+16707,Inactive Customers,533.41,4,133.3525,401,6.913793103448276,100.0,Critical,Moderate,34.71366995073892,650,15.0,False,Not selected: rank 650 exceeds budget capacity (333)
+18247,Inactive Customers,839.73,3,279.91,415,3.824884792626728,95.6221198156682,Critical,Limited,34.70443349753695,651,15.0,False,Not selected: rank 651 exceeds budget capacity (333)
+16250,Inactive Customers,791.38,3,263.7933333333333,262,4.192,100.0,Critical,Limited,34.51970443349754,652,15.0,False,Not selected: rank 652 exceeds budget capacity (333)
+16175,Champions,1836.44,7,262.34857142857146,95,2.065217391304348,51.63043478260869,At Risk,Moderate,34.27339901477833,653,15.0,False,Not selected: rank 653 exceeds budget capacity (333)
+14247,Inactive Customers,753.56,5,150.712,279,4.689075630252101,100.0,Critical,Moderate,34.24568965517242,654,15.0,False,Not selected: rank 654 exceeds budget capacity (333)
+15224,Inactive Customers,871.36,5,174.272,359,3.9668508287292816,99.17127071823204,Critical,Moderate,34.21490147783251,655,15.0,False,Not selected: rank 655 exceeds budget capacity (333)
+13585,Inactive Customers,684.54,3,228.18,531,5.105769230769231,100.0,Critical,Limited,34.19950738916256,656,15.0,False,Not selected: rank 656 exceeds budget capacity (333)
+12999,Inactive Customers,455.88,3,151.96,197,8.040816326530612,100.0,Critical,Limited,34.193349753694584,657,15.0,False,Not selected: rank 657 exceeds budget capacity (333)
+14962,Inactive Customers,366.91,4,91.7275,271,8.46875,100.0,Critical,Limited,34.18411330049262,658,15.0,False,Not selected: rank 658 exceeds budget capacity (333)
+16679,Inactive Customers,793.06,3,264.3533333333333,367,4.05524861878453,100.0,Critical,Limited,34.08866995073892,659,15.0,False,Not selected: rank 659 exceeds budget capacity (333)
+15996,Champions,1649.65,7,235.6642857142857,89,2.225,55.625,At Risk,Moderate,33.95935960591133,660,15.0,False,Not selected: rank 660 exceeds budget capacity (333)
+13433,Inactive Customers,658.3199999999999,4,164.57999999999998,502,5.397849462365591,100.0,Critical,Moderate,33.870073891625616,661,15.0,False,Not selected: rank 661 exceeds budget capacity (333)
+15441,Inactive Customers,1254.21,3,418.07,397,2.377245508982036,59.4311377245509,At Risk,Limited,33.75,662,15.0,False,Not selected: rank 662 exceeds budget capacity (333)
+18071,Champions,1428.63,6,238.105,258,2.411214953271028,60.280373831775705,At Risk,Moderate,33.70073891625616,663,15.0,False,Not selected: rank 663 exceeds budget capacity (333)
+17268,Champions,1733.89,11,157.62636363636364,108,2.426966292134832,60.67415730337079,At Risk,Moderate,33.685344827586206,664,15.0,False,Not selected: rank 664 exceeds budget capacity (333)
+16146,Champions,946.38,4,236.595,158,3.4347826086956523,85.86956521739131,Critical,Limited,33.66687192118227,665,15.0,False,Not selected: rank 665 exceeds budget capacity (333)
+16390,Inactive Customers,467.5,3,155.83333333333334,537,7.510489510489511,100.0,Critical,Limited,33.57142857142857,666,15.0,False,Not selected: rank 666 exceeds budget capacity (333)
+14813,Inactive Customers,1041.79,4,260.4475,370,3.070539419087137,76.76348547717843,Critical,Limited,33.45135467980296,667,15.0,False,Not selected: rank 667 exceeds budget capacity (333)
+13382,Champions,1387.58,5,277.516,281,2.293877551020408,57.3469387755102,At Risk,Moderate,33.32820197044335,668,15.0,False,Not selected: rank 668 exceeds budget capacity (333)
+15180,Inactive Customers,904.43,3,301.4766666666667,368,3.315315315315315,82.88288288288288,Critical,Limited,33.32512315270936,669,15.0,False,Not selected: rank 669 exceeds budget capacity (333)
+14479,Inactive Customers,1299.11,4,324.7775,254,2.267857142857143,56.69642857142857,At Risk,Moderate,33.11268472906404,670,15.0,False,Not selected: rank 670 exceeds budget capacity (333)
+12651,Inactive Customers,377.75,4,94.4375,335,7.613636363636363,100.0,Critical,Moderate,33.0942118226601,671,15.0,False,Not selected: rank 671 exceeds budget capacity (333)
+16254,Inactive Customers,967.44,3,322.48,379,2.984251968503937,74.60629921259843,At Risk,Limited,33.07881773399015,672,15.0,False,Not selected: rank 672 exceeds budget capacity (333)
+14942,Inactive Customers,746.56,4,186.64,402,4.417582417582418,100.0,Critical,Moderate,33.0018472906404,673,15.0,False,Not selected: rank 673 exceeds budget capacity (333)
+14434,Champions,1372.8,6,228.8,22,2.4444444444444446,61.11111111111112,At Risk,Strong,32.93103448275861,674,15.0,False,Not selected: rank 674 exceeds budget capacity (333)
+16872,Champions,1213.13,6,202.18833333333336,78,2.7857142857142856,69.64285714285714,At Risk,Limited,32.900246305418726,675,15.0,False,Not selected: rank 675 exceeds budget capacity (333)
+13795,Inactive Customers,836.3,4,209.075,389,3.813725490196079,95.34313725490196,Critical,Moderate,32.81096059113301,676,15.0,False,Not selected: rank 676 exceeds budget capacity (333)
+13190,Inactive Customers,570.66,3,190.22,545,5.797872340425532,100.0,Critical,Limited,32.79556650246305,677,15.0,False,Not selected: rank 677 exceeds budget capacity (333)
+14355,Inactive Customers,1014.45,3,338.15000000000003,366,2.7938931297709924,69.8473282442748,At Risk,Limited,32.54926108374384,678,15.0,False,Not selected: rank 678 exceeds budget capacity (333)
+13217,Inactive Customers,666.48,4,166.62,123,4.92,100.0,Critical,Limited,32.527709359605915,679,15.0,False,Not selected: rank 679 exceeds budget capacity (333)
+17580,Inactive Customers,541.02,5,108.204,253,5.5,100.0,Critical,Moderate,32.466133004926114,680,15.0,False,Not selected: rank 680 exceeds budget capacity (333)
+13976,Champions,1192.36,4,298.09,207,2.4642857142857144,61.60714285714286,At Risk,Moderate,32.35529556650247,681,15.0,False,Not selected: rank 681 exceeds budget capacity (333)
+14679,Inactive Customers,1289.44,3,429.8133333333333,382,2.182857142857143,54.57142857142857,At Risk,Limited,32.29679802955665,682,15.0,False,Not selected: rank 682 exceeds budget capacity (333)
+18106,Champions,1441.06,6,240.17666666666665,330,2.2448979591836733,56.12244897959183,At Risk,Moderate,32.1551724137931,683,15.0,False,Not selected: rank 683 exceeds budget capacity (333)
+14450,Champions,1128.44,7,161.2057142857143,181,2.9672131147540983,74.18032786885246,At Risk,Limited,32.019704433497544,684,15.0,False,Not selected: rank 684 exceeds budget capacity (333)
+12693,Champions,1703.02,7,243.28857142857143,128,2.031746031746032,50.79365079365079,At Risk,Strong,31.945812807881772,685,15.0,False,Not selected: rank 685 exceeds budget capacity (333)
+17801,Inactive Customers,770.03,3,256.6766666666667,452,3.7666666666666666,94.16666666666669,Critical,Limited,31.9396551724138,686,15.0,False,Not selected: rank 686 exceeds budget capacity (333)
+18039,Inactive Customers,548.22,4,137.055,375,5.514705882352941,100.0,Critical,Moderate,31.73953201970444,687,15.0,False,Not selected: rank 687 exceeds budget capacity (333)
+16890,Inactive Customers,285.41,3,95.13666666666668,477,9.0,100.0,Critical,Limited,31.711822660098527,688,15.0,False,Not selected: rank 688 exceeds budget capacity (333)
+14682,Champions,1514.81,6,252.46833333333333,188,2.1123595505617976,52.80898876404494,At Risk,Moderate,31.6256157635468,689,15.0,False,Not selected: rank 689 exceeds budget capacity (333)
+14352,Champions,1078.96,4,269.74,158,2.7241379310344827,68.10344827586206,At Risk,Limited,31.47475369458129,690,15.0,False,Not selected: rank 690 exceeds budget capacity (333)
+17370,Inactive Customers,446.18,4,111.545,73,6.083333333333333,100.0,Critical,Limited,31.394704433497537,691,15.0,False,Not selected: rank 691 exceeds budget capacity (333)
+12722,Champions,997.63,4,249.4075,86,2.9655172413793105,74.13793103448276,At Risk,Moderate,31.382389162561573,692,15.0,False,Not selected: rank 692 exceeds budget capacity (333)
+13925,Champions,678.25,4,169.5625,93,4.428571428571429,100.0,Critical,Limited,31.370073891625623,693,15.0,False,Not selected: rank 693 exceeds budget capacity (333)
+16378,Inactive Customers,362.95,3,120.98333333333332,248,7.873015873015873,100.0,Critical,Limited,31.243842364532025,694,15.0,False,Not selected: rank 694 exceeds budget capacity (333)
+12450,Champions,688.2,5,137.64,157,4.1866666666666665,100.0,Critical,Limited,31.117610837438427,695,15.0,False,Not selected: rank 695 exceeds budget capacity (333)
+13778,Champions,1124.49,4,281.1225,104,2.4761904761904763,61.90476190476191,At Risk,Limited,31.043719211822662,696,15.0,False,Not selected: rank 696 exceeds budget capacity (333)
+13296,Champions,792.51,6,132.085,138,3.72972972972973,93.24324324324324,Critical,Limited,30.966748768472907,697,15.0,False,Not selected: rank 697 exceeds budget capacity (333)
+14202,Inactive Customers,847.76,3,282.58666666666664,382,3.1440329218106995,78.60082304526749,Critical,Limited,30.79433497536946,698,15.0,False,Not selected: rank 698 exceeds budget capacity (333)
+13415,Inactive Customers,784.17,4,196.0425,473,3.6953125,92.3828125,Critical,Limited,30.766625615763548,699,15.0,False,Not selected: rank 699 exceeds budget capacity (333)
+16471,Inactive Customers,1189.98,4,297.495,275,2.310924369747899,57.77310924369748,At Risk,Moderate,30.76046798029557,700,15.0,False,Not selected: rank 700 exceeds budget capacity (333)
+15652,Champions,1405.94,5,281.188,92,2.067415730337079,51.68539325842697,At Risk,Limited,30.73583743842364,701,15.0,False,Not selected: rank 701 exceeds budget capacity (333)
+14839,Inactive Customers,915.28,3,305.0933333333333,419,2.93006993006993,73.25174825174825,At Risk,Limited,30.677339901477836,702,15.0,False,Not selected: rank 702 exceeds budget capacity (333)
+15644,Inactive Customers,803.54,4,200.885,167,3.5157894736842104,87.89473684210526,Critical,Limited,30.625000000000004,703,15.0,False,Not selected: rank 703 exceeds budget capacity (333)
+17990,Champions,1527.61,6,254.6016666666667,237,2.025641025641025,50.64102564102564,At Risk,Moderate,30.381773399014776,704,15.0,False,Not selected: rank 704 exceeds budget capacity (333)
+17098,Inactive Customers,591.0699999999999,3,197.0233333333333,382,4.80503144654088,100.0,Critical,Limited,30.36330049261084,705,15.0,False,Not selected: rank 705 exceeds budget capacity (333)
+13809,Inactive Customers,679.7,3,226.5666666666667,306,3.9483870967741934,98.70967741935485,Critical,Limited,30.11699507389163,706,15.0,False,Not selected: rank 706 exceeds budget capacity (333)
+12601,Champions,681.26,6,113.54333333333334,190,3.877551020408163,96.93877551020408,Critical,Moderate,29.963054187192117,707,15.0,False,Not selected: rank 707 exceeds budget capacity (333)
+18037,Champions,167.42,15,11.161333333333332,155,3.875,96.875,Critical,Moderate,29.886083743842363,708,15.0,False,Not selected: rank 708 exceeds budget capacity (333)
+16939,Inactive Customers,433.85,3,144.61666666666667,489,6.074534161490683,100.0,Critical,Limited,29.883004926108374,709,15.0,False,Not selected: rank 709 exceeds budget capacity (333)
+13299,Inactive Customers,1218.7,3,406.23333333333335,269,2.069230769230769,51.73076923076923,At Risk,Limited,29.445812807881772,710,15.0,False,Not selected: rank 710 exceeds budget capacity (333)
+13462,Champions,1153.85,5,230.77,253,2.4095238095238094,60.238095238095234,At Risk,Moderate,29.190270935960594,711,15.0,False,Not selected: rank 711 exceeds budget capacity (333)
+15009,Champions,1259.43,3,419.81,13,2.0,50.0,At Risk,Limited,29.174876847290644,712,15.0,False,Not selected: rank 712 exceeds budget capacity (333)
+12817,Inactive Customers,690.98,3,230.32666666666668,282,3.686274509803922,92.15686274509804,Critical,Limited,28.99014778325123,713,15.0,False,Not selected: rank 713 exceeds budget capacity (333)
+17995,Inactive Customers,495.48,3,165.16,282,5.320754716981132,100.0,Critical,Limited,28.9716748768473,714,15.0,False,Not selected: rank 714 exceeds budget capacity (333)
+15447,Inactive Customers,492.88,5,98.576,331,4.661971830985915,100.0,Critical,Moderate,28.96243842364532,715,15.0,False,Not selected: rank 715 exceeds budget capacity (333)
+15038,Champions,1265.41,9,140.60111111111112,59,2.4081632653061225,60.204081632653065,At Risk,Limited,28.87007389162562,716,15.0,False,Not selected: rank 716 exceeds budget capacity (333)
+13729,Inactive Customers,724.73,3,241.57666666666668,436,3.502008032128514,87.55020080321285,Critical,Limited,28.823891625615765,717,15.0,False,Not selected: rank 717 exceeds budget capacity (333)
+14699,Inactive Customers,702.6,4,175.65,215,3.706896551724138,92.67241379310344,Critical,Moderate,28.808497536945815,718,15.0,False,Not selected: rank 718 exceeds budget capacity (333)
+15646,Champions,974.61,5,194.922,158,2.846846846846846,71.17117117117117,At Risk,Moderate,28.72229064039409,719,15.0,False,Not selected: rank 719 exceeds budget capacity (333)
+14616,Inactive Customers,527.78,5,105.556,243,4.418181818181818,100.0,Critical,Moderate,28.642241379310345,720,15.0,False,Not selected: rank 720 exceeds budget capacity (333)
+17421,Inactive Customers,1059.41,3,353.1366666666667,387,2.2177650429799427,55.44412607449857,At Risk,Limited,28.528325123152708,721,15.0,False,Not selected: rank 721 exceeds budget capacity (333)
+16696,Inactive Customers,657.9000000000001,4,164.47500000000002,136,3.8857142857142857,97.14285714285714,Critical,Moderate,28.519088669950744,722,15.0,False,Not selected: rank 722 exceeds budget capacity (333)
+17392,Inactive Customers,585.92,3,195.30666666666664,307,4.263888888888889,100.0,Critical,Limited,28.34975369458128,723,15.0,False,Not selected: rank 723 exceeds budget capacity (333)
+15759,Champions,830.9300000000001,7,118.70428571428572,219,3.128571428571429,78.21428571428571,Critical,Moderate,27.90024630541872,724,15.0,False,Not selected: rank 724 exceeds budget capacity (333)
+13921,Inactive Customers,730.7,4,182.675,403,3.4444444444444446,86.11111111111111,Critical,Moderate,27.730911330049263,725,15.0,False,Not selected: rank 725 exceeds budget capacity (333)
+17023,Inactive Customers,800.18,3,266.72666666666663,418,2.9857142857142858,74.64285714285714,At Risk,Limited,27.666256157635473,726,15.0,False,Not selected: rank 726 exceeds budget capacity (333)
+14199,Inactive Customers,1091.7,4,272.925,219,2.2577319587628866,56.44329896907217,At Risk,Moderate,27.570812807881772,727,15.0,False,Not selected: rank 727 exceeds budget capacity (333)
+13002,Inactive Customers,414.13,3,138.04333333333332,319,5.5,100.0,Critical,Limited,27.51231527093596,728,15.0,False,Not selected: rank 728 exceeds budget capacity (333)
+15535,Champions,1044.37,6,174.0616666666667,174,2.4857142857142858,62.142857142857146,At Risk,Moderate,27.383004926108374,729,15.0,False,Not selected: rank 729 exceeds budget capacity (333)
+13723,Champions,1194.08,6,199.0133333333333,218,2.224489795918368,55.61224489795919,At Risk,Moderate,27.370689655172413,730,15.0,False,Not selected: rank 730 exceeds budget capacity (333)
+13486,Champions,1122.41,3,374.1366666666667,79,2.051948051948052,51.298701298701296,At Risk,Limited,27.352216748768477,731,15.0,False,Not selected: rank 731 exceeds budget capacity (333)
+17724,Champions,1033.0,3,344.3333333333333,72,2.149253731343284,53.73134328358209,At Risk,Limited,27.22290640394089,732,15.0,False,Not selected: rank 732 exceeds budget capacity (333)
+13948,Inactive Customers,548.76,4,137.19,361,4.149425287356322,100.0,Critical,Moderate,27.11514778325124,733,15.0,False,Not selected: rank 733 exceeds budget capacity (333)
+16184,Champions,1158.79,6,193.13166666666663,65,2.2413793103448274,56.03448275862068,At Risk,Moderate,26.63177339901478,734,15.0,False,Not selected: rank 734 exceeds budget capacity (333)
+12414,Champions,952.41,6,158.735,218,2.6265060240963853,65.66265060240963,At Risk,Moderate,26.416256157635466,735,15.0,False,Not selected: rank 735 exceeds budget capacity (333)
+13005,Champions,999.68,4,249.92,174,2.3835616438356166,59.589041095890416,At Risk,Moderate,26.363916256157637,736,15.0,False,Not selected: rank 736 exceeds budget capacity (333)
+15717,Inactive Customers,607.0,5,121.4,235,3.615384615384616,90.3846153846154,Critical,Moderate,26.216133004926107,737,15.0,False,Not selected: rank 737 exceeds budget capacity (333)
+15890,Inactive Customers,535.65,5,107.13,395,3.761904761904762,94.04761904761904,Critical,Limited,25.957512315270936,738,15.0,False,Not selected: rank 738 exceeds budget capacity (333)
+14803,Inactive Customers,845.55,3,281.85,163,2.507692307692308,62.69230769230769,At Risk,Limited,25.899014778325125,739,15.0,False,Not selected: rank 739 exceeds budget capacity (333)
+17382,Champions,902.28,8,112.785,66,2.693877551020408,67.3469387755102,At Risk,Limited,25.8435960591133,740,15.0,False,Not selected: rank 740 exceeds budget capacity (333)
+15283,Inactive Customers,148.33,3,49.443333333333335,391,6.109375,100.0,Critical,Limited,25.646551724137932,741,15.0,False,Not selected: rank 741 exceeds budget capacity (333)
+15055,Inactive Customers,549.12,3,183.04,475,3.8152610441767063,95.38152610441767,Critical,Limited,25.178571428571427,742,15.0,False,Not selected: rank 742 exceeds budget capacity (333)
+15684,Inactive Customers,173.95,3,57.98333333333333,548,5.829787234042553,100.0,Critical,Limited,24.821428571428573,743,15.0,False,Not selected: rank 743 exceeds budget capacity (333)
+13820,Inactive Customers,652.75,3,217.58333333333331,419,3.198473282442748,79.9618320610687,Critical,Limited,24.735221674876847,744,15.0,False,Not selected: rank 744 exceeds budget capacity (333)
+14958,Champions,941.99,6,156.9983333333333,148,2.466666666666667,61.66666666666667,At Risk,Limited,24.63054187192118,745,15.0,False,Not selected: rank 745 exceeds budget capacity (333)
+16947,Champions,955.21,5,191.042,236,2.383838383838384,59.59595959595959,At Risk,Moderate,24.55972906403941,746,15.0,False,Not selected: rank 746 exceeds budget capacity (333)
+17639,Inactive Customers,615.17,6,102.52833333333332,277,3.183908045977012,79.59770114942529,Critical,Moderate,24.217980295566502,747,15.0,False,Not selected: rank 747 exceeds budget capacity (333)
+17616,Champions,1060.8,4,265.2,174,2.071428571428572,51.78571428571429,At Risk,Moderate,24.21490147783251,748,15.0,False,Not selected: rank 748 exceeds budget capacity (333)
+14302,Inactive Customers,742.9000000000001,3,247.63333333333333,431,2.807817589576547,70.19543973941367,At Risk,Limited,24.18103448275862,749,15.0,False,Not selected: rank 749 exceeds budget capacity (333)
+13951,Inactive Customers,674.45,3,224.8166666666667,177,3.0,75.0,Critical,Limited,23.836206896551726,750,15.0,False,Not selected: rank 750 exceeds budget capacity (333)
+17987,Champions,965.44,5,193.088,186,2.282208588957056,57.05521472392638,At Risk,Limited,23.820812807881772,751,15.0,False,Not selected: rank 751 exceeds budget capacity (333)
+17708,Inactive Customers,884.1800000000001,4,221.045,188,2.41025641025641,60.256410256410255,At Risk,Moderate,23.72229064039409,752,15.0,False,Not selected: rank 752 exceeds budget capacity (333)
+17604,Champions,942.38,6,157.06333333333333,218,2.294736842105263,57.36842105263158,At Risk,Strong,23.011083743842363,753,15.0,False,Not selected: rank 753 exceeds budget capacity (333)
+17753,Inactive Customers,382.06,4,95.515,465,3.907563025210084,97.68907563025208,Critical,Limited,22.83559113300492,754,15.0,False,Not selected: rank 754 exceeds budget capacity (333)
+17889,Champions,746.42,7,106.63142857142856,213,2.6296296296296298,65.74074074074075,At Risk,Moderate,22.807881773399018,755,15.0,False,Not selected: rank 755 exceeds budget capacity (333)
+17523,Champions,652.74,4,163.185,12,3.0,75.0,Critical,Limited,22.51539408866995,756,15.0,False,Not selected: rank 756 exceeds budget capacity (333)
+15262,Inactive Customers,418.82,3,139.60666666666663,324,3.9272727272727272,98.1818181818182,Critical,Limited,22.259852216748772,757,15.0,False,Not selected: rank 757 exceeds budget capacity (333)
+16009,Champions,972.11,4,243.0275,23,2.090909090909091,52.27272727272727,At Risk,Limited,22.238300492610836,758,15.0,False,Not selected: rank 758 exceeds budget capacity (333)
+14425,Inactive Customers,661.39,3,220.4633333333333,435,2.871287128712871,71.78217821782178,At Risk,Limited,22.149014778325128,759,15.0,False,Not selected: rank 759 exceeds budget capacity (333)
+13223,Champions,969.12,6,161.52,201,2.161290322580645,54.03225806451613,At Risk,Moderate,21.939655172413794,760,15.0,False,Not selected: rank 760 exceeds budget capacity (333)
+17709,Champions,671.01,5,134.202,170,2.809917355371901,70.24793388429752,At Risk,Limited,21.653325123152708,761,15.0,False,Not selected: rank 761 exceeds budget capacity (333)
+14549,Inactive Customers,913.6,4,228.4,312,2.1666666666666665,54.16666666666666,At Risk,Moderate,21.62869458128079,762,15.0,False,Not selected: rank 762 exceeds budget capacity (333)
+15938,Champions,734.81,9,81.64555555555555,113,2.404255319148936,60.1063829787234,At Risk,Moderate,21.320812807881772,763,15.0,False,Not selected: rank 763 exceeds budget capacity (333)
+16977,Inactive Customers,496.0,4,124.0,396,3.3559322033898304,83.89830508474576,Critical,Limited,21.277709359605907,764,15.0,False,Not selected: rank 764 exceeds budget capacity (333)
+17375,Inactive Customers,660.55,4,165.1375,200,2.857142857142857,71.42857142857143,At Risk,Moderate,21.26539408866995,765,15.0,False,Not selected: rank 765 exceeds budget capacity (333)
+16868,Inactive Customers,384.56,3,128.18666666666667,395,3.969849246231156,99.2462311557789,Critical,Limited,21.23768472906404,766,15.0,False,Not selected: rank 766 exceeds budget capacity (333)
+15070,Inactive Customers,843.25,3,281.0833333333333,373,2.1193181818181817,52.98295454545454,At Risk,Limited,21.200738916256157,767,15.0,False,Not selected: rank 767 exceeds budget capacity (333)
+17374,Inactive Customers,727.11,3,242.37,219,2.4745762711864407,61.86440677966102,At Risk,Limited,21.07758620689655,768,15.0,False,Not selected: rank 768 exceeds budget capacity (333)
+14605,Inactive Customers,921.56,4,230.39,375,2.100840336134454,52.52100840336135,At Risk,Limited,21.02524630541872,769,15.0,False,Not selected: rank 769 exceeds budget capacity (333)
+16473,Inactive Customers,470.83,4,117.7075,165,3.36734693877551,84.18367346938776,Critical,Moderate,20.914408866995075,770,15.0,False,Not selected: rank 770 exceeds budget capacity (333)
+17860,Inactive Customers,943.84,4,235.96,369,2.05,51.24999999999999,At Risk,Limited,20.846674876847292,771,15.0,False,Not selected: rank 771 exceeds budget capacity (333)
+13512,Inactive Customers,713.39,4,178.3475,261,2.533980582524272,63.3495145631068,At Risk,Moderate,20.766625615763548,772,15.0,False,Not selected: rank 772 exceeds budget capacity (333)
+13452,Inactive Customers,729.8,3,243.26666666666665,260,2.4413145539906105,61.03286384976526,At Risk,Limited,20.757389162561577,773,15.0,False,Not selected: rank 773 exceeds budget capacity (333)
+13957,Inactive Customers,458.25,3,152.75,418,3.4688796680497926,86.72199170124482,Critical,Limited,20.683497536945815,774,15.0,False,Not selected: rank 774 exceeds budget capacity (333)
+17194,Inactive Customers,812.5,3,270.8333333333333,274,2.132295719844358,53.30739299610895,At Risk,Limited,20.01231527093596,775,15.0,False,Not selected: rank 775 exceeds budget capacity (333)
+17765,Inactive Customers,524.0,4,131.0,159,3.0576923076923075,76.4423076923077,Critical,Moderate,19.941502463054185,776,15.0,False,Not selected: rank 776 exceeds budget capacity (333)
+13679,Inactive Customers,281.26,3,93.75333333333332,494,4.082644628099174,100.0,Critical,Limited,19.901477832512317,777,15.0,False,Not selected: rank 777 exceeds budget capacity (333)
+17212,Inactive Customers,794.41,3,264.80333333333334,254,2.180257510729614,54.506437768240346,At Risk,Limited,19.858374384236456,778,15.0,False,Not selected: rank 778 exceeds budget capacity (333)
+14504,Champions,673.26,4,168.315,48,2.526315789473684,63.1578947368421,At Risk,Limited,19.658251231527093,779,15.0,False,Not selected: rank 779 exceeds budget capacity (333)
+13684,Inactive Customers,594.88,4,148.72,286,2.723809523809524,68.0952380952381,At Risk,Moderate,18.851600985221676,780,15.0,False,Not selected: rank 780 exceeds budget capacity (333)
+18002,Inactive Customers,244.37,4,61.0925,376,3.357142857142857,83.92857142857143,Critical,Moderate,18.26046798029557,781,15.0,False,Not selected: rank 781 exceeds budget capacity (333)
+16356,Inactive Customers,415.87,6,69.31166666666667,198,2.6577181208053693,66.44295302013423,At Risk,Moderate,17.980295566502463,782,15.0,False,Not selected: rank 782 exceeds budget capacity (333)
+17251,Inactive Customers,798.98,3,266.32666666666665,363,2.005524861878453,50.13812154696132,At Risk,Limited,17.586206896551726,783,15.0,False,Not selected: rank 783 exceeds budget capacity (333)
+16792,Inactive Customers,623.46,5,124.692,283,2.439655172413793,60.991379310344826,At Risk,Moderate,17.373768472906402,784,15.0,False,Not selected: rank 784 exceeds budget capacity (333)
+17707,Champions,609.3000000000001,8,76.16250000000001,186,2.2142857142857144,55.35714285714286,At Risk,Moderate,17.198275862068964,785,15.0,False,Not selected: rank 785 exceeds budget capacity (333)
+12829,Inactive Customers,385.3,3,128.43333333333334,337,3.149532710280374,78.73831775700934,Critical,Limited,16.268472906403943,786,15.0,False,Not selected: rank 786 exceeds budget capacity (333)
+14592,Inactive Customers,557.94,3,185.98,36,2.4827586206896552,62.06896551724138,At Risk,Limited,16.089901477832512,787,15.0,False,Not selected: rank 787 exceeds budget capacity (333)
+14529,Inactive Customers,578.61,3,192.87,61,2.44,61.0,At Risk,Limited,15.892857142857144,788,15.0,False,Not selected: rank 788 exceeds budget capacity (333)
+16806,Champions,762.16,4,190.54,104,2.0392156862745097,50.98039215686274,At Risk,Moderate,15.674261083743843,789,15.0,False,Not selected: rank 789 exceeds budget capacity (333)
+18232,Champions,592.97,4,148.2425,82,2.342857142857143,58.57142857142858,At Risk,Moderate,15.391009852216747,790,15.0,False,Not selected: rank 790 exceeds budget capacity (333)
+15624,Inactive Customers,588.13,4,147.0325,117,2.34,58.5,At Risk,Moderate,15.20628078817734,791,15.0,False,Not selected: rank 791 exceeds budget capacity (333)
+17615,Champions,721.8,6,120.3,131,2.046875,51.171875,At Risk,Moderate,14.987684729064037,792,15.0,False,Not selected: rank 792 exceeds budget capacity (333)
+17998,Inactive Customers,639.24,3,213.08,381,2.128491620111732,53.212290502793294,At Risk,Limited,14.55665024630542,793,15.0,False,Not selected: rank 793 exceeds budget capacity (333)
+12361,Inactive Customers,511.25,4,127.8125,288,2.4615384615384617,61.53846153846154,At Risk,Moderate,14.461206896551722,794,15.0,False,Not selected: rank 794 exceeds budget capacity (333)
+16888,Inactive Customers,434.2,3,144.73333333333332,401,2.664451827242525,66.61129568106313,At Risk,Limited,13.879310344827585,795,15.0,False,Not selected: rank 795 exceeds budget capacity (333)
+17807,Inactive Customers,437.87,3,145.95666666666668,396,2.563106796116505,64.07766990291263,At Risk,Limited,13.399014778325125,796,15.0,False,Not selected: rank 796 exceeds budget capacity (333)
+15917,Inactive Customers,530.17,5,106.034,248,2.1379310344827585,53.44827586206896,At Risk,Limited,12.73706896551724,797,15.0,False,Not selected: rank 797 exceeds budget capacity (333)
+13133,Inactive Customers,200.45,3,66.81666666666668,274,2.946236559139785,73.65591397849462,At Risk,Limited,11.970443349753698,798,15.0,False,Not selected: rank 798 exceeds budget capacity (333)
+16816,Inactive Customers,417.06,4,104.265,104,2.260869565217391,56.52173913043478,At Risk,Moderate,10.865147783251231,799,15.0,False,Not selected: rank 799 exceeds budget capacity (333)
+12897,Inactive Customers,514.25,4,128.5625,205,2.11340206185567,52.83505154639175,At Risk,Moderate,10.668103448275861,800,15.0,False,Not selected: rank 800 exceeds budget capacity (333)
+17923,Inactive Customers,497.0,3,165.66666666666666,283,2.1603053435114505,54.007633587786266,At Risk,Limited,10.511083743842367,801,15.0,False,Not selected: rank 801 exceeds budget capacity (333)
+14122,Inactive Customers,362.42,3,120.80666666666669,407,2.459214501510574,61.48036253776436,At Risk,Limited,9.809113300492612,802,15.0,False,Not selected: rank 802 exceeds budget capacity (333)
+16342,Inactive Customers,322.41,4,80.6025,76,2.235294117647059,55.88235294117647,At Risk,Moderate,9.356527093596059,803,15.0,False,Not selected: rank 803 exceeds budget capacity (333)
+15780,Inactive Customers,475.28,3,158.42666666666668,184,2.1149425287356323,52.87356321839081,At Risk,Limited,9.32881773399015,804,15.0,False,Not selected: rank 804 exceeds budget capacity (333)
+13807,Inactive Customers,534.8,3,178.26666666666665,368,2.0,50.0,At Risk,Limited,9.199507389162562,805,15.0,False,Not selected: rank 805 exceeds budget capacity (333)
+16454,Inactive Customers,30.950000000000003,4,7.737500000000001,45,2.25,56.25,At Risk,Limited,8.5314039408867,806,15.0,False,Not selected: rank 806 exceeds budget capacity (333)
+13489,Inactive Customers,449.52,4,112.38,106,2.0384615384615383,50.96153846153846,At Risk,Limited,8.198891625615763,807,15.0,False,Not selected: rank 807 exceeds budget capacity (333)
+15446,Inactive Customers,399.75,3,133.25,377,2.1542857142857144,53.85714285714286,At Risk,Limited,7.678571428571429,808,15.0,False,Not selected: rank 808 exceeds budget capacity (333)
+17804,Inactive Customers,383.78,3,127.92666666666668,377,2.0828729281767955,52.071823204419886,At Risk,Limited,5.960591133004926,809,15.0,False,Not selected: rank 809 exceeds budget capacity (333)
+15729,Inactive Customers,192.55,3,64.18333333333334,213,2.230366492146597,55.75916230366492,At Risk,Limited,5.357142857142858,810,15.0,False,Not selected: rank 810 exceeds budget capacity (333)
+14353,Inactive Customers,376.5,3,125.5,216,2.0,50.0,At Risk,Limited,4.568965517241379,811,15.0,False,Not selected: rank 811 exceeds budget capacity (333)
+15724,Inactive Customers,310.85,3,103.61666666666667,202,2.030150753768844,50.75376884422111,At Risk,Limited,3.5529556650246303,812,15.0,False,Not selected: rank 812 exceeds budget capacity (333)

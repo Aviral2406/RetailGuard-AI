@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "model": "Holt-Winters additive seasonality period=4",
+  "baseline": "Year-ago same week (lag 52)",
+  "train_end": "2011-08-09",
+  "test_start": "2011-08-16",
+  "test_end": "2011-11-29",
+  "excluded_incomplete_boundary_weeks": [
+    "2011-12-06"
+  ],
+  "holt_winters": {
+    "mae_gbp": 96796.57,
+    "rmse_gbp": 115016.06,
+    "wape_pct": 37.93
+  },
+  "baseline_year_ago": {
+    "mae_gbp": 39868.27,
+    "rmse_gbp": 62215.19,
+    "wape_pct": 15.62
+  },
+  "winner_on_mae": "baseline_year_ago",
+  "note": "WAPE used instead of MAPE to avoid division distortion near zero/negative net weeks.",
+  "forecast_direction": "stable_or_growing",
+  "summary_note": "baseline_year_ago achieved lower holdout MAE (Holt-Winters MAE=\u00a396,796.57, Baseline MAE=\u00a339,868.27).",
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\forecast_actual_vs_predicted.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\forecast_error_comparison.png"
+  ],
+  "limitation": "Evaluated on chronological holdout weeks only; if baseline outperforms Holt-Winters, prefer the seasonal baseline."
+}

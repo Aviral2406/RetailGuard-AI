@@ -1,0 +1,122 @@
+{
+  "status": "completed",
+  "assumptions_label": "HYPOTHETICAL_EXAMPLE_CONFIGURATION",
+  "parameters": {
+    "budget_gbp": 5000.0,
+    "contact_cost_gbp": 15.0,
+    "min_inactivity_ratio": 2.0,
+    "min_evidence_level": "Limited",
+    "weights_normalized": {
+      "inactivity": 0.4,
+      "aov": 0.25,
+      "monetary": 0.2,
+      "frequency": 0.15
+    },
+    "ranking_strategy": "priority_score"
+  },
+  "population": {
+    "total_identified_customers": 5878,
+    "eligible_candidates": 812,
+    "manual_review_insufficient_or_low_evidence": 2693,
+    "max_affordable_customers": 333,
+    "selected_customers": 333,
+    "total_contact_cost_gbp": 4995.0,
+    "remaining_budget_gbp": 5.0,
+    "budget_exceeds_eligible": false
+  },
+  "selected_portfolio_historical_stats": {
+    "total_historical_monetary_gbp": 2295383.96,
+    "mean_historical_monetary_gbp": 6893.04,
+    "mean_aov_gbp": 534.69,
+    "critical_count": 302,
+    "at_risk_count": 31
+  },
+  "recency_outperformed_personalized_in_replay": true,
+  "validation_caveat": "LIMITATION: Personalized inactivity ranking underperformed recency at Precision@500 by 4.40 pp (0.638 vs 0.682). Recency already captures long absences; irregular buyers can inflate ratios. Traditional recency is supported as an alternative ranking strategy (`ranking_strategy='recency'`). Historical Replay validates only the risk-ranking component on past non-return, not the combined priority score or causal campaign effectiveness.",
+  "methodology_caveats": [
+    "Priority weights are configurable heuristics, not learned optimal marketing weights.",
+    "Selected historical Monetary value is past spend, not guaranteed recoverable revenue.",
+    "Customers with Insufficient Evidence are excluded from automated targeting."
+  ],
+  "strategy_comparison": [
+    {
+      "strategy": "random",
+      "eligible_customers": 812,
+      "selected_count": 333,
+      "total_contact_cost_gbp": 4995.0,
+      "total_historical_monetary_gbp": 1164177.43,
+      "mean_monetary_gbp": 3496.03,
+      "mean_aov_gbp": 366.89,
+      "mean_frequency": 7.91,
+      "mean_inactivity_ratio": 9.53,
+      "mean_recency_days": 293.2,
+      "pct_critical": 74.69,
+      "pct_at_risk": 25.31,
+      "note": "Mean across 30 random seeds; descriptive only, not causal uplift."
+    },
+    {
+      "strategy": "historical_spending",
+      "eligible_customers": 812,
+      "selected_count": 333,
+      "total_contact_cost_gbp": 4995.0,
+      "total_historical_monetary_gbp": 2436086.4,
+      "mean_monetary_gbp": 7315.57,
+      "mean_aov_gbp": 565.2,
+      "mean_frequency": 13.02,
+      "mean_inactivity_ratio": 9.86,
+      "mean_recency_days": 232.7,
+      "pct_critical": 71.17,
+      "pct_at_risk": 28.83,
+      "note": "Ranks by historical Monetary value."
+    },
+    {
+      "strategy": "personalized_inactivity",
+      "eligible_customers": 812,
+      "selected_count": 333,
+      "total_contact_cost_gbp": 4995.0,
+      "total_historical_monetary_gbp": 1078553.79,
+      "mean_monetary_gbp": 3238.9,
+      "mean_aov_gbp": 376.15,
+      "mean_frequency": 7.75,
+      "mean_inactivity_ratio": 17.85,
+      "mean_recency_days": 381.7,
+      "pct_critical": 100.0,
+      "pct_at_risk": 0.0,
+      "note": "Ranks by uncapped InactivityRatio."
+    },
+    {
+      "strategy": "traditional_recency",
+      "eligible_customers": 812,
+      "selected_count": 333,
+      "total_contact_cost_gbp": 4995.0,
+      "total_historical_monetary_gbp": 727719.79,
+      "mean_monetary_gbp": 2185.34,
+      "mean_aov_gbp": 359.58,
+      "mean_frequency": 5.64,
+      "mean_inactivity_ratio": 14.61,
+      "mean_recency_days": 442.4,
+      "pct_critical": 91.29,
+      "pct_at_risk": 8.71,
+      "note": "Alternative baseline: ranks by Recency days."
+    },
+    {
+      "strategy": "combined_priority_score",
+      "eligible_customers": 812,
+      "selected_count": 333,
+      "total_contact_cost_gbp": 4995.0,
+      "total_historical_monetary_gbp": 2295383.96,
+      "mean_monetary_gbp": 6893.04,
+      "mean_aov_gbp": 534.69,
+      "mean_frequency": 11.67,
+      "mean_inactivity_ratio": 13.29,
+      "mean_recency_days": 298.4,
+      "pct_critical": 90.69,
+      "pct_at_risk": 9.31,
+      "note": "Configurable weighted percentile score."
+    }
+  ],
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\budget_strategy_comparison.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\priority_score_distribution.png"
+  ]
+}

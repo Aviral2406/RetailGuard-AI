@@ -1,0 +1,22 @@
+{
+  "path": "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\online_retail_II (2)\\online_retail_II.xlsx",
+  "size": 45622278,
+  "mtime": 1796962711.3272462,
+  "schema_version": "retailguard-v2",
+  "sheet_row_counts": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "raw_rows": 1067371,
+  "load_seconds": 103.29,
+  "coerce_issues": {
+    "invalid_quantity_coerced_null": 0,
+    "invalid_price_coerced_null": 0,
+    "invalid_dates": 0
+  },
+  "exact_duplicates_removed": 12133,
+  "rows_after_dedup": 1055238,
+  "cache_engine": "parquet",
+  "high_value_line_threshold": 847.6473599999956,
+  "notes": "Anonymous (missing Customer ID) lines are retained for revenue analytics. They are excluded from RFM and personalized risk. Unusual high-value lines are flagged at the 99.9th percentile of positive line revenue and are not deleted (wholesale orders can be genuine). Negative quantity is recorded as an adjustment; only C-prefix invoices are labelled cancellations. Parquet is used when pyarrow is installed; otherwise pickle."
+}

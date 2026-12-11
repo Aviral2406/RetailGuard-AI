@@ -1,0 +1,144 @@
+{
+  "status": "completed",
+  "parameters": {
+    "analysis_reference_date": "2011-12-10",
+    "budget_gbp": 5000.0,
+    "contact_cost_gbp": 15.0,
+    "stable_threshold": 0.8,
+    "moderate_threshold": 0.5
+  },
+  "scenarios_evaluated": 7,
+  "scenarios_unavailable": [],
+  "baseline_selected_count": 333,
+  "ever_selected_customers": 558,
+  "stability_counts": {
+    "Stable": 271,
+    "Moderate Stability": 64,
+    "Unstable": 223
+  },
+  "sensitivity_counts": {
+    "sensitive_to_data_cleaning": 20,
+    "sensitive_to_priority_weights": 254,
+    "manual_review_insufficient_evidence": 2693
+  },
+  "largest_change_scenario": {
+    "scenario_id": "S7_stricter_thresholds",
+    "scenario_label": "S7: Stricter Eligibility",
+    "baseline_overlap_pct": 57.36,
+    "jaccard_similarity": 0.4021
+  },
+  "scenario_comparison": [
+    {
+      "scenario_id": "S1_baseline",
+      "scenario_label": "S1: Baseline Policy",
+      "category": "baseline",
+      "description": "Standard dedup, gross positive spend, uncapped monetary, default weights (40/25/20/15), Limited+ evidence, ratio >= 2.0",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 812,
+      "selected_customers": 333,
+      "baseline_overlap": 1.0,
+      "baseline_overlap_pct": 100.0,
+      "jaccard_similarity": 1.0,
+      "intersection_count": 333,
+      "union_count": 333
+    },
+    {
+      "scenario_id": "S2_alt_duplicates",
+      "scenario_label": "S2: Keep Exact Duplicates",
+      "category": "data_cleaning",
+      "description": "Retains exact duplicate rows in raw transactions before RFM and risk recalculation",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 812,
+      "selected_customers": 333,
+      "baseline_overlap": 0.993993993993994,
+      "baseline_overlap_pct": 99.4,
+      "jaccard_similarity": 0.9881,
+      "intersection_count": 331,
+      "union_count": 335
+    },
+    {
+      "scenario_id": "S3_net_spending",
+      "scenario_label": "S3: Net Signed Spending",
+      "category": "data_cleaning",
+      "description": "Uses signed net customer spending (gross minus cancellations/adjustments) for Monetary & AOV",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 809,
+      "selected_customers": 333,
+      "baseline_overlap": 0.972972972972973,
+      "baseline_overlap_pct": 97.3,
+      "jaccard_similarity": 0.9474,
+      "intersection_count": 324,
+      "union_count": 342
+    },
+    {
+      "scenario_id": "S4_outlier_cap",
+      "scenario_label": "S4: Line Outlier Cap (99.9%)",
+      "category": "data_cleaning",
+      "description": "Winsorizes positive line revenue at 99.9th percentile (\u00a3870.61) without deleting wholesale customers",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 812,
+      "selected_customers": 333,
+      "baseline_overlap": 0.996996996996997,
+      "baseline_overlap_pct": 99.7,
+      "jaccard_similarity": 0.994,
+      "intersection_count": 332,
+      "union_count": 334
+    },
+    {
+      "scenario_id": "S5_weights_value",
+      "scenario_label": "S5: Value-Heavy Weights",
+      "category": "priority_weights",
+      "description": "Emphasizes Monetary (35%) and AOV (30%) over Inactivity (20%) and Frequency (15%)",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 812,
+      "selected_customers": 333,
+      "baseline_overlap": 0.8438438438438438,
+      "baseline_overlap_pct": 84.38,
+      "jaccard_similarity": 0.7299,
+      "intersection_count": 281,
+      "union_count": 385
+    },
+    {
+      "scenario_id": "S6_weights_inactivity",
+      "scenario_label": "S6: Inactivity-Heavy Weights",
+      "category": "priority_weights",
+      "description": "Emphasizes Inactivity (65%) over AOV (15%), Monetary (10%), and Frequency (10%)",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 812,
+      "selected_customers": 333,
+      "baseline_overlap": 0.7717717717717718,
+      "baseline_overlap_pct": 77.18,
+      "jaccard_similarity": 0.6284,
+      "intersection_count": 257,
+      "union_count": 409
+    },
+    {
+      "scenario_id": "S7_stricter_thresholds",
+      "scenario_label": "S7: Stricter Eligibility",
+      "category": "eligibility",
+      "description": "Requires Moderate/Strong evidence and InactivityRatio >= 2.5",
+      "status": "evaluated",
+      "unavailable_reason": "",
+      "eligible_customers": 354,
+      "selected_customers": 333,
+      "baseline_overlap": 0.5735735735735735,
+      "baseline_overlap_pct": 57.36,
+      "jaccard_similarity": 0.4021,
+      "intersection_count": 191,
+      "union_count": 475
+    }
+  ],
+  "methodology_caveat": "Selection stability measures robustness to tested data-cleaning and weighting assumptions, not statistical confidence or campaign success probability.",
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\stress_baseline_overlap.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\stress_jaccard_similarity.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\stress_stability_distribution.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\stress_stable_vs_unstable.png"
+  ]
+}

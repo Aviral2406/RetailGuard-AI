@@ -1,0 +1,559 @@
+CustomerID,RFMSegment,Monetary,InactivityRatio,RiskCategory,EvidenceLevel,BaselinePriorityScore,BaselinePriorityRank,SelectedInBaseline,ScenariosSelected,ScenariosEvaluated,SelectionStability,selection_stability_pct,StabilityCategory,SensitiveToDataCleaning,SensitiveToPriorityWeights
+16029,Champions,122035.14,4.875,Critical,Moderate,79.03,42,True,7,7,1.0,100.0,Stable,False,False
+16754,Champions,67502.47,33.909,Critical,Moderate,98.22,1,True,7,7,1.0,100.0,Stable,False,False
+13093,Champions,54943.65,25.091,Critical,Moderate,96.52,3,True,7,7,1.0,100.0,Stable,False,False
+13902,Champions,34095.26,23.887,Critical,Moderate,89.49,13,True,7,7,1.0,100.0,Stable,False,False
+13802,Champions,26259.11,6.619,Critical,Moderate,83.38,26,True,7,7,1.0,100.0,Stable,False,False
+15808,Champions,18133.3,14.619,Critical,Strong,92.01,8,True,7,7,1.0,100.0,Stable,False,False
+13027,Champions,17239.2,4.145,Critical,Moderate,74.77,74,True,7,7,1.0,100.0,Stable,False,False
+16553,Champions,16584.01,6.074,Critical,Moderate,78.63,46,True,7,7,1.0,100.0,Stable,False,False
+12980,Champions,16245.78,5.745,Critical,Moderate,79.64,41,True,7,7,1.0,100.0,Stable,False,False
+13952,Champions,12823.52,4.899,Critical,Moderate,76.43,62,True,7,7,1.0,100.0,Stable,False,False
+14134,Champions,11123.35,14.185,Critical,Moderate,89.86,11,True,7,7,1.0,100.0,Stable,False,False
+14828,Champions,9839.46,4.581,Critical,Strong,74.36,80,True,7,7,1.0,100.0,Stable,False,False
+17504,Champions,9490.17,5.914,Critical,Moderate,77.43,57,True,7,7,1.0,100.0,Stable,False,False
+15260,Champions,9188.23,4.591,Critical,Moderate,69.88,121,True,7,7,1.0,100.0,Stable,False,False
+15939,Champions,9060.39,5.143,Critical,Moderate,75.13,72,True,7,7,1.0,100.0,Stable,False,False
+15281,Champions,8543.57,3.806,Critical,Moderate,69.57,125,True,7,7,1.0,100.0,Stable,False,False
+13715,Champions,8425.69,14.1,Critical,Moderate,87.26,20,True,7,7,1.0,100.0,Stable,False,False
+14160,Champions,8421.47,42.138,Critical,Strong,92.6,6,True,7,7,1.0,100.0,Stable,False,False
+13206,Champions,8308.19,19.095,Critical,Moderate,90.75,9,True,7,7,1.0,100.0,Stable,False,False
+13082,Champions,7335.75,4.379,Critical,Moderate,67.89,143,True,7,7,1.0,100.0,Stable,False,False
+16745,Champions,7180.7,6.96,Critical,Strong,77.0,59,True,7,7,1.0,100.0,Stable,False,False
+13615,Champions,6272.53,5.5,Critical,Moderate,74.59,77,True,7,7,1.0,100.0,Stable,False,False
+15369,Champions,6251.26,21.435,Critical,Moderate,89.65,12,True,7,7,1.0,100.0,Stable,False,False
+12835,Champions,5996.83,57.067,Critical,Moderate,75.76,66,True,7,7,1.0,100.0,Stable,False,False
+16546,Champions,5606.47,6.929,Critical,Moderate,74.88,73,True,7,7,1.0,100.0,Stable,False,False
+14249,Champions,5400.46,9.786,Critical,Moderate,80.62,37,True,7,7,1.0,100.0,Stable,False,False
+14081,Champions,5291.09,8.189,Critical,Moderate,78.66,45,True,7,7,1.0,100.0,Stable,False,False
+17406,Champions,4889.05,9.151,Critical,Moderate,77.78,52,True,7,7,1.0,100.0,Stable,False,False
+13659,Champions,4884.68,6.983,Critical,Moderate,74.77,75,True,7,7,1.0,100.0,Stable,False,False
+15379,Champions,4877.84,7.727,Critical,Moderate,77.75,53,True,7,7,1.0,100.0,Stable,False,False
+13958,Champions,4709.23,4.444,Critical,Moderate,69.21,129,True,7,7,1.0,100.0,Stable,False,False
+16858,Champions,4668.28,9.973,Critical,Moderate,79.83,40,True,7,7,1.0,100.0,Stable,False,False
+16125,Champions,4581.7,13.63,Critical,Moderate,80.15,39,True,7,7,1.0,100.0,Stable,False,False
+17508,Champions,4579.23,5.204,Critical,Strong,71.22,109,True,7,7,1.0,100.0,Stable,False,False
+14685,Champions,4536.64,15.595,Critical,Moderate,84.92,21,True,7,7,1.0,100.0,Stable,False,False
+14625,Champions,4497.88,4.581,Critical,Moderate,67.31,148,True,7,7,1.0,100.0,Stable,False,False
+14648,Champions,4466.65,19.857,Critical,Moderate,81.01,34,True,7,7,1.0,100.0,Stable,False,False
+17138,Champions,4417.27,5.576,Critical,Moderate,71.89,97,True,7,7,1.0,100.0,Stable,False,False
+15633,Champions,4335.96,30.909,Critical,Moderate,84.88,23,True,7,7,1.0,100.0,Stable,False,False
+14740,Champions,4161.06,7.071,Critical,Moderate,73.32,85,True,7,7,1.0,100.0,Stable,False,False
+17646,Champions,4149.79,5.116,Critical,Strong,67.15,149,True,7,7,1.0,100.0,Stable,False,False
+14025,Champions,4057.9,31.0,Critical,Moderate,87.34,19,True,7,7,1.0,100.0,Stable,False,False
+17307,Champions,3999.89,14.143,Critical,Moderate,80.87,35,True,7,7,1.0,100.0,Stable,False,False
+13542,Champions,3959.49,19.842,Critical,Moderate,76.6,61,True,7,7,1.0,100.0,Stable,False,False
+14465,Champions,3925.85,6.024,Critical,Moderate,69.96,120,True,7,7,1.0,100.0,Stable,False,False
+13446,Champions,3881.89,22.103,Critical,Moderate,83.24,28,True,7,7,1.0,100.0,Stable,False,False
+18073,Champions,3859.82,10.455,Critical,Moderate,75.87,65,True,7,7,1.0,100.0,Stable,False,False
+14532,Champions,3845.78,5.852,Critical,Strong,69.13,133,True,7,7,1.0,100.0,Stable,False,False
+16636,Champions,3802.04,9.146,Critical,Moderate,74.43,78,True,7,7,1.0,100.0,Stable,False,False
+12623,Champions,3747.84,5.379,Critical,Moderate,69.53,126,True,7,7,1.0,100.0,Stable,False,False
+14364,Champions,3717.35,7.267,Critical,Moderate,73.74,84,True,7,7,1.0,100.0,Stable,False,False
+18168,Champions,3698.8,5.057,Critical,Strong,59.66,238,True,7,7,1.0,100.0,Stable,False,False
+12872,Champions,3662.49,8.605,Critical,Strong,71.82,100,True,7,7,1.0,100.0,Stable,False,False
+14770,Champions,3637.64,5.683,Critical,Moderate,69.59,124,True,7,7,1.0,100.0,Stable,False,False
+16718,Champions,3612.13,7.048,Critical,Moderate,72.38,93,True,7,7,1.0,100.0,Stable,False,False
+15538,Inactive Customers,3358.4,29.889,Critical,Moderate,84.91,22,True,7,7,1.0,100.0,Stable,False,False
+14344,Champions,3333.7,6.737,Critical,Moderate,60.0,232,True,7,7,1.0,100.0,Stable,False,False
+16351,Champions,3330.03,12.333,Critical,Moderate,72.91,88,True,7,7,1.0,100.0,Stable,False,False
+13031,Champions,3292.84,9.714,Critical,Moderate,75.91,64,True,7,7,1.0,100.0,Stable,False,False
+13214,Champions,3264.23,10.072,Critical,Strong,76.36,63,True,7,7,1.0,100.0,Stable,False,False
+13052,Champions,3119.33,4.347,Critical,Moderate,63.21,188,True,7,7,1.0,100.0,Stable,False,False
+13485,Champions,3019.22,5.85,Critical,Moderate,63.05,191,True,7,7,1.0,100.0,Stable,False,False
+13963,Champions,3011.87,17.657,Critical,Strong,70.42,115,True,7,7,1.0,100.0,Stable,False,False
+14590,Champions,2993.37,30.357,Critical,Moderate,71.7,101,True,7,7,1.0,100.0,Stable,False,False
+17032,Champions,2984.32,12.044,Critical,Moderate,76.64,60,True,7,7,1.0,100.0,Stable,False,False
+15235,Champions,2937.81,16.769,Critical,Moderate,69.86,122,True,7,7,1.0,100.0,Stable,False,False
+12806,Inactive Customers,2878.96,6.812,Critical,Moderate,67.86,146,True,7,7,1.0,100.0,Stable,False,False
+16467,Champions,2869.16,16.419,Critical,Moderate,78.82,44,True,7,7,1.0,100.0,Stable,False,False
+16335,Inactive Customers,2753.52,15.771,Critical,Strong,78.1,49,True,7,7,1.0,100.0,Stable,False,False
+12982,Champions,2744.81,8.679,Critical,Moderate,70.87,110,True,7,7,1.0,100.0,Stable,False,False
+17241,Champions,2736.64,18.381,Critical,Moderate,72.44,92,True,7,7,1.0,100.0,Stable,False,False
+12986,Champions,2729.84,11.143,Critical,Moderate,70.56,114,True,7,7,1.0,100.0,Stable,False,False
+16499,Champions,2578.34,21.235,Critical,Moderate,77.79,51,True,7,7,1.0,100.0,Stable,False,False
+17465,Champions,2542.79,7.1,Critical,Strong,67.99,142,True,7,7,1.0,100.0,Stable,False,False
+16202,Champions,2501.99,5.429,Critical,Moderate,60.1,230,True,7,7,1.0,100.0,Stable,False,False
+17732,Champions,2470.39,22.606,Critical,Strong,77.11,58,True,7,7,1.0,100.0,Stable,False,False
+15221,Inactive Customers,2465.45,8.341,Critical,Moderate,69.15,132,True,7,7,1.0,100.0,Stable,False,False
+16065,Champions,2359.27,22.875,Critical,Strong,75.71,67,True,7,7,1.0,100.0,Stable,False,False
+15015,Champions,2354.97,22.818,Critical,Strong,70.03,119,True,7,7,1.0,100.0,Stable,False,False
+17113,Inactive Customers,2305.59,26.136,Critical,Moderate,78.58,47,True,7,7,1.0,100.0,Stable,False,False
+18095,Champions,2303.09,5.397,Critical,Moderate,62.34,205,True,7,7,1.0,100.0,Stable,False,False
+18051,Inactive Customers,2282.28,40.968,Critical,Strong,78.57,48,True,7,7,1.0,100.0,Stable,False,False
+12868,Champions,2247.06,5.636,Critical,Moderate,59.68,236,True,7,7,1.0,100.0,Stable,False,False
+13478,Inactive Customers,2215.78,6.528,Critical,Moderate,64.68,174,True,7,7,1.0,100.0,Stable,False,False
+15649,Champions,2170.35,28.083,Critical,Moderate,77.72,54,True,7,7,1.0,100.0,Stable,False,False
+14407,Champions,2157.73,6.0,Critical,Moderate,62.98,193,True,7,7,1.0,100.0,Stable,False,False
+16004,Inactive Customers,2146.39,6.884,Critical,Moderate,64.89,171,True,7,7,1.0,100.0,Stable,False,False
+13152,Champions,2146.38,10.718,Critical,Strong,68.93,136,True,7,7,1.0,100.0,Stable,False,False
+14634,Inactive Customers,2124.46,15.643,Critical,Moderate,73.86,82,True,7,7,1.0,100.0,Stable,False,False
+14399,Champions,2108.21,13.167,Critical,Moderate,68.76,138,True,7,7,1.0,100.0,Stable,False,False
+14469,Inactive Customers,2093.46,5.346,Critical,Moderate,60.08,231,True,7,7,1.0,100.0,Stable,False,False
+18258,Inactive Customers,2059.67,17.547,Critical,Moderate,73.87,81,True,7,7,1.0,100.0,Stable,False,False
+16176,Inactive Customers,2052.69,6.206,Critical,Moderate,62.61,202,True,7,7,1.0,100.0,Stable,False,False
+13874,Champions,2049.15,9.089,Critical,Moderate,65.49,165,True,7,7,1.0,100.0,Stable,False,False
+14225,Inactive Customers,2031.07,5.577,Critical,Moderate,60.45,226,True,7,7,1.0,100.0,Stable,False,False
+16510,Champions,2025.6,6.322,Critical,Moderate,62.04,209,True,7,7,1.0,100.0,Stable,False,False
+16032,Inactive Customers,1965.72,26.882,Critical,Moderate,75.17,71,True,7,7,1.0,100.0,Stable,False,False
+17997,Champions,1962.46,9.375,Critical,Moderate,63.27,187,True,7,7,1.0,100.0,Stable,False,False
+15789,Champions,1962.01,5.358,Critical,Moderate,58.37,258,True,7,7,1.0,100.0,Stable,False,False
+16290,Inactive Customers,1957.7,22.143,Critical,Moderate,74.66,76,True,7,7,1.0,100.0,Stable,False,False
+14492,Champions,1921.91,21.024,Critical,Moderate,71.42,104,True,7,7,1.0,100.0,Stable,False,False
+16692,Champions,1914.7,7.788,Critical,Moderate,64.18,178,True,7,7,1.0,100.0,Stable,False,False
+16631,Inactive Customers,1892.52,17.214,Critical,Strong,69.37,128,True,7,7,1.0,100.0,Stable,False,False
+18214,Inactive Customers,1780.34,106.2,Critical,Moderate,75.65,68,True,7,7,1.0,100.0,Stable,False,False
+13920,Inactive Customers,1774.68,11.368,Critical,Moderate,67.88,144,True,7,7,1.0,100.0,Stable,False,False
+15972,Inactive Customers,1769.33,17.577,Critical,Moderate,71.39,106,True,7,7,1.0,100.0,Stable,False,False
+15911,Inactive Customers,1700.24,33.73,Critical,Moderate,69.17,130,True,7,7,1.0,100.0,Stable,False,False
+12932,Inactive Customers,1698.56,30.0,Critical,Moderate,68.62,139,True,7,7,1.0,100.0,Stable,False,False
+16625,Champions,1654.03,5.914,Critical,Moderate,57.4,275,True,7,7,1.0,100.0,Stable,False,False
+13649,Champions,1651.48,7.139,Critical,Moderate,58.25,261,True,7,7,1.0,100.0,Stable,False,False
+13506,Champions,1639.2,8.93,Critical,Moderate,62.66,201,True,7,7,1.0,100.0,Stable,False,False
+13554,Champions,1629.35,31.75,Critical,Strong,69.08,134,True,7,7,1.0,100.0,Stable,False,False
+14186,Inactive Customers,1550.63,9.204,Critical,Moderate,61.73,213,True,7,7,1.0,100.0,Stable,False,False
+13783,Inactive Customers,1542.09,6.971,Critical,Moderate,58.83,248,True,7,7,1.0,100.0,Stable,False,False
+17610,Inactive Customers,1511.94,14.622,Critical,Moderate,65.77,159,True,7,7,1.0,100.0,Stable,False,False
+16926,Inactive Customers,1399.86,12.828,Critical,Moderate,62.48,204,True,7,7,1.0,100.0,Stable,False,False
+15347,Inactive Customers,1363.6,16.682,Critical,Moderate,65.38,167,True,7,7,1.0,100.0,Stable,False,False
+16296,Inactive Customers,1313.67,29.857,Critical,Moderate,67.86,145,True,7,7,1.0,100.0,Stable,False,False
+16422,Champions,63589.07,2.571,At Risk,Moderate,64.17,179,True,6,7,0.8571,85.71,Stable,False,True
+14680,Champions,57369.38,2.889,At Risk,Moderate,68.13,141,True,6,7,0.8571,85.71,Stable,False,True
+17850,Champions,56600.08,248.667,Critical,Limited,92.35,7,True,6,7,0.8571,85.71,Stable,False,False
+18251,Champions,26278.86,3.667,Critical,Limited,71.33,108,True,6,7,0.8571,85.71,Stable,False,False
+12482,Champions,23691.4,52.455,Critical,Limited,97.22,2,True,6,7,0.8571,85.71,Stable,False,False
+14952,Champions,17629.35,2.927,At Risk,Moderate,65.48,166,True,6,7,0.8571,85.71,Stable,False,True
+15523,Champions,17259.19,3.696,Critical,Limited,72.73,89,True,6,7,0.8571,85.71,Stable,False,False
+13564,Champions,17035.02,9.667,Critical,Limited,84.17,24,True,6,7,0.8571,85.71,Stable,False,False
+12454,Champions,16679.78,4.56,Critical,Limited,70.24,116,True,6,7,0.8571,85.71,Stable,False,False
+16180,Champions,16249.87,4.122,Critical,Limited,74.41,79,True,6,7,0.8571,85.71,Stable,False,False
+15768,Champions,15308.89,16.571,Critical,Limited,88.81,17,True,6,7,0.8571,85.71,Stable,False,False
+18087,Champions,14761.52,3.536,Critical,Limited,71.37,107,True,6,7,0.8571,85.71,Stable,False,False
+17448,Champions,14523.67,124.5,Critical,Limited,89.0,14,True,6,7,0.8571,85.71,Stable,False,False
+17589,Champions,13837.94,2.542,At Risk,Moderate,63.62,182,True,6,7,0.8571,85.71,Stable,False,True
+15032,Champions,13780.65,3.096,Critical,Moderate,66.21,156,True,6,7,0.8571,85.71,Stable,False,True
+18226,Champions,11878.88,2.812,At Risk,Moderate,62.09,207,True,6,7,0.8571,85.71,Stable,False,True
+14016,Champions,11403.41,3.447,Critical,Strong,69.65,123,True,6,7,0.8571,85.71,Stable,False,True
+18260,Champions,9947.26,9.105,Critical,Limited,81.67,30,True,6,7,0.8571,85.71,Stable,False,False
+14439,Champions,9443.04,2.667,At Risk,Moderate,58.7,250,True,6,7,0.8571,85.71,Stable,False,True
+17230,Champions,9388.49,13.25,Critical,Limited,87.4,18,True,6,7,0.8571,85.71,Stable,False,False
+16550,Champions,9368.24,3.303,Critical,Moderate,66.56,153,True,6,7,0.8571,85.71,Stable,False,True
+13162,Champions,9275.49,3.237,Critical,Moderate,66.89,150,True,6,7,0.8571,85.71,Stable,False,True
+12755,Champions,9030.66,14.05,Critical,Limited,88.83,16,True,6,7,0.8571,85.71,Stable,False,False
+12643,Champions,8304.82,3.146,Critical,Moderate,66.16,157,True,6,7,0.8571,85.71,Stable,False,True
+17085,Champions,7847.67,8.0,Critical,Limited,73.16,86,True,6,7,0.8571,85.71,Stable,False,False
+17409,Champions,7793.51,2.891,At Risk,Moderate,63.47,185,True,6,7,0.8571,85.71,Stable,False,True
+15581,Champions,7752.74,10.083,Critical,Limited,71.4,105,True,6,7,0.8571,85.71,Stable,False,False
+16729,Champions,7205.33,3.9,Critical,Strong,65.73,160,True,6,7,0.8571,85.71,Stable,False,True
+18231,Champions,6854.17,14.846,Critical,Limited,77.5,56,True,6,7,0.8571,85.71,Stable,False,False
+15413,Inactive Customers,6798.72,98.857,Critical,Moderate,89.93,10,True,6,7,0.8571,85.71,Stable,True,False
+16456,Champions,6788.34,2.778,At Risk,Moderate,61.03,222,True,6,7,0.8571,85.71,Stable,False,True
+13734,Champions,6695.69,10.83,Critical,Limited,79.01,43,True,6,7,0.8571,85.71,Stable,False,False
+14461,Champions,6676.91,3.17,Critical,Moderate,64.2,177,True,6,7,0.8571,85.71,Stable,False,True
+12843,Champions,6583.36,5.077,Critical,Limited,61.75,212,True,6,7,0.8571,85.71,Stable,False,False
+15332,Champions,6553.74,11.839,Critical,Limited,83.86,25,True,6,7,0.8571,85.71,Stable,False,False
+13935,Inactive Customers,6116.92,21.321,Critical,Limited,81.36,31,True,6,7,0.8571,85.71,Stable,False,False
+18178,Champions,6103.74,2.554,At Risk,Strong,59.41,243,True,6,7,0.8571,85.71,Stable,False,True
+17509,Champions,6083.64,19.333,Critical,Limited,88.84,15,True,6,7,0.8571,85.71,Stable,False,False
+17457,Champions,5984.81,2.646,At Risk,Strong,58.04,264,True,6,7,0.8571,85.71,Stable,False,True
+14210,Champions,5861.52,3.072,Critical,Moderate,60.36,228,True,6,7,0.8571,85.71,Stable,False,True
+17146,Champions,5852.64,3.475,Critical,Moderate,64.74,172,True,6,7,0.8571,85.71,Stable,False,True
+16320,Champions,5628.99,2.883,At Risk,Moderate,59.97,233,True,6,7,0.8571,85.71,Stable,False,True
+17204,Champions,5504.69,3.417,Critical,Moderate,65.26,168,True,6,7,0.8571,85.71,Stable,False,True
+17719,Champions,5396.04,2.923,At Risk,Moderate,58.25,260,True,6,7,0.8571,85.71,Stable,False,True
+17061,Champions,5232.23,3.795,Critical,Moderate,66.01,158,True,6,7,0.8571,85.71,Stable,False,True
+12510,Champions,5178.02,2.86,At Risk,Moderate,60.45,227,True,6,7,0.8571,85.71,Stable,False,True
+16919,Champions,5108.01,17.444,Critical,Limited,75.45,69,True,6,7,0.8571,85.71,Stable,False,False
+13044,Champions,4848.05,12.426,Critical,Limited,82.29,29,True,6,7,0.8571,85.71,Stable,False,False
+15002,Champions,4769.73,3.268,Critical,Moderate,62.79,198,True,6,7,0.8571,85.71,Stable,False,True
+17829,Champions,4756.74,3.646,Critical,Moderate,63.38,186,True,6,7,0.8571,85.71,Stable,False,True
+15122,Champions,4487.27,2.949,At Risk,Moderate,58.27,259,True,6,7,0.8571,85.71,Stable,False,True
+18064,Champions,4481.83,2.882,At Risk,Moderate,57.52,272,True,6,7,0.8571,85.71,Stable,False,True
+18093,Champions,4452.71,3.481,Critical,Moderate,63.86,180,True,6,7,0.8571,85.71,Stable,False,True
+12967,Champions,4306.92,28.72,Critical,Limited,81.28,32,True,6,7,0.8571,85.71,Stable,False,False
+16928,Champions,4013.78,5.786,Critical,Limited,57.25,277,True,6,7,0.8571,85.71,Stable,False,False
+13357,Champions,3805.51,3.851,Critical,Moderate,63.09,190,True,6,7,0.8571,85.71,Stable,False,True
+16503,Champions,3614.34,3.057,Critical,Moderate,55.62,297,True,6,7,0.8571,85.71,Stable,False,True
+15222,Champions,3550.91,13.87,Critical,Limited,77.9,50,True,6,7,0.8571,85.71,Stable,False,False
+13929,Champions,3494.1,3.119,Critical,Moderate,54.9,309,True,6,7,0.8571,85.71,Stable,False,True
+17597,Champions,3484.09,3.267,Critical,Moderate,58.52,254,True,6,7,0.8571,85.71,Stable,False,True
+12377,Champions,3426.32,8.103,Critical,Limited,71.85,98,True,6,7,0.8571,85.71,Stable,False,False
+17723,Champions,3378.4,7.111,Critical,Limited,72.51,91,True,6,7,0.8571,85.71,Stable,False,False
+13786,Champions,3358.39,13.63,Critical,Limited,80.2,38,True,6,7,0.8571,85.71,Stable,False,False
+14161,Champions,3280.08,2.683,At Risk,Strong,54.0,328,True,6,7,0.8571,85.71,Stable,False,True
+13291,Champions,3270.79,4.875,Critical,Limited,61.63,214,True,6,7,0.8571,85.71,Stable,False,False
+16067,Inactive Customers,3269.11,9.965,Critical,Limited,71.82,99,True,6,7,0.8571,85.71,Stable,False,False
+14669,Champions,3216.78,2.898,At Risk,Moderate,55.02,308,True,6,7,0.8571,85.71,Stable,False,True
+12976,Champions,3156.38,3.05,Critical,Moderate,55.87,295,True,6,7,0.8571,85.71,Stable,False,True
+15614,Inactive Customers,3147.36,4.635,Critical,Limited,62.87,195,True,6,7,0.8571,85.71,Stable,False,False
+17145,Inactive Customers,3120.91,7.027,Critical,Limited,69.46,127,True,6,7,0.8571,85.71,Stable,False,False
+15353,Champions,3106.12,3.592,Critical,Moderate,59.6,240,True,6,7,0.8571,85.71,Stable,False,True
+15491,Champions,3100.09,3.429,Critical,Moderate,58.68,251,True,6,7,0.8571,85.71,Stable,False,True
+13631,Champions,3070.42,4.444,Critical,Moderate,59.02,246,True,6,7,0.8571,85.71,Stable,False,True
+12754,Champions,3010.74,6.466,Critical,Limited,65.49,164,True,6,7,0.8571,85.71,Stable,False,False
+12457,Champions,2995.91,13.4,Critical,Limited,77.57,55,True,6,7,0.8571,85.71,Stable,False,False
+16736,Inactive Customers,2956.56,10.222,Critical,Limited,75.18,70,True,6,7,0.8571,85.71,Stable,False,False
+14867,Champions,2952.06,6.889,Critical,Limited,60.18,229,True,6,7,0.8571,85.71,Stable,False,False
+17444,Champions,2940.04,11.84,Critical,Limited,73.13,87,True,6,7,0.8571,85.71,Stable,False,False
+15100,Champions,2894.7,47.714,Critical,Limited,83.27,27,True,6,7,0.8571,85.71,Stable,False,False
+15817,Inactive Customers,2766.4,6.846,Critical,Limited,65.49,163,True,6,7,0.8571,85.71,Stable,False,False
+12725,Champions,2694.56,8.651,Critical,Limited,70.61,113,True,6,7,0.8571,85.71,Stable,False,False
+14496,Champions,2668.23,8.914,Critical,Limited,71.52,103,True,6,7,0.8571,85.71,Stable,False,False
+13819,Champions,2642.35,30.2,Critical,Limited,81.13,33,True,6,7,0.8571,85.71,Stable,False,False
+14431,Champions,2614.2,3.935,Critical,Moderate,58.44,256,True,6,7,0.8571,85.71,Stable,False,True
+14573,Champions,2565.12,8.571,Critical,Limited,62.93,194,True,6,7,0.8571,85.71,Stable,False,False
+16889,Champions,2526.65,3.197,Critical,Strong,54.09,325,True,6,7,0.8571,85.71,Stable,False,True
+17897,Champions,2510.56,9.105,Critical,Limited,67.69,147,True,6,7,0.8571,85.71,Stable,False,False
+12978,Champions,2502.82,11.029,Critical,Limited,73.81,83,True,6,7,0.8571,85.71,Stable,False,False
+13762,Champions,2472.48,4.921,Critical,Limited,61.9,210,True,6,7,0.8571,85.71,Stable,False,False
+12802,Champions,2416.42,9.59,Critical,Limited,70.76,112,True,6,7,0.8571,85.71,Stable,False,False
+17894,Champions,2411.35,10.286,Critical,Limited,61.54,216,True,6,7,0.8571,85.71,Stable,False,False
+14414,Champions,2399.33,9.2,Critical,Limited,68.26,140,True,6,7,0.8571,85.71,Stable,False,False
+16812,Inactive Customers,2392.0,120.333,Critical,Limited,80.8,36,True,6,7,0.8571,85.71,Stable,False,False
+16105,Champions,2386.19,4.082,Critical,Moderate,58.41,257,True,6,7,0.8571,85.71,Stable,False,True
+16883,Champions,2374.09,31.333,Critical,Limited,68.78,137,True,6,7,0.8571,85.71,Stable,False,False
+17969,Champions,2354.29,11.929,Critical,Limited,62.25,206,True,6,7,0.8571,85.71,Stable,False,False
+13059,Champions,2291.77,10.87,Critical,Limited,66.34,154,True,6,7,0.8571,85.71,Stable,False,False
+15638,Champions,2265.2,11.313,Critical,Limited,72.37,94,True,6,7,0.8571,85.71,Stable,False,False
+13407,Inactive Customers,2244.7,13.952,Critical,Limited,71.96,96,True,6,7,0.8571,85.71,Stable,False,False
+15629,Inactive Customers,2240.9,11.0,Critical,Limited,71.59,102,True,6,7,0.8571,85.71,Stable,False,False
+15476,Inactive Customers,2209.98,12.29,Critical,Limited,72.58,90,True,6,7,0.8571,85.71,Stable,False,False
+18239,Champions,2150.36,4.38,Critical,Strong,57.57,271,True,6,7,0.8571,85.71,Stable,False,True
+18009,Champions,2144.23,9.255,Critical,Limited,65.25,169,True,6,7,0.8571,85.71,Stable,False,False
+12975,Champions,2100.09,10.659,Critical,Limited,70.03,118,True,6,7,0.8571,85.71,Stable,False,False
+14988,Champions,2038.65,7.852,Critical,Limited,63.49,184,True,6,7,0.8571,85.71,Stable,False,False
+16331,Champions,2037.7,14.433,Critical,Limited,72.31,95,True,6,7,0.8571,85.71,Stable,False,False
+16197,Champions,2016.71,18.8,Critical,Limited,69.17,131,True,6,7,0.8571,85.71,Stable,False,False
+13693,Champions,2011.82,18.75,Critical,Limited,69.01,135,True,6,7,0.8571,85.71,Stable,False,False
+16529,Champions,1986.8,6.586,Critical,Limited,62.8,197,True,6,7,0.8571,85.71,Stable,False,False
+15425,Inactive Customers,1941.12,4.01,Critical,Moderate,54.35,321,True,6,7,0.8571,85.71,Stable,False,True
+15248,Inactive Customers,1893.93,6.699,Critical,Limited,61.21,220,True,6,7,0.8571,85.71,Stable,False,False
+14130,Inactive Customers,1858.77,5.714,Critical,Limited,59.21,244,True,6,7,0.8571,85.71,Stable,False,False
+12383,Champions,1850.56,4.302,Critical,Moderate,54.7,314,True,6,7,0.8571,85.71,Stable,False,True
+16725,Champions,1810.41,25.25,Critical,Limited,65.49,162,True,6,7,0.8571,85.71,Stable,False,False
+13648,Champions,1764.02,6.122,Critical,Moderate,55.15,306,True,6,7,0.8571,85.71,Stable,False,True
+16087,Inactive Customers,1739.92,8.966,Critical,Limited,64.4,175,True,6,7,0.8571,85.71,Stable,False,False
+13665,Inactive Customers,1711.66,6.559,Critical,Limited,59.65,239,True,6,7,0.8571,85.71,Stable,False,False
+15607,Champions,1708.97,19.257,Critical,Limited,65.69,161,True,6,7,0.8571,85.71,Stable,False,False
+15326,Champions,1700.52,5.964,Critical,Limited,58.24,262,True,6,7,0.8571,85.71,Stable,False,False
+16010,Champions,1694.86,35.143,Critical,Limited,66.59,152,True,6,7,0.8571,85.71,Stable,False,False
+17656,Champions,1674.69,5.103,Critical,Moderate,54.73,313,True,6,7,0.8571,85.71,Stable,False,True
+18085,Inactive Customers,1645.75,7.698,Critical,Limited,61.2,221,True,6,7,0.8571,85.71,Stable,False,False
+15013,Champions,1610.82,23.238,Critical,Strong,64.69,173,True,6,7,0.8571,85.71,Stable,False,True
+13239,Champions,1594.69,8.733,Critical,Limited,61.62,215,True,6,7,0.8571,85.71,Stable,False,False
+16801,Champions,1594.23,5.655,Critical,Moderate,56.25,287,True,6,7,0.8571,85.71,Stable,True,False
+17028,Inactive Customers,1593.83,8.314,Critical,Limited,61.27,219,True,6,7,0.8571,85.71,Stable,False,False
+13202,Champions,1580.3,8.587,Critical,Strong,57.74,268,True,6,7,0.8571,85.71,Stable,False,True
+12549,Inactive Customers,1575.68,67.765,Critical,Limited,70.23,117,True,6,7,0.8571,85.71,Stable,False,False
+14136,Inactive Customers,1570.81,5.77,Critical,Moderate,55.26,304,True,6,7,0.8571,85.71,Stable,False,True
+13360,Inactive Customers,1553.65,9.391,Critical,Limited,63.01,192,True,6,7,0.8571,85.71,Stable,False,False
+17851,Inactive Customers,1552.35,16.269,Critical,Limited,65.11,170,True,6,7,0.8571,85.71,Stable,False,False
+14068,Inactive Customers,1516.72,6.978,Critical,Limited,58.55,253,True,6,7,0.8571,85.71,Stable,False,False
+15590,Inactive Customers,1496.6,10.639,Critical,Limited,62.08,208,True,6,7,0.8571,85.71,Stable,False,False
+15173,Champions,1494.6,14.377,Critical,Moderate,62.7,199,True,6,7,0.8571,85.71,Stable,False,True
+16314,Inactive Customers,1491.4,9.398,Critical,Limited,61.84,211,True,6,7,0.8571,85.71,Stable,False,False
+13042,Inactive Customers,1488.59,8.94,Critical,Limited,60.84,224,True,6,7,0.8571,85.71,Stable,False,False
+17978,Inactive Customers,1460.91,6.421,Critical,Limited,56.59,285,True,6,7,0.8571,85.71,Stable,False,False
+17714,Inactive Customers,1410.18,8.56,Critical,Moderate,57.87,265,True,6,7,0.8571,85.71,Stable,False,True
+12765,Inactive Customers,1404.58,15.258,Critical,Strong,62.5,203,True,6,7,0.8571,85.71,Stable,False,True
+16129,Inactive Customers,1396.05,8.16,Critical,Limited,58.57,252,True,6,7,0.8571,85.71,Stable,False,False
+15141,Inactive Customers,1388.47,14.312,Critical,Moderate,61.0,223,True,6,7,0.8571,85.71,Stable,False,True
+15751,Champions,1380.44,10.976,Critical,Moderate,55.56,299,True,6,7,0.8571,85.71,Stable,False,True
+13074,Inactive Customers,1378.74,7.111,Critical,Moderate,56.9,281,True,6,7,0.8571,85.71,Stable,False,True
+14316,Inactive Customers,1370.34,8.633,Critical,Moderate,56.89,282,True,6,7,0.8571,85.71,Stable,False,True
+13443,Inactive Customers,1273.16,8.635,Critical,Moderate,53.91,331,True,6,7,0.8571,85.71,Stable,False,True
+13065,Inactive Customers,1260.91,9.59,Critical,Moderate,56.28,286,True,6,7,0.8571,85.71,Stable,False,True
+13201,Inactive Customers,1233.06,11.178,Critical,Moderate,59.45,242,True,6,7,0.8571,85.71,Stable,False,True
+12605,Inactive Customers,1232.95,10.771,Critical,Moderate,58.8,249,True,6,7,0.8571,85.71,Stable,False,True
+15600,Inactive Customers,1199.31,8.412,Critical,Moderate,54.63,315,True,6,7,0.8571,85.71,Stable,False,True
+17021,Inactive Customers,1182.22,24.611,Critical,Moderate,61.29,218,True,6,7,0.8571,85.71,Stable,False,True
+17062,Champions,1179.14,11.214,Critical,Moderate,55.52,301,True,6,7,0.8571,85.71,Stable,False,True
+17539,Inactive Customers,1176.84,22.071,Critical,Moderate,62.84,196,True,6,7,0.8571,85.71,Stable,False,True
+15508,Champions,1000.27,19.0,Critical,Moderate,56.11,290,True,6,7,0.8571,85.71,Stable,False,True
+14156,Champions,313759.82,2.5,At Risk,Limited,66.29,155,True,5,7,0.7143,71.43,Moderate Stability,False,True
+12346,Champions,77556.46,19.176,Critical,Limited,94.15,5,True,5,7,0.7143,71.43,Moderate Stability,True,False
+14063,Champions,22710.2,62.714,Critical,Limited,95.95,4,True,5,7,0.7143,71.43,Moderate Stability,True,False
+18008,Champions,19759.08,3.381,Critical,Limited,70.87,111,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17377,Champions,18232.57,3.429,Critical,Limited,57.39,276,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16019,Champions,17329.16,2.186,At Risk,Moderate,59.58,241,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15291,Champions,13846.56,3.25,Critical,Limited,63.13,189,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14040,Champions,12523.81,2.278,At Risk,Moderate,55.17,305,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14045,Champions,11313.03,3.056,Critical,Limited,66.76,151,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15874,Champions,11284.76,2.286,At Risk,Moderate,59.1,245,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16984,Champions,10350.53,2.094,At Risk,Limited,56.95,280,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13869,Champions,7996.87,2.033,At Risk,Moderate,54.83,312,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16170,Champions,6869.0,3.0,Critical,Limited,59.74,234,True,5,7,0.7143,71.43,Moderate Stability,False,True
+12823,Champions,6501.5,2.308,At Risk,Moderate,54.12,324,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14154,Champions,6460.7,2.474,At Risk,Moderate,58.92,247,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15372,Champions,6017.06,3.136,Critical,Limited,63.71,181,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14918,Champions,5955.81,2.974,At Risk,Limited,62.68,200,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13593,Champions,5493.29,2.344,At Risk,Moderate,54.3,322,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15812,Champions,5201.47,2.455,At Risk,Strong,55.54,300,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15410,Champions,4685.72,2.742,At Risk,Limited,57.8,267,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14817,Champions,3959.86,2.436,At Risk,Moderate,54.38,319,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15983,Champions,3924.02,2.875,At Risk,Limited,57.43,274,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16336,Champions,3517.69,3.991,Critical,Limited,61.39,217,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13799,Champions,2803.57,3.343,Critical,Moderate,54.36,320,True,5,7,0.7143,71.43,Moderate Stability,True,True
+12739,Champions,2726.73,3.762,Critical,Limited,57.74,269,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16083,Champions,2351.42,4.591,Critical,Limited,59.66,237,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13748,Champions,2268.35,5.053,Critical,Limited,56.23,288,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16174,Champions,2246.75,3.848,Critical,Limited,55.03,307,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13561,Champions,1803.4,6.75,Critical,Limited,54.05,326,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15777,Champions,1762.61,5.5,Critical,Moderate,54.16,323,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15889,Champions,1699.67,7.476,Critical,Limited,56.8,283,True,5,7,0.7143,71.43,Moderate Stability,False,True
+12813,Inactive Customers,1687.8,5.229,Critical,Limited,55.5,302,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15732,Champions,1682.07,7.22,Critical,Limited,54.48,317,True,5,7,0.7143,71.43,Moderate Stability,False,True
+12926,Inactive Customers,1523.97,5.282,Critical,Moderate,54.04,327,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15580,Champions,1375.39,9.667,Critical,Strong,55.74,296,True,5,7,0.7143,71.43,Moderate Stability,True,True
+12591,Inactive Customers,1338.95,6.989,Critical,Limited,56.01,293,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13440,Inactive Customers,1295.25,30.286,Critical,Limited,63.52,183,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14821,Champions,1278.95,11.651,Critical,Limited,57.09,279,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15377,Inactive Customers,1211.75,23.212,Critical,Limited,64.28,176,True,5,7,0.7143,71.43,Moderate Stability,False,True
+18025,Inactive Customers,1177.72,10.857,Critical,Limited,54.89,310,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14693,Champions,1165.36,12.045,Critical,Limited,55.39,303,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17525,Inactive Customers,1161.9,10.435,Critical,Limited,58.21,263,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17770,Champions,1143.27,14.214,Critical,Limited,57.85,266,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15586,Inactive Customers,1139.1,10.981,Critical,Limited,58.5,255,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13295,Inactive Customers,1101.97,10.286,Critical,Limited,54.87,311,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17726,Inactive Customers,1092.06,12.571,Critical,Limited,54.42,318,True,5,7,0.7143,71.43,Moderate Stability,False,True
+16231,Inactive Customers,1074.47,14.074,Critical,Limited,57.12,278,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15003,Inactive Customers,1027.03,22.571,Critical,Limited,57.73,270,True,5,7,0.7143,71.43,Moderate Stability,False,True
+12793,Inactive Customers,1017.33,10.0,Critical,Limited,54.61,316,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13641,Inactive Customers,1016.47,58.273,Critical,Limited,60.52,225,True,5,7,0.7143,71.43,Moderate Stability,False,True
+13039,Inactive Customers,1010.73,27.857,Critical,Limited,59.73,235,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15771,Inactive Customers,1006.54,13.596,Critical,Limited,57.51,273,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15107,Champions,940.35,24.0,Critical,Limited,56.13,289,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17322,Inactive Customers,922.59,23.562,Critical,Limited,56.04,292,True,5,7,0.7143,71.43,Moderate Stability,False,True
+14065,Inactive Customers,891.02,18.571,Critical,Limited,56.08,291,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17968,Inactive Customers,855.54,24.933,Critical,Limited,55.58,298,True,5,7,0.7143,71.43,Moderate Stability,False,True
+17756,Inactive Customers,728.75,39.579,Critical,Limited,53.99,329,True,5,7,0.7143,71.43,Moderate Stability,False,True
+15795,Champions,1979.87,4.918,Critical,Limited,53.81,333,True,4,7,0.5714,57.14,Moderate Stability,True,True
+17127,Inactive Customers,1155.03,9.64,Critical,Limited,53.97,330,True,4,7,0.5714,57.14,Moderate Stability,True,True
+12791,Inactive Customers,1056.11,17.81,Critical,Limited,56.8,284,True,4,7,0.5714,57.14,Moderate Stability,True,True
+15973,Inactive Customers,988.44,11.651,Critical,Limited,55.89,294,True,4,7,0.5714,57.14,Moderate Stability,True,True
+16661,Inactive Customers,932.76,14.237,Critical,Moderate,53.83,332,True,4,7,0.5714,57.14,Moderate Stability,True,True
+16329,Inactive Customers,1664.92,4.602,Critical,Moderate,53.65,335,False,4,7,0.5714,57.14,Moderate Stability,True,True
+16391,Inactive Customers,1052.26,10.282,Critical,Moderate,53.33,346,False,4,7,0.5714,57.14,Moderate Stability,True,True
+15129,Champions,6860.18,2.55,At Risk,Moderate,53.59,337,False,3,7,0.4286,42.86,Unstable,True,True
+17203,Champions,5564.09,2.118,At Risk,Limited,53.73,334,False,3,7,0.4286,42.86,Unstable,True,True
+17787,Champions,2553.82,3.188,Critical,Moderate,53.59,338,False,3,7,0.4286,42.86,Unstable,True,True
+12422,Champions,5231.8,2.526,At Risk,Moderate,52.9,355,False,2,7,0.2857,28.57,Unstable,False,True
+13037,Champions,3914.95,2.673,At Risk,Moderate,53.2,350,False,2,7,0.2857,28.57,Unstable,False,True
+15079,Champions,3767.35,2.663,At Risk,Strong,53.21,349,False,2,7,0.2857,28.57,Unstable,False,True
+17931,Champions,3402.24,3.506,Critical,Moderate,53.37,345,False,2,7,0.2857,28.57,Unstable,False,True
+13707,Champions,3365.86,2.505,At Risk,Moderate,52.53,361,False,2,7,0.2857,28.57,Unstable,False,True
+15716,Champions,3014.66,2.98,At Risk,Moderate,50.16,406,False,2,7,0.2857,28.57,Unstable,False,True
+17692,Champions,2975.8,3.606,Critical,Moderate,53.08,353,False,2,7,0.2857,28.57,Unstable,False,True
+16520,Champions,2474.14,3.169,Critical,Moderate,53.55,339,False,2,7,0.2857,28.57,Unstable,False,True
+15658,Champions,2423.47,3.032,Critical,Moderate,49.91,412,False,2,7,0.2857,28.57,Unstable,False,True
+13280,Champions,2293.33,2.51,At Risk,Moderate,46.4,464,False,2,7,0.2857,28.57,Unstable,False,True
+16823,Champions,2243.09,3.234,Critical,Moderate,51.01,391,False,2,7,0.2857,28.57,Unstable,False,True
+13753,Champions,2094.57,3.388,Critical,Moderate,52.11,375,False,2,7,0.2857,28.57,Unstable,False,True
+12947,Champions,1908.03,3.692,Critical,Moderate,51.31,385,False,2,7,0.2857,28.57,Unstable,False,True
+16797,Inactive Customers,1802.02,3.98,Critical,Moderate,53.12,351,False,2,7,0.2857,28.57,Unstable,False,True
+13019,Inactive Customers,1229.95,8.261,Critical,Moderate,52.51,363,False,2,7,0.2857,28.57,Unstable,False,True
+15661,Champions,1215.95,9.353,Critical,Strong,52.64,359,False,2,7,0.2857,28.57,Unstable,False,True
+13293,Inactive Customers,1192.94,9.357,Critical,Moderate,53.62,336,False,2,7,0.2857,28.57,Unstable,False,True
+14275,Inactive Customers,1189.38,7.92,Critical,Moderate,51.11,388,False,2,7,0.2857,28.57,Unstable,False,True
+14370,Inactive Customers,1175.78,9.596,Critical,Moderate,53.33,347,False,2,7,0.2857,28.57,Unstable,False,True
+13393,Inactive Customers,1131.45,8.464,Critical,Moderate,53.05,354,False,2,7,0.2857,28.57,Unstable,False,True
+16183,Champions,1077.81,9.714,Critical,Limited,53.46,343,False,2,7,0.2857,28.57,Unstable,True,True
+14734,Inactive Customers,1056.42,9.467,Critical,Moderate,52.52,362,False,2,7,0.2857,28.57,Unstable,False,True
+12811,Inactive Customers,1033.9,7.25,Critical,Moderate,47.72,449,False,2,7,0.2857,28.57,Unstable,False,True
+13857,Inactive Customers,1001.01,10.795,Critical,Moderate,51.29,386,False,2,7,0.2857,28.57,Unstable,False,True
+16130,Inactive Customers,987.48,10.846,Critical,Moderate,52.32,371,False,2,7,0.2857,28.57,Unstable,False,True
+14615,Inactive Customers,951.76,8.876,Critical,Moderate,48.01,441,False,2,7,0.2857,28.57,Unstable,False,True
+14994,Inactive Customers,946.72,9.119,Critical,Moderate,48.38,435,False,2,7,0.2857,28.57,Unstable,False,True
+16199,Inactive Customers,942.75,12.281,Critical,Moderate,51.48,381,False,2,7,0.2857,28.57,Unstable,False,True
+14176,Inactive Customers,916.01,10.276,Critical,Moderate,48.99,429,False,2,7,0.2857,28.57,Unstable,False,True
+17332,Inactive Customers,838.27,16.277,Critical,Moderate,51.72,378,False,2,7,0.2857,28.57,Unstable,False,True
+13041,Inactive Customers,799.13,9.596,Critical,Moderate,46.3,465,False,2,7,0.2857,28.57,Unstable,False,True
+15309,Inactive Customers,797.96,21.069,Critical,Moderate,53.09,352,False,2,7,0.2857,28.57,Unstable,False,True
+15420,Inactive Customers,743.0,9.062,Critical,Moderate,43.64,512,False,2,7,0.2857,28.57,Unstable,False,True
+17681,Inactive Customers,731.2,19.29,Critical,Moderate,50.71,398,False,2,7,0.2857,28.57,Unstable,False,True
+16862,Inactive Customers,662.33,11.184,Critical,Moderate,44.28,498,False,2,7,0.2857,28.57,Unstable,False,True
+17963,Inactive Customers,643.16,11.238,Critical,Moderate,43.81,507,False,2,7,0.2857,28.57,Unstable,False,True
+14283,Inactive Customers,628.44,19.333,Critical,Moderate,47.92,445,False,2,7,0.2857,28.57,Unstable,False,True
+16158,Inactive Customers,628.32,20.92,Critical,Moderate,51.49,380,False,2,7,0.2857,28.57,Unstable,False,True
+14455,Inactive Customers,617.72,18.042,Critical,Moderate,46.96,460,False,2,7,0.2857,28.57,Unstable,False,True
+15160,Inactive Customers,589.27,17.048,Critical,Moderate,45.85,471,False,2,7,0.2857,28.57,Unstable,False,True
+14949,Inactive Customers,515.0,11.19,Critical,Moderate,40.66,566,False,2,7,0.2857,28.57,Unstable,False,True
+12788,Inactive Customers,444.9,29.0,Critical,Moderate,45.67,473,False,2,7,0.2857,28.57,Unstable,False,True
+15960,Inactive Customers,410.95,26.786,Critical,Moderate,44.69,490,False,2,7,0.2857,28.57,Unstable,False,True
+13346,Inactive Customers,299.4,14.03,Critical,Moderate,43.33,522,False,2,7,0.2857,28.57,Unstable,False,True
+15359,Inactive Customers,181.35,60.273,Critical,Moderate,50.81,394,False,2,7,0.2857,28.57,Unstable,False,True
+15301,Champions,7583.04,2.04,At Risk,Moderate,52.75,358,False,1,7,0.1429,14.29,Unstable,False,True
+15674,Champions,6948.23,2.0,At Risk,Moderate,53.29,348,False,1,7,0.1429,14.29,Unstable,False,True
+16316,Champions,5744.91,2.097,At Risk,Moderate,52.21,374,False,1,7,0.1429,14.29,Unstable,False,True
+15641,Champions,5345.55,2.12,At Risk,Moderate,52.37,369,False,1,7,0.1429,14.29,Unstable,False,True
+15606,Champions,5230.99,2.102,At Risk,Moderate,47.84,447,False,1,7,0.1429,14.29,Unstable,False,True
+16455,Champions,4376.87,2.065,At Risk,Moderate,49.04,426,False,1,7,0.1429,14.29,Unstable,False,True
+16072,Champions,4180.09,2.215,At Risk,Limited,48.96,430,False,1,7,0.1429,14.29,Unstable,False,True
+15823,Champions,3897.17,2.078,At Risk,Limited,44.07,501,False,1,7,0.1429,14.29,Unstable,False,True
+15827,Champions,3794.07,2.741,At Risk,Moderate,42.09,544,False,1,7,0.1429,14.29,Unstable,False,False
+15704,Champions,3734.66,2.203,At Risk,Limited,50.81,395,False,1,7,0.1429,14.29,Unstable,False,True
+12502,Champions,3723.87,2.087,At Risk,Moderate,48.3,437,False,1,7,0.1429,14.29,Unstable,False,True
+16772,Inactive Customers,3698.05,2.846,At Risk,Limited,51.08,389,False,1,7,0.1429,14.29,Unstable,False,True
+12857,Champions,3688.0,2.245,At Risk,Strong,51.24,387,False,1,7,0.1429,14.29,Unstable,False,True
+17848,Champions,3559.11,4.824,Critical,Moderate,52.28,373,False,1,7,0.1429,14.29,Unstable,False,False
+14882,Champions,3546.65,3.375,Critical,Limited,53.5,341,False,1,7,0.1429,14.29,Unstable,False,True
+16395,Champions,3518.41,2.103,At Risk,Limited,42.0,545,False,1,7,0.1429,14.29,Unstable,False,True
+17876,Inactive Customers,3424.02,2.899,At Risk,Limited,51.38,383,False,1,7,0.1429,14.29,Unstable,False,True
+15057,Champions,3255.96,2.329,At Risk,Moderate,50.19,405,False,1,7,0.1429,14.29,Unstable,False,True
+15625,Champions,3236.4,2.019,At Risk,Moderate,45.05,481,False,1,7,0.1429,14.29,Unstable,False,True
+16837,Champions,3170.98,2.286,At Risk,Limited,45.58,476,False,1,7,0.1429,14.29,Unstable,False,True
+15596,Champions,3130.04,2.405,At Risk,Moderate,49.33,421,False,1,7,0.1429,14.29,Unstable,False,True
+15754,Champions,3037.61,2.122,At Risk,Limited,45.51,477,False,1,7,0.1429,14.29,Unstable,False,True
+17961,Champions,2994.29,3.143,Critical,Moderate,41.65,553,False,1,7,0.1429,14.29,Unstable,False,False
+13501,Champions,2885.11,2.05,At Risk,Limited,41.33,558,False,1,7,0.1429,14.29,Unstable,False,True
+12352,Champions,2849.84,2.242,At Risk,Limited,43.8,508,False,1,7,0.1429,14.29,Unstable,False,True
+12669,Champions,2744.03,2.849,At Risk,Limited,48.95,431,False,1,7,0.1429,14.29,Unstable,False,True
+14808,Champions,2718.6,2.857,At Risk,Limited,51.01,392,False,1,7,0.1429,14.29,Unstable,False,True
+15985,Champions,2715.28,2.48,At Risk,Moderate,49.33,420,False,1,7,0.1429,14.29,Unstable,False,True
+14195,Champions,2615.6,2.072,At Risk,Moderate,43.93,506,False,1,7,0.1429,14.29,Unstable,False,True
+17317,Champions,2600.34,2.186,At Risk,Limited,42.62,535,False,1,7,0.1429,14.29,Unstable,False,True
+16795,Inactive Customers,2477.29,2.302,At Risk,Limited,43.73,509,False,1,7,0.1429,14.29,Unstable,False,True
+14256,Champions,2460.79,2.055,At Risk,Moderate,42.73,533,False,1,7,0.1429,14.29,Unstable,False,True
+15623,Champions,2437.05,2.328,At Risk,Moderate,43.93,505,False,1,7,0.1429,14.29,Unstable,False,True
+17505,Champions,2435.48,2.945,At Risk,Limited,51.46,382,False,1,7,0.1429,14.29,Unstable,False,True
+17994,Champions,2270.03,3.128,Critical,Moderate,45.0,483,False,1,7,0.1429,14.29,Unstable,False,False
+17460,Champions,2228.27,2.794,At Risk,Moderate,38.86,591,False,1,7,0.1429,14.29,Unstable,False,False
+15944,Champions,2164.24,2.368,At Risk,Moderate,44.38,496,False,1,7,0.1429,14.29,Unstable,False,True
+18116,Champions,2134.49,5.667,Critical,Limited,53.48,342,False,1,7,0.1429,14.29,Unstable,True,False
+17742,Champions,2098.48,2.505,At Risk,Moderate,38.71,594,False,1,7,0.1429,14.29,Unstable,False,False
+15456,Champions,2091.52,4.733,Critical,Moderate,52.3,372,False,1,7,0.1429,14.29,Unstable,False,False
+14896,Champions,2083.22,3.661,Critical,Moderate,49.93,411,False,1,7,0.1429,14.29,Unstable,False,False
+16027,Champions,2048.36,3.016,Critical,Moderate,40.03,575,False,1,7,0.1429,14.29,Unstable,False,False
+13696,Inactive Customers,2020.4,3.445,Critical,Limited,50.77,397,False,1,7,0.1429,14.29,Unstable,False,True
+17126,Champions,2016.43,4.781,Critical,Moderate,52.56,360,False,1,7,0.1429,14.29,Unstable,False,False
+17337,Champions,1981.06,2.533,At Risk,Moderate,44.76,488,False,1,7,0.1429,14.29,Unstable,False,False
+18220,Champions,1921.76,2.671,At Risk,Moderate,44.27,500,False,1,7,0.1429,14.29,Unstable,False,False
+14327,Champions,1894.93,3.037,Critical,Moderate,46.82,462,False,1,7,0.1429,14.29,Unstable,False,False
+16634,Champions,1814.61,3.328,Critical,Moderate,47.52,453,False,1,7,0.1429,14.29,Unstable,False,False
+17165,Champions,1794.32,4.014,Critical,Moderate,51.36,384,False,1,7,0.1429,14.29,Unstable,False,False
+12369,Inactive Customers,1791.15,3.632,Critical,Limited,50.24,404,False,1,7,0.1429,14.29,Unstable,False,True
+14850,Champions,1770.96,2.943,At Risk,Moderate,42.19,541,False,1,7,0.1429,14.29,Unstable,False,False
+14584,Champions,1738.16,5.667,Critical,Limited,53.39,344,False,1,7,0.1429,14.29,Unstable,True,False
+14021,Champions,1716.58,2.916,At Risk,Strong,41.21,559,False,1,7,0.1429,14.29,Unstable,False,False
+14692,Champions,1715.14,3.286,Critical,Moderate,40.12,572,False,1,7,0.1429,14.29,Unstable,False,False
+16654,Champions,1711.47,2.582,At Risk,Strong,37.97,604,False,1,7,0.1429,14.29,Unstable,False,False
+15976,Champions,1694.41,2.964,At Risk,Moderate,42.97,529,False,1,7,0.1429,14.29,Unstable,False,False
+18062,Champions,1632.67,3.551,Critical,Moderate,46.08,467,False,1,7,0.1429,14.29,Unstable,False,False
+15167,Champions,1627.62,3.69,Critical,Moderate,48.65,434,False,1,7,0.1429,14.29,Unstable,False,False
+15422,Champions,1619.97,4.836,Critical,Moderate,49.93,410,False,1,7,0.1429,14.29,Unstable,False,False
+15279,Inactive Customers,1580.54,4.251,Critical,Moderate,50.53,400,False,1,7,0.1429,14.29,Unstable,False,False
+17454,Champions,1547.94,3.712,Critical,Strong,41.8,549,False,1,7,0.1429,14.29,Unstable,False,False
+15798,Inactive Customers,1535.37,5.217,Critical,Limited,53.5,340,False,1,7,0.1429,14.29,Unstable,True,False
+16037,Champions,1509.34,3.418,Critical,Moderate,44.63,492,False,1,7,0.1429,14.29,Unstable,False,False
+17179,Champions,1507.26,3.315,Critical,Moderate,42.11,543,False,1,7,0.1429,14.29,Unstable,False,False
+17582,Champions,1446.95,3.435,Critical,Moderate,43.96,504,False,1,7,0.1429,14.29,Unstable,False,False
+12805,Inactive Customers,1434.95,3.82,Critical,Moderate,47.6,451,False,1,7,0.1429,14.29,Unstable,False,False
+13475,Champions,1431.78,5.189,Critical,Moderate,52.41,368,False,1,7,0.1429,14.29,Unstable,False,False
+17438,Champions,1422.77,2.746,At Risk,Moderate,38.3,597,False,1,7,0.1429,14.29,Unstable,False,False
+17496,Inactive Customers,1412.89,5.358,Critical,Moderate,52.78,357,False,1,7,0.1429,14.29,Unstable,False,False
+16167,Inactive Customers,1386.12,3.43,Critical,Moderate,42.48,538,False,1,7,0.1429,14.29,Unstable,False,False
+16727,Inactive Customers,1377.77,5.448,Critical,Moderate,52.44,366,False,1,7,0.1429,14.29,Unstable,False,False
+17908,Inactive Customers,1374.5,4.4,Critical,Moderate,46.99,459,False,1,7,0.1429,14.29,Unstable,False,False
+14114,Champions,1364.09,4.567,Critical,Moderate,44.78,487,False,1,7,0.1429,14.29,Unstable,False,False
+16588,Inactive Customers,1361.28,5.609,Critical,Moderate,52.47,364,False,1,7,0.1429,14.29,Unstable,False,False
+17150,Inactive Customers,1357.95,5.164,Critical,Moderate,47.46,454,False,1,7,0.1429,14.29,Unstable,False,False
+17429,Champions,1357.46,2.867,At Risk,Moderate,37.18,617,False,1,7,0.1429,14.29,Unstable,False,False
+12960,Inactive Customers,1322.07,4.929,Critical,Moderate,49.78,414,False,1,7,0.1429,14.29,Unstable,False,False
+13497,Champions,1320.33,3.291,Critical,Moderate,38.93,590,False,1,7,0.1429,14.29,Unstable,False,False
+16756,Champions,1312.37,4.175,Critical,Moderate,42.81,532,False,1,7,0.1429,14.29,Unstable,False,False
+13855,Inactive Customers,1310.34,5.219,Critical,Moderate,50.3,402,False,1,7,0.1429,14.29,Unstable,False,False
+15108,Champions,1300.25,3.55,Critical,Moderate,43.59,514,False,1,7,0.1429,14.29,Unstable,False,False
+16943,Champions,1299.49,2.986,At Risk,Moderate,37.46,612,False,1,7,0.1429,14.29,Unstable,False,False
+14478,Inactive Customers,1276.66,3.683,Critical,Moderate,43.64,511,False,1,7,0.1429,14.29,Unstable,False,False
+13916,Inactive Customers,1275.81,5.949,Critical,Moderate,51.96,377,False,1,7,0.1429,14.29,Unstable,False,False
+17343,Inactive Customers,1259.94,5.651,Critical,Moderate,47.61,450,False,1,7,0.1429,14.29,Unstable,False,False
+12402,Champions,1256.9,4.629,Critical,Strong,44.33,497,False,1,7,0.1429,14.29,Unstable,False,False
+15064,Inactive Customers,1254.41,4.952,Critical,Moderate,48.15,439,False,1,7,0.1429,14.29,Unstable,False,False
+13863,Inactive Customers,1239.55,3.221,Critical,Moderate,39.9,578,False,1,7,0.1429,14.29,Unstable,False,False
+14231,Champions,1235.62,3.286,Critical,Moderate,40.26,569,False,1,7,0.1429,14.29,Unstable,False,False
+17342,Inactive Customers,1227.54,2.857,At Risk,Moderate,36.39,626,False,1,7,0.1429,14.29,Unstable,False,False
+16946,Inactive Customers,1222.04,6.0,Critical,Moderate,48.99,428,False,1,7,0.1429,14.29,Unstable,False,False
+13304,Inactive Customers,1217.99,3.385,Critical,Moderate,40.27,568,False,1,7,0.1429,14.29,Unstable,False,False
+17713,Inactive Customers,1198.09,6.279,Critical,Moderate,50.78,396,False,1,7,0.1429,14.29,Unstable,False,False
+16306,Champions,1192.82,6.485,Critical,Moderate,47.95,444,False,1,7,0.1429,14.29,Unstable,False,False
+17239,Inactive Customers,1189.45,4.173,Critical,Moderate,43.66,510,False,1,7,0.1429,14.29,Unstable,False,False
+12972,Inactive Customers,1161.2,6.369,Critical,Moderate,50.04,408,False,1,7,0.1429,14.29,Unstable,False,False
+13856,Champions,1142.03,8.244,Critical,Limited,48.86,433,False,1,7,0.1429,14.29,Unstable,False,True
+15879,Inactive Customers,1137.8,3.462,Critical,Moderate,38.98,589,False,1,7,0.1429,14.29,Unstable,False,False
+13368,Inactive Customers,1121.5,3.338,Critical,Moderate,37.44,613,False,1,7,0.1429,14.29,Unstable,False,False
+16702,Inactive Customers,1110.83,4.674,Critical,Moderate,43.57,515,False,1,7,0.1429,14.29,Unstable,False,False
+17137,Inactive Customers,1099.81,6.95,Critical,Moderate,47.4,455,False,1,7,0.1429,14.29,Unstable,False,False
+14343,Inactive Customers,1079.66,4.795,Critical,Moderate,42.96,530,False,1,7,0.1429,14.29,Unstable,False,False
+13567,Inactive Customers,1079.29,7.593,Critical,Limited,50.1,407,False,1,7,0.1429,14.29,Unstable,False,True
+17849,Champions,1063.76,3.842,Critical,Moderate,36.57,623,False,1,7,0.1429,14.29,Unstable,False,False
+17578,Champions,1047.33,8.264,Critical,Limited,48.38,436,False,1,7,0.1429,14.29,Unstable,False,True
+17362,Champions,1024.04,4.444,Critical,Moderate,38.71,593,False,1,7,0.1429,14.29,Unstable,False,False
+16787,Inactive Customers,1017.53,5.169,Critical,Moderate,42.66,534,False,1,7,0.1429,14.29,Unstable,False,False
+17980,Champions,1012.72,4.256,Critical,Moderate,39.57,585,False,1,7,0.1429,14.29,Unstable,False,False
+16699,Inactive Customers,994.6,6.145,Critical,Moderate,43.61,513,False,1,7,0.1429,14.29,Unstable,False,False
+14454,Inactive Customers,977.3,4.309,Critical,Moderate,38.0,603,False,1,7,0.1429,14.29,Unstable,False,False
+17955,Champions,949.9,13.267,Critical,Limited,52.36,370,False,1,7,0.1429,14.29,Unstable,False,True
+14437,Inactive Customers,936.34,7.394,Critical,Moderate,45.35,478,False,1,7,0.1429,14.29,Unstable,False,False
+15723,Inactive Customers,930.7,7.766,Critical,Moderate,46.43,463,False,1,7,0.1429,14.29,Unstable,False,False
+13288,Inactive Customers,927.61,11.1,Critical,Limited,50.41,401,False,1,7,0.1429,14.29,Unstable,False,True
+16975,Inactive Customers,926.12,10.341,Critical,Limited,52.46,365,False,1,7,0.1429,14.29,Unstable,False,True
+16034,Champions,911.32,16.417,Critical,Limited,52.84,356,False,1,7,0.1429,14.29,Unstable,False,True
+16387,Inactive Customers,882.46,5.873,Critical,Moderate,40.9,562,False,1,7,0.1429,14.29,Unstable,False,False
+15224,Inactive Customers,871.36,3.967,Critical,Moderate,34.21,655,False,1,7,0.1429,14.29,Unstable,False,False
+17167,Inactive Customers,867.11,11.515,Critical,Limited,52.04,376,False,1,7,0.1429,14.29,Unstable,False,True
+17223,Inactive Customers,850.88,9.569,Critical,Limited,49.19,423,False,1,7,0.1429,14.29,Unstable,False,True
+12891,Champions,840.5,5.471,Critical,Moderate,39.66,581,False,1,7,0.1429,14.29,Unstable,False,False
+13795,Inactive Customers,836.3,3.814,Critical,Moderate,32.81,676,False,1,7,0.1429,14.29,Unstable,False,False
+15945,Inactive Customers,827.27,4.816,Critical,Moderate,36.51,624,False,1,7,0.1429,14.29,Unstable,False,False
+14556,Inactive Customers,815.69,12.978,Critical,Limited,51.07,390,False,1,7,0.1429,14.29,Unstable,False,True
+16658,Inactive Customers,814.07,5.952,Critical,Moderate,39.59,584,False,1,7,0.1429,14.29,Unstable,False,False
+17281,Inactive Customers,797.85,6.048,Critical,Strong,39.43,586,False,1,7,0.1429,14.29,Unstable,False,False
+16155,Inactive Customers,796.9,7.346,Critical,Moderate,42.19,542,False,1,7,0.1429,14.29,Unstable,False,False
+13770,Inactive Customers,785.37,4.976,Critical,Moderate,35.95,632,False,1,7,0.1429,14.29,Unstable,False,False
+13287,Inactive Customers,781.59,11.96,Critical,Limited,49.21,422,False,1,7,0.1429,14.29,Unstable,False,True
+17691,Inactive Customers,780.05,11.581,Critical,Limited,47.74,448,False,1,7,0.1429,14.29,Unstable,False,True
+16565,Inactive Customers,773.05,5.29,Critical,Moderate,36.44,625,False,1,7,0.1429,14.29,Unstable,False,False
+14247,Inactive Customers,753.56,4.689,Critical,Moderate,34.25,654,False,1,7,0.1429,14.29,Unstable,False,False
+14942,Inactive Customers,746.56,4.418,Critical,Moderate,33.0,673,False,1,7,0.1429,14.29,Unstable,False,False
+17548,Inactive Customers,731.26,18.0,Critical,Limited,49.91,413,False,1,7,0.1429,14.29,Unstable,False,True
+13057,Inactive Customers,709.59,10.515,Critical,Limited,45.6,474,False,1,7,0.1429,14.29,Unstable,False,True
+16997,Inactive Customers,702.0,15.622,Critical,Limited,49.06,424,False,1,7,0.1429,14.29,Unstable,False,True
+15361,Inactive Customers,689.07,40.222,Critical,Limited,52.42,367,False,1,7,0.1429,14.29,Unstable,False,True
+12601,Champions,681.26,3.878,Critical,Moderate,29.96,707,False,1,7,0.1429,14.29,Unstable,False,False
+14182,Inactive Customers,678.77,9.061,Critical,Moderate,41.92,547,False,1,7,0.1429,14.29,Unstable,False,False
+13433,Inactive Customers,658.32,5.398,Critical,Moderate,33.87,661,False,1,7,0.1429,14.29,Unstable,False,False
+15715,Inactive Customers,658.02,17.375,Critical,Limited,48.01,442,False,1,7,0.1429,14.29,Unstable,False,True
+14558,Inactive Customers,655.5,17.013,Critical,Limited,48.04,440,False,1,7,0.1429,14.29,Unstable,False,True
+12855,Inactive Customers,650.94,24.867,Critical,Limited,49.63,416,False,1,7,0.1429,14.29,Unstable,False,True
+17312,Inactive Customers,644.3,13.238,Critical,Limited,45.92,470,False,1,7,0.1429,14.29,Unstable,False,True
+15183,Inactive Customers,639.93,29.622,Critical,Limited,50.63,399,False,1,7,0.1429,14.29,Unstable,False,True
+12734,Inactive Customers,639.65,17.65,Critical,Limited,47.91,446,False,1,7,0.1429,14.29,Unstable,False,True
+17209,Inactive Customers,595.7,14.943,Critical,Limited,45.59,475,False,1,7,0.1429,14.29,Unstable,False,True
+14746,Inactive Customers,593.5,47.882,Critical,Limited,50.03,409,False,1,7,0.1429,14.29,Unstable,False,True
+14170,Inactive Customers,570.18,37.6,Critical,Limited,48.95,432,False,1,7,0.1429,14.29,Unstable,False,True
+18039,Inactive Customers,548.22,5.515,Critical,Moderate,31.74,687,False,1,7,0.1429,14.29,Unstable,False,False
+13785,Inactive Customers,542.49,26.812,Critical,Limited,47.53,452,False,1,7,0.1429,14.29,Unstable,False,True
+17580,Inactive Customers,541.02,5.5,Critical,Moderate,32.47,680,False,1,7,0.1429,14.29,Unstable,False,False
+16707,Inactive Customers,533.41,6.914,Critical,Moderate,34.71,650,False,1,7,0.1429,14.29,Unstable,False,False
+16935,Inactive Customers,530.86,19.1,Critical,Limited,45.12,480,False,1,7,0.1429,14.29,Unstable,False,True
+15881,Inactive Customers,501.39,12.038,Critical,Limited,42.54,537,False,1,7,0.1429,14.29,Unstable,False,True
+14322,Inactive Customers,474.1,19.545,Critical,Limited,44.45,495,False,1,7,0.1429,14.29,Unstable,False,True
+15323,Inactive Customers,434.6,11.374,Critical,Limited,38.37,596,False,1,7,0.1429,14.29,Unstable,False,True
+13413,Inactive Customers,429.44,71.111,Critical,Limited,50.29,403,False,1,7,0.1429,14.29,Unstable,False,True
+17740,Inactive Customers,426.9,7.8,Critical,Moderate,37.57,610,False,1,7,0.1429,14.29,Unstable,False,False
+13442,Inactive Customers,419.87,18.817,Critical,Limited,41.92,546,False,1,7,0.1429,14.29,Unstable,False,True
+17918,Inactive Customers,396.39,200.4,Critical,Limited,45.05,482,False,1,7,0.1429,14.29,Unstable,False,True
+16827,Inactive Customers,392.13,12.312,Critical,Limited,41.67,551,False,1,7,0.1429,14.29,Unstable,False,True
+14779,Inactive Customers,386.15,13.07,Critical,Limited,38.0,601,False,1,7,0.1429,14.29,Unstable,False,True
+12889,Inactive Customers,385.46,10.053,Critical,Moderate,37.0,618,False,1,7,0.1429,14.29,Unstable,False,False
+12651,Inactive Customers,377.75,7.614,Critical,Moderate,33.09,671,False,1,7,0.1429,14.29,Unstable,False,False
+17912,Inactive Customers,374.55,41.467,Critical,Limited,49.01,427,False,1,7,0.1429,14.29,Unstable,False,True
+14172,Inactive Customers,369.02,32.757,Critical,Limited,42.93,531,False,1,7,0.1429,14.29,Unstable,False,True
+12845,Inactive Customers,354.09,134.0,Critical,Limited,46.0,468,False,1,7,0.1429,14.29,Unstable,False,True
+15334,Inactive Customers,350.82,18.471,Critical,Limited,39.59,583,False,1,7,0.1429,14.29,Unstable,False,True
+16436,Inactive Customers,319.14,20.585,Critical,Limited,39.97,576,False,1,7,0.1429,14.29,Unstable,False,True
+13399,Inactive Customers,275.4,16.909,Critical,Limited,37.88,606,False,1,7,0.1429,14.29,Unstable,False,True
+17808,Inactive Customers,262.64,61.0,Critical,Limited,44.93,485,False,1,7,0.1429,14.29,Unstable,False,True
+16866,Inactive Customers,207.74,13.429,Critical,Limited,35.72,635,False,1,7,0.1429,14.29,Unstable,False,True
+16112,Inactive Customers,195.74,12.0,Critical,Limited,37.64,609,False,1,7,0.1429,14.29,Unstable,False,True
+18037,Champions,167.42,3.875,Critical,Moderate,29.89,708,False,1,7,0.1429,14.29,Unstable,False,False

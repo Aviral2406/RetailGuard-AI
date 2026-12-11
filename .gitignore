@@ -1,0 +1,30 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Credentials and environment
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Large raw datasets and intermediate binary caches
+online_retail_II (2)/
+online_retail_II (2).zip
+data/processed/*.pkl
+data/processed/*.parquet
+*.tmp
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.cursor/

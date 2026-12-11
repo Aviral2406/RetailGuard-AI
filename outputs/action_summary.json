@@ -1,0 +1,32 @@
+{
+  "status": "completed",
+  "data_reference_date": "2011-12-10",
+  "total_recommendations": 103,
+  "counts_by_status": {
+    "Recommend for review": 65,
+    "Monitor": 27,
+    "Manual review required": 10,
+    "Revise proposed campaign": 1
+  },
+  "counts_by_source_module": {
+    "customer_risk": 30,
+    "decision_stress": 25,
+    "customer_migration": 25,
+    "revenue_leakage": 10,
+    "market_basket": 10,
+    "historical_replay": 1,
+    "discount_simulator": 1,
+    "revenue_forecast": 1
+  },
+  "available_inputs": {
+    "customer_risk": true,
+    "historical_replay": true,
+    "budget_optimizer": true,
+    "decision_stress": true,
+    "discount_simulator": true,
+    "revenue_leakage": true,
+    "customer_migration": true,
+    "market_basket": true,
+    "revenue_forecast": true
+  }
+}

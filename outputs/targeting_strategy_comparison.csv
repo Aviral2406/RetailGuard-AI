@@ -1,0 +1,6 @@
+strategy,eligible_customers,selected_count,total_contact_cost_gbp,total_historical_monetary_gbp,mean_monetary_gbp,mean_aov_gbp,mean_frequency,mean_inactivity_ratio,mean_recency_days,pct_critical,pct_at_risk,note
+random,812,333,4995.0,1164177.43,3496.03,366.89,7.91,9.53,293.2,74.69,25.31,"Mean across 30 random seeds; descriptive only, not causal uplift."
+historical_spending,812,333,4995.0,2436086.4,7315.57,565.2,13.02,9.86,232.7,71.17,28.83,Ranks by historical Monetary value.
+personalized_inactivity,812,333,4995.0,1078553.79,3238.9,376.15,7.75,17.85,381.7,100.0,0.0,Ranks by uncapped InactivityRatio.
+traditional_recency,812,333,4995.0,727719.79,2185.34,359.58,5.64,14.61,442.4,91.29,8.71,Alternative baseline: ranks by Recency days.
+combined_priority_score,812,333,4995.0,2295383.96,6893.04,534.69,11.67,13.29,298.4,90.69,9.31,Configurable weighted percentile score.

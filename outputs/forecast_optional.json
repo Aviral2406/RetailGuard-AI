@@ -1,0 +1,118 @@
+{
+  "status": "optional_isolated_from_core_pipeline",
+  "measure": "Weekly net transaction value (positive purchases + recorded adjustments)",
+  "train_end": "2011-08-09",
+  "test_start": "2011-08-16",
+  "test_end": "2011-11-29",
+  "model": "Holt-Winters additive seasonality period=4",
+  "baseline": "Year-ago same week (lag 52)",
+  "holt_winters_test": {
+    "mae": 96796.57,
+    "rmse": 115016.06,
+    "mape_pct": 34.5
+  },
+  "baseline_test": {
+    "mae": 39868.27,
+    "rmse": 62215.19,
+    "mape_pct": 16.03
+  },
+  "winner_on_mae": "baseline",
+  "test_detail": [
+    {
+      "week": "2011-08-16",
+      "actual": 181053.57,
+      "holt_winters": 176283.99,
+      "baseline_year_ago": 168933.6
+    },
+    {
+      "week": "2011-08-23",
+      "actual": 121175.71,
+      "holt_winters": 167848.17,
+      "baseline_year_ago": 102769.56
+    },
+    {
+      "week": "2011-08-30",
+      "actual": 180176.7,
+      "holt_winters": 158958.51,
+      "baseline_year_ago": 168277.39
+    },
+    {
+      "week": "2011-09-06",
+      "actual": 181963.89,
+      "holt_winters": 175249.5,
+      "baseline_year_ago": 138799.45
+    },
+    {
+      "week": "2011-09-13",
+      "actual": 228639.45,
+      "holt_winters": 172722.71,
+      "baseline_year_ago": 166853.31
+    },
+    {
+      "week": "2011-09-20",
+      "actual": 308090.35,
+      "holt_winters": 164286.89,
+      "baseline_year_ago": 293691.72
+    },
+    {
+      "week": "2011-09-27",
+      "actual": 242046.21,
+      "holt_winters": 155397.23,
+      "baseline_year_ago": 231955.58
+    },
+    {
+      "week": "2011-10-04",
+      "actual": 281631.89,
+      "holt_winters": 171688.22,
+      "baseline_year_ago": 260962.19
+    },
+    {
+      "week": "2011-10-11",
+      "actual": 210124.79,
+      "holt_winters": 169161.44,
+      "baseline_year_ago": 304616.89
+    },
+    {
+      "week": "2011-10-18",
+      "actual": 254166.53,
+      "holt_winters": 160725.61,
+      "baseline_year_ago": 223367.95
+    },
+    {
+      "week": "2011-10-25",
+      "actual": 247842.51,
+      "holt_winters": 151835.96,
+      "baseline_year_ago": 203828.74
+    },
+    {
+      "week": "2011-11-01",
+      "actual": 308408.74,
+      "holt_winters": 168126.94,
+      "baseline_year_ago": 334626.23
+    },
+    {
+      "week": "2011-11-08",
+      "actual": 387658.74,
+      "holt_winters": 165600.16,
+      "baseline_year_ago": 382421.58
+    },
+    {
+      "week": "2011-11-15",
+      "actual": 315062.54,
+      "holt_winters": 157164.33,
+      "baseline_year_ago": 288633.16
+    },
+    {
+      "week": "2011-11-22",
+      "actual": 313958.1,
+      "holt_winters": 148274.68,
+      "baseline_year_ago": 328542.07
+    },
+    {
+      "week": "2011-11-29",
+      "actual": 321290.5,
+      "holt_winters": 164565.66,
+      "baseline_year_ago": 524875.41
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "original_rows": 1067371,
+  "rows_per_worksheet": {
+    "Year 2009-2010": 525461,
+    "Year 2010-2011": 541910
+  },
+  "rows_after_exact_duplicate_removal": 1055238,
+  "removed_duplicate_records": 12133,
+  "valid_records": 1055238,
+  "invalid_dates": 0,
+  "invalid_quantities": 0,
+  "invalid_prices": 0,
+  "missing_customer_ids": 242870,
+  "pct_lines_missing_customer_id": 23.02,
+  "missing_descriptions": 4382,
+  "zero_price_rows": 6191,
+  "negative_price_rows": 5,
+  "negative_quantity_rows": 22889,
+  "cancellation_invoice_rows": 19433,
+  "negative_qty_without_C_invoice": 3457,
+  "C_invoice_without_negative_qty": 1,
+  "unusual_high_value_positive_lines": 1030,
+  "high_value_line_threshold": 847.6473599999956,
+  "gross_positive_sales_value": 20913891.47,
+  "recorded_negative_adjustments": -1523414.81,
+  "net_transaction_value": 19231800.52,
+  "anonymous_customer_revenue": 2638407.51,
+  "identified_positive_purchase_value": 17685460.64,
+  "unique_identified_customers": 5878,
+  "unique_products": 5304,
+  "unique_invoices": 53628,
+  "dataset_date_range": {
+    "min": "2009-12-01 07:45:00",
+    "max": "2011-12-09 12:50:00"
+  },
+  "preprocessing_metric_impacts": [
+    {
+      "issue": "Treat cancellations/negative qty as positive sales (absolute quantity)",
+      "owner_metric": "Net transaction value",
+      "naive_value": 22279377.28,
+      "corrected_value": 19231800.52,
+      "absolute_change": 3047576.76,
+      "pct_of_corrected": 15.85
+    },
+    {
+      "issue": "Drop missing-Customer-ID lines from sales totals",
+      "owner_metric": "Net transaction value",
+      "naive_value": 16593393.01,
+      "corrected_value": 19231800.52,
+      "absolute_change": 2638407.51,
+      "pct_of_corrected": 13.72
+    },
+    {
+      "issue": "Keep exact duplicate rows",
+      "owner_metric": "Row count / duplicated revenue risk",
+      "naive_value": 1067371,
+      "corrected_value": 1055238,
+      "absolute_change": 12133,
+      "pct_of_corrected": 1.15
+    }
+  ],
+  "most_consequential_issue": {
+    "issue": "Treat cancellations/negative qty as positive sales (absolute quantity)",
+    "owner_metric": "Net transaction value",
+    "naive_value": 22279377.28,
+    "corrected_value": 19231800.52,
+    "absolute_change": 3047576.76,
+    "pct_of_corrected": 15.85,
+    "why": "The largest swing in an owner-facing money metric is treating refunds/cancellations as extra positive sales. Gross vs net must stay separate; cancellations are not subtracted twice because line Revenue already carries sign."
+  },
+  "definitions": {
+    "gross_positive_sales_value": "Sum of Quantity\u00d7Price on PositivePurchaseFlag lines (qty>0, price>0, invoice not C).",
+    "recorded_negative_adjustments": "Sum of Quantity\u00d7Price on C-prefix invoices or qty<0. Not all are verified matched returns.",
+    "net_transaction_value": "Sum of Quantity\u00d7Price on valid records. Revenue is transaction value, not profit.",
+    "anonymous_lines": "Missing Customer ID kept in sales totals; excluded from RFM/risk."
+  },
+  "cache": {
+    "schema_version": "retailguard-v2",
+    "engine": "parquet",
+    "parquet_available": true
+  }
+}

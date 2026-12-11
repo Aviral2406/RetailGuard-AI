@@ -1,0 +1,63 @@
+{
+  "status": "completed",
+  "earlier_snapshot": "2011-06-01",
+  "later_snapshot": "2011-09-01",
+  "observation_window_days": 365,
+  "comparable_cohort_customers": 3984,
+  "newly_observed_later_customers": 351,
+  "dormant_no_purchase_later_window": 354,
+  "migration_direction_counts": {
+    "Maintained": 1999,
+    "Maintained Favourable": 1346,
+    "Deteriorated": 346,
+    "Improved": 293
+  },
+  "deteriorating_or_risk_escalated_count": 1079,
+  "personalized_risk_increased_count": 971,
+  "segment_quality_order": {
+    "Inactive Customers": 0,
+    "Champions": 1
+  },
+  "sankey": {
+    "nodes": [
+      "Earlier: Champions",
+      "Earlier: Inactive Customers",
+      "Later: Champions",
+      "Later: Inactive Customers"
+    ],
+    "links": [
+      {
+        "source": 0,
+        "target": 2,
+        "source_label": "Earlier: Champions",
+        "target_label": "Later: Champions",
+        "value": 1346
+      },
+      {
+        "source": 0,
+        "target": 3,
+        "source_label": "Earlier: Champions",
+        "target_label": "Later: Inactive Customers",
+        "value": 346
+      },
+      {
+        "source": 1,
+        "target": 2,
+        "source_label": "Earlier: Inactive Customers",
+        "target_label": "Later: Champions",
+        "value": 293
+      },
+      {
+        "source": 1,
+        "target": 3,
+        "source_label": "Earlier: Inactive Customers",
+        "target_label": "Later: Inactive Customers",
+        "value": 1999
+      }
+    ]
+  },
+  "methodology_note": "Reference K-Means scaler and centroids fit strictly on earlier snapshot and applied unchanged to later snapshot over equal 365-day observation windows.",
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\customer_migration_heatmap.png"
+  ]
+}

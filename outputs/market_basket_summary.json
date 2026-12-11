@@ -1,0 +1,421 @@
+{
+  "status": "completed",
+  "total_eligible_baskets": 39516,
+  "candidate_products_above_min_support": 706,
+  "skipped_large_baskets_gt_max_items": 1577,
+  "max_basket_items_cap": 50,
+  "thresholds": {
+    "min_support": 0.01,
+    "min_confidence": 0.25,
+    "min_lift": 2.0,
+    "min_cooccurrence": 50
+  },
+  "rules_found": 214,
+  "bundle_candidates": 50,
+  "network_edges_top50": [
+    {
+      "AntecedentStockCode": "21124",
+      "ConsequentStockCode": "21122",
+      "CooccurrenceCount": 421,
+      "Support": 0.010654,
+      "Confidence": 0.669316,
+      "Lift": 32.7741
+    },
+    {
+      "AntecedentStockCode": "21122",
+      "ConsequentStockCode": "21124",
+      "CooccurrenceCount": 421,
+      "Support": 0.010654,
+      "Confidence": 0.521685,
+      "Lift": 32.7741
+    },
+    {
+      "AntecedentStockCode": "22745",
+      "ConsequentStockCode": "22748",
+      "CooccurrenceCount": 413,
+      "Support": 0.010451,
+      "Confidence": 0.587482,
+      "Lift": 31.287
+    },
+    {
+      "AntecedentStockCode": "22748",
+      "ConsequentStockCode": "22745",
+      "CooccurrenceCount": 413,
+      "Support": 0.010451,
+      "Confidence": 0.556604,
+      "Lift": 31.287
+    },
+    {
+      "AntecedentStockCode": "47590A",
+      "ConsequentStockCode": "47590B",
+      "CooccurrenceCount": 402,
+      "Support": 0.010173,
+      "Confidence": 0.583454,
+      "Lift": 26.4401
+    },
+    {
+      "AntecedentStockCode": "47590B",
+      "ConsequentStockCode": "47590A",
+      "CooccurrenceCount": 402,
+      "Support": 0.010173,
+      "Confidence": 0.461009,
+      "Lift": 26.4401
+    },
+    {
+      "AntecedentStockCode": "22569",
+      "ConsequentStockCode": "22570",
+      "CooccurrenceCount": 411,
+      "Support": 0.010401,
+      "Confidence": 0.524235,
+      "Lift": 25.67
+    },
+    {
+      "AntecedentStockCode": "22570",
+      "ConsequentStockCode": "22569",
+      "CooccurrenceCount": 411,
+      "Support": 0.010401,
+      "Confidence": 0.509294,
+      "Lift": 25.67
+    },
+    {
+      "AntecedentStockCode": "22578",
+      "ConsequentStockCode": "22577",
+      "CooccurrenceCount": 401,
+      "Support": 0.010148,
+      "Confidence": 0.522135,
+      "Lift": 24.7989
+    },
+    {
+      "AntecedentStockCode": "22577",
+      "ConsequentStockCode": "22578",
+      "CooccurrenceCount": 401,
+      "Support": 0.010148,
+      "Confidence": 0.481971,
+      "Lift": 24.7989
+    },
+    {
+      "AntecedentStockCode": "23300",
+      "ConsequentStockCode": "23301",
+      "CooccurrenceCount": 401,
+      "Support": 0.010148,
+      "Confidence": 0.529024,
+      "Lift": 22.8969
+    },
+    {
+      "AntecedentStockCode": "23301",
+      "ConsequentStockCode": "23300",
+      "CooccurrenceCount": 401,
+      "Support": 0.010148,
+      "Confidence": 0.439211,
+      "Lift": 22.8969
+    },
+    {
+      "AntecedentStockCode": "21086",
+      "ConsequentStockCode": "21094",
+      "CooccurrenceCount": 479,
+      "Support": 0.012122,
+      "Confidence": 0.568209,
+      "Lift": 22.8184
+    },
+    {
+      "AntecedentStockCode": "21094",
+      "ConsequentStockCode": "21086",
+      "CooccurrenceCount": 479,
+      "Support": 0.012122,
+      "Confidence": 0.486789,
+      "Lift": 22.8184
+    },
+    {
+      "AntecedentStockCode": "84997C",
+      "ConsequentStockCode": "84997D",
+      "CooccurrenceCount": 545,
+      "Support": 0.013792,
+      "Confidence": 0.573081,
+      "Lift": 20.8718
+    },
+    {
+      "AntecedentStockCode": "84997D",
+      "ConsequentStockCode": "84997C",
+      "CooccurrenceCount": 545,
+      "Support": 0.013792,
+      "Confidence": 0.502304,
+      "Lift": 20.8718
+    },
+    {
+      "AntecedentStockCode": "84997C",
+      "ConsequentStockCode": "84997B",
+      "CooccurrenceCount": 483,
+      "Support": 0.012223,
+      "Confidence": 0.507886,
+      "Lift": 19.6954
+    },
+    {
+      "AntecedentStockCode": "84997B",
+      "ConsequentStockCode": "84997C",
+      "CooccurrenceCount": 483,
+      "Support": 0.012223,
+      "Confidence": 0.473994,
+      "Lift": 19.6954
+    },
+    {
+      "AntecedentStockCode": "15056BL",
+      "ConsequentStockCode": "15056N",
+      "CooccurrenceCount": 397,
+      "Support": 0.010047,
+      "Confidence": 0.463244,
+      "Lift": 17.7208
+    },
+    {
+      "AntecedentStockCode": "15056N",
+      "ConsequentStockCode": "15056BL",
+      "CooccurrenceCount": 397,
+      "Support": 0.010047,
+      "Confidence": 0.384318,
+      "Lift": 17.7208
+    },
+    {
+      "AntecedentStockCode": "22698",
+      "ConsequentStockCode": "22697",
+      "CooccurrenceCount": 620,
+      "Support": 0.01569,
+      "Confidence": 0.600194,
+      "Lift": 17.5294
+    },
+    {
+      "AntecedentStockCode": "22697",
+      "ConsequentStockCode": "22698",
+      "CooccurrenceCount": 620,
+      "Support": 0.01569,
+      "Confidence": 0.458241,
+      "Lift": 17.5294
+    },
+    {
+      "AntecedentStockCode": "84997B",
+      "ConsequentStockCode": "84997D",
+      "CooccurrenceCount": 445,
+      "Support": 0.011261,
+      "Confidence": 0.436703,
+      "Lift": 15.9048
+    },
+    {
+      "AntecedentStockCode": "84997D",
+      "ConsequentStockCode": "84997B",
+      "CooccurrenceCount": 445,
+      "Support": 0.011261,
+      "Confidence": 0.410138,
+      "Lift": 15.9048
+    },
+    {
+      "AntecedentStockCode": "82581",
+      "ConsequentStockCode": "82580",
+      "CooccurrenceCount": 488,
+      "Support": 0.012349,
+      "Confidence": 0.534502,
+      "Lift": 15.8094
+    },
+    {
+      "AntecedentStockCode": "82580",
+      "ConsequentStockCode": "82581",
+      "CooccurrenceCount": 488,
+      "Support": 0.012349,
+      "Confidence": 0.365269,
+      "Lift": 15.8094
+    },
+    {
+      "AntecedentStockCode": "22698",
+      "ConsequentStockCode": "22699",
+      "CooccurrenceCount": 584,
+      "Support": 0.014779,
+      "Confidence": 0.565344,
+      "Lift": 15.6883
+    },
+    {
+      "AntecedentStockCode": "22699",
+      "ConsequentStockCode": "22698",
+      "CooccurrenceCount": 584,
+      "Support": 0.014779,
+      "Confidence": 0.410112,
+      "Lift": 15.6883
+    },
+    {
+      "AntecedentStockCode": "82483",
+      "ConsequentStockCode": "82486",
+      "CooccurrenceCount": 564,
+      "Support": 0.014273,
+      "Confidence": 0.502226,
+      "Lift": 15.5777
+    },
+    {
+      "AntecedentStockCode": "82486",
+      "ConsequentStockCode": "82483",
+      "CooccurrenceCount": 564,
+      "Support": 0.014273,
+      "Confidence": 0.4427,
+      "Lift": 15.5777
+    },
+    {
+      "AntecedentStockCode": "22726",
+      "ConsequentStockCode": "22727",
+      "CooccurrenceCount": 656,
+      "Support": 0.016601,
+      "Confidence": 0.515318,
+      "Lift": 14.9401
+    },
+    {
+      "AntecedentStockCode": "22727",
+      "ConsequentStockCode": "22726",
+      "CooccurrenceCount": 656,
+      "Support": 0.016601,
+      "Confidence": 0.481291,
+      "Lift": 14.9401
+    },
+    {
+      "AntecedentStockCode": "22697",
+      "ConsequentStockCode": "22699",
+      "CooccurrenceCount": 728,
+      "Support": 0.018423,
+      "Confidence": 0.538064,
+      "Lift": 14.9313
+    },
+    {
+      "AntecedentStockCode": "22699",
+      "ConsequentStockCode": "22697",
+      "CooccurrenceCount": 728,
+      "Support": 0.018423,
+      "Confidence": 0.511236,
+      "Lift": 14.9313
+    },
+    {
+      "AntecedentStockCode": "22866",
+      "ConsequentStockCode": "22865",
+      "CooccurrenceCount": 474,
+      "Support": 0.011995,
+      "Confidence": 0.437673,
+      "Lift": 14.2699
+    },
+    {
+      "AntecedentStockCode": "22865",
+      "ConsequentStockCode": "22866",
+      "CooccurrenceCount": 474,
+      "Support": 0.011995,
+      "Confidence": 0.391089,
+      "Lift": 14.2699
+    },
+    {
+      "AntecedentStockCode": "22867",
+      "ConsequentStockCode": "22865",
+      "CooccurrenceCount": 458,
+      "Support": 0.01159,
+      "Confidence": 0.434535,
+      "Lift": 14.1676
+    },
+    {
+      "AntecedentStockCode": "22865",
+      "ConsequentStockCode": "22867",
+      "CooccurrenceCount": 458,
+      "Support": 0.01159,
+      "Confidence": 0.377888,
+      "Lift": 14.1676
+    },
+    {
+      "AntecedentStockCode": "22867",
+      "ConsequentStockCode": "22866",
+      "CooccurrenceCount": 407,
+      "Support": 0.0103,
+      "Confidence": 0.386148,
+      "Lift": 14.0896
+    },
+    {
+      "AntecedentStockCode": "22866",
+      "ConsequentStockCode": "22867",
+      "CooccurrenceCount": 407,
+      "Support": 0.0103,
+      "Confidence": 0.375808,
+      "Lift": 14.0896
+    },
+    {
+      "AntecedentStockCode": "22728",
+      "ConsequentStockCode": "22727",
+      "CooccurrenceCount": 453,
+      "Support": 0.011464,
+      "Confidence": 0.467492,
+      "Lift": 13.5535
+    },
+    {
+      "AntecedentStockCode": "22727",
+      "ConsequentStockCode": "22728",
+      "CooccurrenceCount": 453,
+      "Support": 0.011464,
+      "Confidence": 0.332355,
+      "Lift": 13.5535
+    },
+    {
+      "AntecedentStockCode": "22630",
+      "ConsequentStockCode": "22629",
+      "CooccurrenceCount": 616,
+      "Support": 0.015589,
+      "Confidence": 0.462116,
+      "Lift": 13.3487
+    },
+    {
+      "AntecedentStockCode": "22629",
+      "ConsequentStockCode": "22630",
+      "CooccurrenceCount": 616,
+      "Support": 0.015589,
+      "Confidence": 0.450292,
+      "Lift": 13.3487
+    },
+    {
+      "AntecedentStockCode": "20971",
+      "ConsequentStockCode": "20972",
+      "CooccurrenceCount": 490,
+      "Support": 0.0124,
+      "Confidence": 0.426829,
+      "Lift": 12.0734
+    },
+    {
+      "AntecedentStockCode": "20972",
+      "ConsequentStockCode": "20971",
+      "CooccurrenceCount": 490,
+      "Support": 0.0124,
+      "Confidence": 0.350752,
+      "Lift": 12.0734
+    },
+    {
+      "AntecedentStockCode": "22617",
+      "ConsequentStockCode": "22138",
+      "CooccurrenceCount": 506,
+      "Support": 0.012805,
+      "Confidence": 0.537155,
+      "Lift": 11.09
+    },
+    {
+      "AntecedentStockCode": "22138",
+      "ConsequentStockCode": "22617",
+      "CooccurrenceCount": 506,
+      "Support": 0.012805,
+      "Confidence": 0.264368,
+      "Lift": 11.09
+    },
+    {
+      "AntecedentStockCode": "22556",
+      "ConsequentStockCode": "22551",
+      "CooccurrenceCount": 433,
+      "Support": 0.010958,
+      "Confidence": 0.36204,
+      "Lift": 11.0134
+    },
+    {
+      "AntecedentStockCode": "22551",
+      "ConsequentStockCode": "22556",
+      "CooccurrenceCount": 433,
+      "Support": 0.010958,
+      "Confidence": 0.333333,
+      "Lift": 11.0134
+    }
+  ],
+  "caveat": "Invoice-level co-occurrence does not prove that offering a bundle causes incremental sales.",
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\market_basket_top_associations.png"
+  ]
+}

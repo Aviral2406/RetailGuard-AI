@@ -1,0 +1,62 @@
+{
+  "thresholds": {
+    "Healthy": "inactivity_ratio < 1",
+    "Needs Attention": "1 <= ratio < 2",
+    "At Risk": "2 <= ratio < 3",
+    "Critical": "ratio >= 3",
+    "Insufficient Evidence": "distinct purchase dates < 3",
+    "risk_score": "min(100, 25 * inactivity_ratio); ranking uses uncapped ratio",
+    "caveat": "Heuristics, not trained churn probabilities."
+  },
+  "evidence_levels": {
+    "Insufficient": "<3 distinct purchase dates",
+    "Limited": "eligible but fewer than 4 dates or interval CV > 1",
+    "Moderate": ">=4 dates and CV <= 1.0",
+    "Strong": ">=6 dates, >=5 intervals, CV <= 0.5",
+    "note": "Evidence levels describe history length/stability, not statistical confidence probabilities."
+  },
+  "counts": {
+    "Healthy": 1894,
+    "Needs Attention": 479,
+    "At Risk": 209,
+    "Critical": 603,
+    "Insufficient Evidence": 2693
+  },
+  "personalized_scoring_coverage_pct": 54.19,
+  "customers_total": 5878,
+  "customers_personalized": 3185,
+  "historical_spend_by_risk_category": {
+    "At Risk": 965130.44,
+    "Critical": 1945168.4,
+    "Healthy": 10974799.64,
+    "Insufficient Evidence": 1646986.61,
+    "Needs Attention": 2153375.54
+  },
+  "spend_caveat": "Historical positive-purchase value associated with the category, not guaranteed recoverable revenue.",
+  "risk_by_rfm_segment": [
+    {
+      "RFMSegment": "Champions",
+      "At Risk": 145,
+      "Critical": 285,
+      "Healthy": 1770,
+      "Insufficient Evidence": 117,
+      "Needs Attention": 390
+    },
+    {
+      "RFMSegment": "Inactive Customers",
+      "At Risk": 64,
+      "Critical": 318,
+      "Healthy": 124,
+      "Insufficient Evidence": 2576,
+      "Needs Attention": 89
+    }
+  ],
+  "one_time_customers": 1689,
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\risk_category_distribution.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\risk_vs_monetary.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\purchase_interval_distribution.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\risk_by_segment.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\example_customer_timelines.png"
+  ]
+}

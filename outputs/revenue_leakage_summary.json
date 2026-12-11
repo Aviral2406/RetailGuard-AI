@@ -1,0 +1,95 @@
+{
+  "status": "completed",
+  "reconciliation": {
+    "gross_positive_sales_gbp": 20913891.47,
+    "recorded_cancellations_gbp": -1523414.81,
+    "other_negative_adjustments_gbp": 0.0,
+    "other_residual_adjustments_gbp": -158676.14,
+    "net_transaction_value_gbp": 19231800.52,
+    "reconciliation_check_diff_gbp": -0.0,
+    "cancellation_share_of_gross_pct": 7.28,
+    "note": "Partition is mutually exclusive across all valid rows. Negative adjustments are not assumed to be confirmed product returns."
+  },
+  "customer_concentration": {
+    "positive_spend_customers": 5878,
+    "total_identified_gross_gbp": 17685460.64,
+    "top_10_pct_customers_share_pct": 64.01,
+    "top_20_pct_customers_share_pct": 77.32,
+    "top_50_customers_share_pct": 30.39
+  },
+  "at_risk_and_critical_historical_spend": {
+    "at_risk_historical_spend_gbp": 965130.44,
+    "critical_historical_spend_gbp": 1945168.4,
+    "combined_historical_spend_gbp": 2910298.84,
+    "caveat": "Historical positive spend of inactive-flagged customers, not guaranteed lost or recoverable revenue."
+  },
+  "declining_products_count": 1507,
+  "high_cancellation_products_count": 2512,
+  "top_cancellation_countries_min_5k": [
+    {
+      "Country": "Singapore",
+      "gross": 25317.06,
+      "canc": -12158.9,
+      "cancellation_rate_pct": 48.03
+    },
+    {
+      "Country": "Hong Kong",
+      "gross": 23685.52,
+      "canc": -9855.02,
+      "cancellation_rate_pct": 41.61
+    },
+    {
+      "Country": "Malta",
+      "gross": 8099.09,
+      "canc": -2906.87,
+      "cancellation_rate_pct": 35.89
+    },
+    {
+      "Country": "Norway",
+      "gross": 60109.62,
+      "canc": -20866.59,
+      "cancellation_rate_pct": 34.71
+    },
+    {
+      "Country": "USA",
+      "gross": 8366.86,
+      "canc": -2080.32,
+      "cancellation_rate_pct": 24.86
+    },
+    {
+      "Country": "Spain",
+      "gross": 109127.21,
+      "canc": -17319.05,
+      "cancellation_rate_pct": 15.87
+    },
+    {
+      "Country": "Unspecified",
+      "gross": 10927.16,
+      "canc": -1248.69,
+      "cancellation_rate_pct": 11.43
+    },
+    {
+      "Country": "United Arab Emirates",
+      "gross": 11097.63,
+      "canc": -1148.98,
+      "cancellation_rate_pct": 10.35
+    },
+    {
+      "Country": "Portugal",
+      "gross": 57948.05,
+      "canc": -4879.85,
+      "cancellation_rate_pct": 8.42
+    },
+    {
+      "Country": "France",
+      "gross": 356746.51,
+      "canc": -28749.85,
+      "cancellation_rate_pct": 8.06
+    }
+  ],
+  "charts": [
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\leakage_monthly_cancellations.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\leakage_declining_products.png",
+    "C:\\Users\\avira\\OneDrive\\Desktop\\RetailGuard-AI\\outputs\\charts\\leakage_customer_concentration.png"
+  ]
+}

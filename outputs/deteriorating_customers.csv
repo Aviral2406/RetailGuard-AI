@@ -1,0 +1,1080 @@
+CustomerID,EarlierSegment,EarlierCluster,EarlierRecency,EarlierFrequency,EarlierMonetary,EarlierInactivityRatio,EarlierRiskCategory,EarlierEvidenceLevel,LaterSegment,LaterCluster,LaterRecency,LaterFrequency,LaterMonetary,LaterInactivityRatio,LaterRiskCategory,LaterEvidenceLevel,MigrationDirection,PersonalizedRiskIncreased,MonetaryDelta
+17450,Champions,0,1,19,108182.56,0.06666666666666667,Healthy,Moderate,Champions,0,9,27,138032.63999999998,0.6,Healthy,Moderate,Maintained Favourable,True,29850.08
+16684,Champions,0,14,30,86174.67,1.0769230769230769,Needs Attention,Moderate,Champions,0,34,27,75737.79,2.8333333333333335,At Risk,Moderate,Maintained Favourable,True,-10436.88
+15061,Champions,0,20,77,82759.22,2.5,At Risk,Moderate,Champions,0,28,66,70918.79,3.111111111111111,Critical,Moderate,Maintained Favourable,True,-11840.43
+13694,Champions,0,1,50,63227.78,0.1111111111111111,Healthy,Moderate,Champions,0,8,49,68014.32,0.8888888888888888,Healthy,Moderate,Maintained Favourable,True,4786.54
+16029,Champions,0,8,49,51412.04,1.0,Needs Attention,Moderate,Champions,0,8,56,61281.64,1.0666666666666667,Needs Attention,Moderate,Maintained Favourable,True,9869.6
+15311,Champions,0,5,91,50294.86,1.6666666666666667,Needs Attention,Moderate,Champions,0,13,95,56804.57,4.333333333333333,Critical,Moderate,Maintained Favourable,True,6509.71
+13798,Champions,0,5,59,44355.91,0.8333333333333334,Healthy,Moderate,Champions,0,8,57,40147.74,1.3333333333333333,Needs Attention,Moderate,Maintained Favourable,True,-4208.17
+13093,Champions,0,84,38,41221.32,8.4,Critical,Moderate,Champions,0,176,27,31416.05,16.761904761904763,Critical,Moderate,Maintained Favourable,True,-9805.27
+16754,Champions,0,181,15,37637.49,6.703703703703703,Critical,Moderate,Champions,0,273,4,18090.68,9.75,Critical,Moderate,Maintained Favourable,True,-19546.81
+17381,Champions,0,12,25,33544.89,0.8,Healthy,Moderate,Champions,0,20,28,27783.07,1.3333333333333333,Needs Attention,Moderate,Maintained Favourable,True,-5761.82
+13081,Champions,0,26,16,30986.05,1.1818181818181819,Needs Attention,Moderate,Champions,0,44,14,29075.9,2.0,At Risk,Moderate,Maintained Favourable,True,-1910.15
+13777,Champions,0,16,35,30751.65,1.2307692307692308,Needs Attention,Moderate,Champions,0,30,34,31679.280000000002,2.2222222222222223,At Risk,Moderate,Maintained Favourable,True,927.63
+17850,Champions,0,181,94,30129.68,36.2,Critical,Limited,Champions,0,273,74,20534.03,91.0,Critical,Limited,Maintained Favourable,True,-9595.65
+15039,Champions,0,7,56,29918.56,1.0,Needs Attention,Strong,Champions,0,15,50,25936.89,2.142857142857143,At Risk,Strong,Maintained Favourable,True,-3981.67
+16013,Champions,0,1,44,27347.34,0.1111111111111111,Healthy,Moderate,Champions,0,10,51,33167.96,1.1111111111111112,Needs Attention,Moderate,Maintained Favourable,True,5820.62
+17389,Champions,0,8,34,27020.28,0.8888888888888888,Healthy,Moderate,Champions,0,22,36,27556.68,3.142857142857143,Critical,Moderate,Maintained Favourable,True,536.4
+17841,Champions,0,1,87,26653.79,0.25,Healthy,Strong,Champions,0,4,98,31297.38,1.0,Needs Attention,Strong,Maintained Favourable,True,4643.59
+14680,Champions,0,7,23,25404.99,0.4666666666666667,Healthy,Moderate,Champions,0,22,20,31393.75,1.1282051282051282,Needs Attention,Moderate,Maintained Favourable,True,5988.76
+12748,Champions,0,1,170,25070.24,0.5,Healthy,Limited,Champions,0,2,183,24469.23,1.0,Needs Attention,Limited,Maintained Favourable,True,-601.01
+16705,Champions,0,16,17,24460.83,0.5,Healthy,Moderate,Champions,0,45,16,22478.38,1.3636363636363635,Needs Attention,Moderate,Maintained Favourable,True,-1982.45
+17404,Champions,0,20,10,22951.81,0.4878048780487805,Healthy,Moderate,Champions,0,24,13,28583.53,0.8421052631578947,Healthy,Moderate,Maintained Favourable,True,5631.72
+14031,Champions,0,5,24,20899.54,0.35714285714285715,Healthy,Moderate,Champions,0,27,19,17406.61,1.5,Needs Attention,Moderate,Maintained Favourable,True,-3492.93
+12681,Champions,0,7,24,18687.5,0.5833333333333334,Healthy,Moderate,Champions,0,52,23,17876.1,4.333333333333333,Critical,Moderate,Maintained Favourable,True,-811.4
+18008,Champions,0,12,14,18234.41,0.6666666666666666,Healthy,Limited,Champions,0,104,11,4597.91,5.777777777777778,Critical,Limited,Maintained Favourable,True,-13636.5
+14258,Champions,0,8,14,16404.02,0.22857142857142856,Healthy,Strong,Champions,0,52,10,12520.66,1.3,Needs Attention,Strong,Maintained Favourable,True,-3883.36
+12921,Champions,0,21,36,16267.53,1.6153846153846154,Needs Attention,Moderate,Champions,0,31,38,16901.34,2.3846153846153846,At Risk,Moderate,Maintained Favourable,True,633.81
+13001,Champions,0,26,20,14743.480000000001,1.7333333333333334,Needs Attention,Moderate,Champions,0,59,16,12307.42,3.933333333333333,Critical,Moderate,Maintained Favourable,True,-2436.06
+12709,Champions,0,26,16,13387.87,1.0196078431372548,Needs Attention,Moderate,Champions,0,36,14,10692.07,1.2857142857142858,Needs Attention,Strong,Maintained Favourable,True,-2695.8
+16553,Champions,0,14,24,13339.41,0.4666666666666667,Healthy,Moderate,Champions,0,64,21,11533.54,1.9393939393939394,Needs Attention,Strong,Maintained Favourable,True,-1805.87
+13113,Champions,0,1,26,13292.99,0.1,Healthy,Moderate,Champions,0,14,26,13387.58,1.4,Needs Attention,Moderate,Maintained Favourable,True,94.59
+14063,Champions,0,247,2,13238.699999999999,,Insufficient Evidence,Insufficient,Inactive Customers,1,339,2,13238.699999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12454,Champions,0,204,4,13151.44,51.0,Critical,Limited,Champions,0,296,4,13151.44,74.0,Critical,Limited,Maintained Favourable,True,0.0
+16333,Champions,0,1,16,13087.2,0.08333333333333333,Healthy,Moderate,Champions,0,24,17,14369.2,1.8461538461538463,Needs Attention,Moderate,Maintained Favourable,True,1282.0
+16191,Champions,0,71,18,12764.380000000001,4.057142857142857,Critical,Limited,Champions,0,163,17,10743.1,10.866666666666667,Critical,Moderate,Maintained Favourable,True,-2021.28
+17340,Champions,0,1,8,12696.3,0.02857142857142857,Healthy,Moderate,Champions,0,21,9,12916.24,0.6,Healthy,Moderate,Maintained Favourable,True,219.94
+15523,Champions,0,197,7,12511.3,11.588235294117647,Critical,Moderate,Champions,0,289,4,8448.51,20.642857142857142,Critical,Moderate,Maintained Favourable,True,-4062.79
+12731,Champions,0,21,9,12274.35,0.40384615384615385,Healthy,Moderate,Champions,0,45,9,13419.75,1.125,Needs Attention,Moderate,Maintained Favourable,True,1145.4
+12357,Champions,0,197,2,12079.99,,Insufficient Evidence,Insufficient,Inactive Customers,1,289,2,12079.99,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18087,Champions,0,99,8,11681.699999999999,4.4,Critical,Limited,Champions,0,191,7,5944.379999999999,21.22222222222222,Critical,Limited,Maintained Favourable,True,-5737.32
+15032,Champions,0,65,6,11656.7,1.3265306122448979,Needs Attention,Moderate,Champions,0,157,5,10996.7,2.8035714285714284,At Risk,Moderate,Maintained Favourable,True,-660.0
+12682,Champions,0,1,22,11271.48,0.06666666666666667,Healthy,Moderate,Champions,0,1,26,12013.78,0.07692307692307693,Healthy,Moderate,Maintained Favourable,True,742.3
+18251,Champions,0,254,4,11239.47,16.387096774193548,Critical,Limited,Inactive Customers,1,346,2,6286.5599999999995,,Insufficient Evidence,Insufficient,Deteriorated,False,-4952.91
+16525,Champions,0,5,23,11122.39,0.35714285714285715,Healthy,Moderate,Champions,0,18,24,12029.75,1.5,Needs Attention,Moderate,Maintained Favourable,True,907.36
+16839,Champions,0,5,20,11033.89,0.4166666666666667,Healthy,Moderate,Champions,0,10,27,14477.18,0.9090909090909091,Healthy,Moderate,Maintained Favourable,True,3443.29
+12433,Champions,0,175,5,10992.51,6.60377358490566,Critical,Moderate,Champions,0,267,4,10840.11,10.26923076923077,Critical,Moderate,Maintained Favourable,True,-152.4
+12540,Champions,0,1,12,10933.21,0.037037037037037035,Healthy,Moderate,Champions,0,8,14,12157.83,0.36363636363636365,Healthy,Strong,Maintained Favourable,True,1224.62
+13488,Champions,0,5,13,10493.34,0.14705882352941177,Healthy,Moderate,Champions,0,21,11,9317.1,0.65625,Healthy,Strong,Maintained Favourable,True,-1176.24
+15358,Champions,0,16,24,10189.16,0.7619047619047619,Healthy,Moderate,Champions,0,21,25,9727.57,1.105263157894737,Needs Attention,Moderate,Maintained Favourable,True,-461.59
+17416,Champions,0,6,15,10082.51,0.13636363636363635,Healthy,Moderate,Champions,0,10,12,8779.94,0.22727272727272727,Healthy,Moderate,Maintained Favourable,True,-1302.57
+15808,Champions,0,115,11,9965.51,5.348837209302325,Critical,Moderate,Champions,0,207,6,6696.54,9.409090909090908,Critical,Moderate,Maintained Favourable,True,-3268.97
+12980,Champions,0,19,13,9923.76,0.7037037037037037,Healthy,Moderate,Champions,0,58,13,10703.7,2.32,At Risk,Moderate,Maintained Favourable,True,779.94
+17139,Champions,0,19,12,9904.03,0.475,Healthy,Moderate,Champions,0,23,11,9847.85,0.6216216216216216,Healthy,Moderate,Maintained Favourable,True,-56.18
+18172,Champions,0,20,29,9872.86,1.5384615384615385,Needs Attention,Limited,Champions,0,28,24,8613.72,2.1538461538461537,At Risk,Limited,Maintained Favourable,True,-1259.14
+15093,Champions,0,15,16,9855.81,0.5555555555555556,Healthy,Moderate,Champions,0,17,13,6982.53,0.6296296296296297,Healthy,Moderate,Maintained Favourable,True,-2873.28
+12476,Champions,0,27,17,9712.59,1.9285714285714286,Needs Attention,Moderate,Champions,0,42,17,9227.42,3.0,Critical,Moderate,Maintained Favourable,True,-485.17
+17017,Champions,0,13,19,9632.67,0.6842105263157895,Healthy,Limited,Champions,0,63,21,10160.31,3.3157894736842106,Critical,Moderate,Maintained Favourable,True,527.64
+12647,Champions,0,8,19,9379.38,0.38095238095238093,Healthy,Moderate,Champions,0,27,14,6709.63,1.08,Needs Attention,Moderate,Maintained Favourable,True,-2669.75
+12451,Champions,0,27,5,8942.18,0.25471698113207547,Healthy,Moderate,Champions,0,119,4,6790.91,0.9714285714285714,Healthy,Limited,Maintained Favourable,True,-2151.27
+16161,Champions,0,7,29,8895.25,0.7,Healthy,Moderate,Champions,0,41,20,7187.29,3.4166666666666665,Critical,Moderate,Maintained Favourable,True,-1707.96
+12755,Champions,0,89,8,8883.25,5.085714285714285,Critical,Limited,Champions,0,181,5,7629.949999999999,9.05,Critical,Limited,Maintained Favourable,True,-1253.3
+16843,Champions,0,6,16,8785.34,0.2857142857142857,Healthy,Moderate,Champions,0,35,17,9558.61,1.4,Needs Attention,Moderate,Maintained Favourable,True,773.27
+15125,Champions,0,16,9,8743.64,0.5,Healthy,Limited,Champions,0,14,12,10795.48,0.5833333333333334,Healthy,Strong,Maintained Favourable,True,2051.84
+15044,Champions,0,16,22,8707.35,0.8421052631578947,Healthy,Moderate,Champions,0,37,21,8351.720000000001,1.9473684210526316,Needs Attention,Moderate,Maintained Favourable,True,-355.63
+18260,Champions,0,14,19,8608.25,0.875,Healthy,Moderate,Champions,0,73,16,6466.35,4.709677419354839,Critical,Moderate,Maintained Favourable,True,-2141.9
+14769,Champions,0,10,9,8590.01,0.2631578947368421,Healthy,Strong,Champions,0,9,9,8021.49,0.2727272727272727,Healthy,Strong,Maintained Favourable,True,-568.52
+17338,Champions,0,14,12,8469.32,0.4666666666666667,Healthy,Strong,Champions,0,15,11,8108.06,0.5,Healthy,Strong,Maintained Favourable,True,-361.26
+14049,Champions,0,9,9,8453.94,0.16363636363636364,Healthy,Strong,Champions,0,59,8,6142.16,0.9915966386554622,Healthy,Moderate,Maintained Favourable,True,-2311.78
+18226,Champions,0,7,19,8442.3,0.4666666666666667,Healthy,Moderate,Champions,0,21,15,6789.75,1.3125,Needs Attention,Moderate,Maintained Favourable,True,-1652.55
+14952,Champions,0,15,16,8364.27,0.75,Healthy,Moderate,Champions,0,107,14,7464.07,5.35,Critical,Moderate,Maintained Favourable,True,-900.2
+13668,Champions,0,10,19,8225.54,0.5882352941176471,Healthy,Moderate,Champions,0,14,19,6312.56,0.8235294117647058,Healthy,Moderate,Maintained Favourable,True,-1912.98
+13102,Champions,0,7,26,8202.039999999999,0.4666666666666667,Healthy,Moderate,Champions,0,34,25,7618.49,2.2666666666666666,At Risk,Moderate,Maintained Favourable,True,-583.55
+14961,Champions,0,41,14,8183.51,1.8222222222222222,Needs Attention,Moderate,Champions,0,55,12,6692.43,2.4444444444444446,At Risk,Moderate,Maintained Favourable,True,-1491.08
+15281,Champions,0,6,13,8138.83,0.42857142857142855,Healthy,Moderate,Champions,0,37,15,8403.2,2.642857142857143,At Risk,Moderate,Maintained Favourable,True,264.37
+12705,Champions,0,10,8,8057.91,0.273972602739726,Healthy,Moderate,Champions,0,59,8,7511.46,1.6388888888888888,Needs Attention,Moderate,Maintained Favourable,True,-546.45
+13458,Champions,0,23,8,7942.32,1.0454545454545454,Needs Attention,Strong,Champions,0,36,11,9668.14,1.5319148936170213,Needs Attention,Strong,Maintained Favourable,True,1725.82
+16782,Champions,0,13,25,7815.16,1.3,Needs Attention,Moderate,Champions,0,39,19,6259.77,4.105263157894737,Critical,Moderate,Maintained Favourable,True,-1555.39
+17044,Champions,0,183,7,7805.84,13.071428571428571,Critical,Limited,Champions,0,275,6,6713.12,26.19047619047619,Critical,Moderate,Maintained Favourable,True,-1092.72
+12901,Champions,0,9,11,7785.56,0.75,Healthy,Strong,Champions,0,9,19,11639.470000000001,0.9,Healthy,Moderate,Maintained Favourable,True,3853.91
+17107,Champions,0,17,5,7762.41,0.21656050955414013,Healthy,Moderate,Champions,0,56,4,7195.48,0.8,Healthy,Moderate,Maintained Favourable,True,-566.93
+18055,Champions,0,12,10,7744.31,0.75,Healthy,Limited,Champions,0,29,11,8054.64,1.45,Needs Attention,Moderate,Maintained Favourable,True,310.33
+13069,Champions,0,7,27,7712.37,0.5,Healthy,Moderate,Champions,0,20,26,5866.07,1.4285714285714286,Needs Attention,Moderate,Maintained Favourable,True,-1846.3
+13225,Champions,0,5,8,7696.04,0.08333333333333333,Healthy,Moderate,Champions,0,44,7,5895.9800000000005,0.7787610619469026,Healthy,Moderate,Maintained Favourable,True,-1800.06
+15601,Champions,0,12,14,7669.63,0.631578947368421,Healthy,Moderate,Champions,0,23,14,7637.52,1.2105263157894737,Needs Attention,Moderate,Maintained Favourable,True,-32.11
+16558,Champions,0,1,24,7665.76,0.07692307692307693,Healthy,Moderate,Champions,0,22,23,7321.78,1.76,Needs Attention,Moderate,Maintained Favourable,True,-343.98
+15939,Champions,0,5,10,7577.7300000000005,0.29411764705882354,Healthy,Moderate,Champions,0,8,15,8805.630000000001,0.47058823529411764,Healthy,Moderate,Maintained Favourable,True,1227.9
+17504,Champions,0,15,14,7560.63,0.5555555555555556,Healthy,Moderate,Champions,0,107,13,7096.33,5.095238095238095,Critical,Moderate,Maintained Favourable,True,-464.3
+16814,Champions,0,1,22,7553.150000000001,0.07142857142857142,Healthy,Moderate,Champions,0,9,20,6293.1900000000005,0.6,Healthy,Strong,Maintained Favourable,True,-1259.96
+13854,Champions,0,5,23,7518.509999999999,0.5,Healthy,Limited,Champions,0,7,25,8363.33,0.6666666666666666,Healthy,Moderate,Maintained Favourable,True,844.82
+12971,Champions,0,5,61,7513.85,1.0,Needs Attention,Moderate,Champions,0,8,77,9885.99,2.0,At Risk,Moderate,Maintained Favourable,True,2372.14
+12567,Champions,0,10,7,7321.77,0.2,Healthy,Moderate,Champions,0,9,9,9289.84,0.47368421052631576,Healthy,Moderate,Maintained Favourable,True,1968.07
+12583,Champions,0,9,12,7312.599999999999,0.2647058823529412,Healthy,Moderate,Champions,0,7,13,7324.22,0.2857142857142857,Healthy,Moderate,Maintained Favourable,True,11.62
+13098,Champions,0,7,8,7203.61,0.5,Healthy,Moderate,Champions,0,14,17,14468.08,1.2727272727272727,Needs Attention,Moderate,Maintained Favourable,True,7264.47
+12524,Champions,0,13,11,7191.19,0.3939393939393939,Healthy,Moderate,Champions,0,63,11,6371.49,1.75,Needs Attention,Moderate,Maintained Favourable,True,-819.7
+13178,Champions,0,12,10,7122.4,0.2926829268292683,Healthy,Strong,Champions,0,34,10,5607.43,1.0625,Needs Attention,Moderate,Maintained Favourable,True,-1514.97
+16873,Champions,0,6,6,7040.19,0.11538461538461539,Healthy,Strong,Champions,0,28,5,5541.25,0.4148148148148148,Healthy,Moderate,Maintained Favourable,True,-1498.94
+14194,Champions,0,5,15,7005.21,0.10416666666666667,Healthy,Moderate,Champions,0,7,16,8135.29,0.23728813559322035,Healthy,Moderate,Maintained Favourable,True,1130.08
+14101,Champions,0,6,9,6978.09,0.1875,Healthy,Moderate,Champions,0,43,7,6182.51,0.9885057471264368,Healthy,Strong,Maintained Favourable,True,-795.58
+16923,Champions,0,8,17,6971.81,0.38095238095238093,Healthy,Moderate,Champions,0,53,19,7003.46,3.0285714285714285,Critical,Strong,Maintained Favourable,True,31.65
+12989,Champions,0,9,15,6922.4400000000005,0.3,Healthy,Moderate,Champions,0,58,12,6629.14,1.8709677419354838,Needs Attention,Strong,Maintained Favourable,True,-293.3
+15005,Champions,0,6,26,6906.85,0.46153846153846156,Healthy,Strong,Champions,0,9,26,6597.15,0.6923076923076923,Healthy,Strong,Maintained Favourable,True,-309.7
+13715,Champions,0,90,14,6844.43,4.615384615384615,Critical,Moderate,Champions,0,182,7,2909.48,7.583333333333333,Critical,Moderate,Maintained Favourable,True,-3934.95
+13324,Champions,0,12,14,6840.349999999999,0.27586206896551724,Healthy,Moderate,Champions,0,104,11,5341.44,2.1666666666666665,At Risk,Strong,Maintained Favourable,True,-1498.91
+16656,Champions,0,1,15,6816.57,0.03389830508474576,Healthy,Moderate,Champions,0,21,15,7377.53,0.7777777777777778,Healthy,Moderate,Maintained Favourable,True,560.96
+14415,Champions,0,7,12,6707.31,0.25,Healthy,Strong,Champions,0,24,12,5894.26,0.8571428571428571,Healthy,Strong,Maintained Favourable,True,-813.05
+12474,Champions,0,9,18,6679.4,0.42857142857142855,Healthy,Moderate,Champions,0,38,18,6873.5199999999995,2.533333333333333,At Risk,Moderate,Maintained Favourable,True,194.12
+16168,Champions,0,1,37,6646.87,0.125,Healthy,Limited,Champions,0,4,28,4657.9800000000005,0.3333333333333333,Healthy,Moderate,Maintained Favourable,True,-1988.89
+12481,Champions,0,13,10,6573.52,0.38235294117647056,Healthy,Moderate,Champions,0,80,11,7574.73,2.711864406779661,At Risk,Moderate,Maintained Favourable,True,1001.21
+15332,Champions,0,175,6,6553.74,5.645161290322581,Critical,Limited,Champions,0,267,5,4847.51,15.705882352941176,Critical,Limited,Maintained Favourable,True,-1706.23
+14016,Champions,0,16,6,6545.61,0.25806451612903225,Healthy,Strong,Champions,0,62,5,5383.19,1.1481481481481481,Needs Attention,Moderate,Maintained Favourable,True,-1162.42
+13418,Champions,0,13,16,6542.04,0.9285714285714286,Healthy,Limited,Champions,0,25,19,6902.66,2.0833333333333335,At Risk,Limited,Maintained Favourable,True,360.62
+13629,Champions,0,19,9,6486.5,0.6031746031746031,Healthy,Moderate,Champions,0,37,10,7010.86,1.1935483870967742,Needs Attention,Moderate,Maintained Favourable,True,524.36
+17809,Champions,0,26,10,6443.25,0.5306122448979592,Healthy,Moderate,Champions,0,30,10,5411.01,0.6976744186046512,Healthy,Moderate,Maintained Favourable,True,-1032.24
+15291,Champions,0,56,18,6425.84,7.0,Critical,Moderate,Champions,0,73,18,6402.27,9.125,Critical,Limited,Maintained Favourable,True,-23.57
+18223,Champions,0,14,13,6419.45,0.45901639344262296,Healthy,Strong,Champions,0,44,13,5803.87,1.5172413793103448,Needs Attention,Strong,Maintained Favourable,True,-615.58
+12356,Champions,0,54,5,6313.38,1.255813953488372,Needs Attention,Moderate,Champions,0,146,5,6313.38,3.395348837209302,Critical,Moderate,Maintained Favourable,True,0.0
+15194,Champions,0,7,16,6257.35,0.3333333333333333,Healthy,Strong,Champions,0,27,17,6629.38,1.2272727272727273,Needs Attention,Moderate,Maintained Favourable,True,372.03
+13952,Champions,0,26,7,6246.391,0.5306122448979592,Healthy,Moderate,Champions,0,118,6,5481.391,3.3714285714285714,Critical,Limited,Maintained Favourable,True,-765.0
+15189,Champions,0,6,20,6220.44,0.42857142857142855,Healthy,Moderate,Champions,0,7,32,12225.09,0.875,Healthy,Moderate,Maintained Favourable,True,6004.65
+15694,Champions,0,12,15,6196.92,0.5581395348837209,Healthy,Moderate,Champions,0,77,14,5784.97,4.8125,Critical,Moderate,Maintained Favourable,True,-411.95
+14134,Champions,0,191,7,6179.85,6.47457627118644,Critical,Moderate,Champions,0,283,5,4964.79,9.59322033898305,Critical,Limited,Maintained Favourable,True,-1215.06
+14676,Champions,0,16,7,6072.19,0.27350427350427353,Healthy,Moderate,Champions,0,48,7,6407.83,0.9230769230769231,Healthy,Moderate,Maintained Favourable,True,335.64
+15202,Champions,0,229,3,6001.49,,Insufficient Evidence,Insufficient,Inactive Customers,1,321,3,6001.49,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12668,Champions,0,68,5,5998.0,1.446808510638298,Needs Attention,Moderate,Champions,0,160,5,5998.0,3.404255319148936,Critical,Moderate,Maintained Favourable,True,0.0
+17364,Champions,0,13,14,5977.33,0.49056603773584906,Healthy,Moderate,Champions,0,38,10,4621.11,1.1515151515151516,Needs Attention,Moderate,Maintained Favourable,True,-1356.22
+14154,Champions,0,48,7,5930.36,0.6906474820143885,Healthy,Moderate,Champions,0,140,5,4449.84,1.5217391304347827,Needs Attention,Limited,Maintained Favourable,True,-1480.52
+15034,Champions,0,41,10,5898.55,1.4642857142857142,Needs Attention,Moderate,Champions,0,133,9,5486.72,5.782608695652174,Critical,Moderate,Maintained Favourable,True,-411.83
+14735,Champions,0,5,30,5776.88,0.2631578947368421,Healthy,Moderate,Champions,0,11,29,5587.31,0.5,Healthy,Moderate,Maintained Favourable,True,-189.57
+14085,Champions,0,7,18,5765.27,0.4666666666666667,Healthy,Moderate,Champions,0,42,16,5140.07,2.8,At Risk,Moderate,Maintained Favourable,True,-625.2
+14146,Champions,0,63,5,5729.42,1.0161290322580645,Needs Attention,Moderate,Champions,0,155,5,5729.42,2.5,At Risk,Moderate,Maintained Favourable,True,0.0
+15874,Champions,0,26,11,5725.17,0.9285714285714286,Healthy,Moderate,Champions,0,78,10,4819.67,2.7857142857142856,At Risk,Moderate,Maintained Favourable,True,-905.5
+15727,Champions,0,7,10,5722.19,0.1794871794871795,Healthy,Moderate,Champions,0,8,8,5183.07,0.2222222222222222,Healthy,Moderate,Maintained Favourable,True,-539.12
+17811,Champions,0,8,25,5646.61,1.1428571428571428,Needs Attention,Limited,Champions,0,13,31,6409.39,1.8571428571428572,Needs Attention,Moderate,Maintained Favourable,True,762.78
+15547,Champions,0,3,16,5608.15,0.13043478260869565,Healthy,Strong,Champions,0,11,11,4208.05,0.36666666666666664,Healthy,Moderate,Maintained Favourable,True,-1400.1
+16546,Champions,0,99,5,5606.47,2.357142857142857,At Risk,Moderate,Champions,0,191,5,5606.47,4.5476190476190474,Critical,Moderate,Maintained Favourable,True,0.0
+15382,Champions,0,19,5,5599.13,0.24050632911392406,Healthy,Moderate,Champions,0,85,7,6138.2300000000005,1.1888111888111887,Needs Attention,Moderate,Maintained Favourable,True,539.1
+17686,Champions,0,9,6,5594.1,0.08181818181818182,Healthy,Moderate,Champions,0,21,6,5851.83,0.20588235294117646,Healthy,Moderate,Maintained Favourable,True,257.73
+15570,Champions,0,15,16,5544.29,0.8571428571428571,Healthy,Moderate,Champions,0,42,15,5136.83,2.4705882352941178,At Risk,Moderate,Maintained Favourable,True,-407.46
+12431,Champions,0,9,14,5493.79,0.5,Healthy,Moderate,Champions,0,20,13,5658.07,1.0810810810810811,Needs Attention,Moderate,Maintained Favourable,True,164.28
+12429,Champions,0,36,6,5454.99,0.34285714285714286,Healthy,Moderate,Champions,0,73,5,5173.03,0.9605263157894737,Healthy,Moderate,Maintained Favourable,True,-281.96
+12437,Champions,0,7,21,5445.86,0.34146341463414637,Healthy,Moderate,Champions,0,78,19,4965.69,4.457142857142857,Critical,Moderate,Maintained Favourable,True,-480.17
+14739,Champions,0,28,12,5431.64,1.4,Needs Attention,Limited,Champions,0,120,8,4331.02,6.0,Critical,Limited,Maintained Favourable,True,-1100.62
+18229,Champions,0,7,12,5405.110000000001,0.28,Healthy,Strong,Champions,0,11,16,7075.67,0.5238095238095238,Healthy,Strong,Maintained Favourable,True,1670.56
+16985,Champions,0,20,13,5388.28,0.5263157894736842,Healthy,Moderate,Champions,0,58,9,4432.63,1.1717171717171717,Needs Attention,Strong,Maintained Favourable,True,-955.65
+16327,Champions,0,8,8,5376.94,0.1509433962264151,Healthy,Strong,Champions,0,100,6,4311.22,1.8518518518518519,Needs Attention,Strong,Maintained Favourable,True,-1065.72
+17975,Champions,0,1,18,5307.34,0.06666666666666667,Healthy,Moderate,Champions,0,15,21,6369.02,1.0,Needs Attention,Moderate,Maintained Favourable,True,1061.68
+14766,Champions,0,22,8,5248.97,0.55,Healthy,Moderate,Champions,0,69,6,2933.48,1.6046511627906976,Needs Attention,Moderate,Maintained Favourable,True,-2315.49
+12633,Champions,0,5,5,5243.73,0.053763440860215055,Healthy,Moderate,Champions,0,30,4,2557.45,0.32967032967032966,Healthy,Moderate,Maintained Favourable,True,-2686.28
+15805,Champions,0,6,14,5230.96,0.1875,Healthy,Moderate,Champions,0,7,17,5595.67,0.3333333333333333,Healthy,Moderate,Maintained Favourable,True,364.71
+17204,Champions,0,50,7,5190.29,1.3513513513513513,Needs Attention,Moderate,Champions,0,76,8,5205.36,2.054054054054054,At Risk,Moderate,Maintained Favourable,True,15.07
+12747,Champions,0,7,13,5168.89,0.22950819672131148,Healthy,Moderate,Champions,0,10,11,4570.46,0.2857142857142857,Healthy,Moderate,Maintained Favourable,True,-598.43
+14828,Champions,0,5,8,5091.3,0.10416666666666667,Healthy,Strong,Champions,0,97,6,4028.82,1.8653846153846154,Needs Attention,Strong,Maintained Favourable,True,-1062.48
+16709,Champions,0,8,10,5076.28,0.2222222222222222,Healthy,Moderate,Champions,0,100,8,4491.74,3.225806451612903,Critical,Moderate,Maintained Favourable,True,-584.54
+12779,Champions,0,7,10,5024.64,0.1794871794871795,Healthy,Moderate,Champions,0,90,9,3966.04,3.0,Critical,Moderate,Maintained Favourable,True,-1058.6
+13267,Champions,0,8,21,5015.05,0.43243243243243246,Healthy,Moderate,Champions,0,11,22,5257.83,0.5789473684210527,Healthy,Moderate,Maintained Favourable,True,242.78
+12539,Champions,0,71,4,5015.03,1.3148148148148149,Needs Attention,Moderate,Champions,0,163,4,5015.03,3.0185185185185186,Critical,Moderate,Maintained Favourable,True,0.0
+14227,Champions,0,5,11,4979.24,0.1282051282051282,Healthy,Moderate,Champions,0,97,9,3402.84,2.4871794871794872,At Risk,Moderate,Maintained Favourable,True,-1576.4
+16722,Champions,0,9,10,4925.9,0.21428571428571427,Healthy,Moderate,Champions,0,7,11,5214.42,0.25925925925925924,Healthy,Moderate,Maintained Favourable,True,288.52
+15980,Champions,0,63,5,4905.0,0.41721854304635764,Healthy,Limited,Inactive Customers,1,155,1,760.18,,Insufficient Evidence,Insufficient,Deteriorated,False,-4144.82
+13758,Champions,0,10,8,4895.78,0.3125,Healthy,Moderate,Champions,0,102,8,4895.78,3.1875,Critical,Moderate,Maintained Favourable,True,0.0
+14688,Champions,0,7,17,4842.7300000000005,0.5,Healthy,Moderate,Champions,0,30,22,5887.67,2.142857142857143,At Risk,Moderate,Maintained Favourable,True,1044.94
+16700,Champions,0,10,13,4830.18,0.3448275862068966,Healthy,Strong,Champions,0,22,14,5302.63,0.88,Healthy,Strong,Maintained Favourable,True,472.45
+12720,Champions,0,1,15,4820.71,0.044444444444444446,Healthy,Moderate,Champions,0,25,16,4465.85,1.1363636363636365,Needs Attention,Moderate,Maintained Favourable,True,-354.86
+13555,Champions,0,10,6,4760.86,0.15267175572519084,Healthy,Moderate,Champions,0,102,5,4080.12,2.55,At Risk,Moderate,Maintained Favourable,True,-680.74
+13174,Champions,0,125,5,4732.38,4.098360655737705,Critical,Moderate,Champions,0,217,5,4732.38,7.114754098360656,Critical,Moderate,Maintained Favourable,True,0.0
+13018,Champions,0,5,13,4695.07,0.37037037037037035,Healthy,Limited,Champions,0,23,19,5809.96,1.4838709677419355,Needs Attention,Limited,Maintained Favourable,True,1114.89
+13735,Champions,0,43,5,4691.75,0.32575757575757575,Healthy,Moderate,Champions,0,76,5,4620.74,1.2881355932203389,Needs Attention,Moderate,Maintained Favourable,True,-71.01
+16701,Champions,0,14,13,4687.07,0.49122807017543857,Healthy,Moderate,Champions,0,30,12,4775.04,1.0526315789473684,Needs Attention,Strong,Maintained Favourable,True,87.97
+12637,Champions,0,48,8,4668.06,0.9795918367346939,Healthy,Moderate,Champions,0,58,7,4425.62,1.0545454545454545,Needs Attention,Moderate,Maintained Favourable,True,-242.44
+16182,Champions,0,12,5,4662.0,0.18181818181818182,Healthy,Moderate,Champions,0,31,4,5504.0,0.34065934065934067,Healthy,Moderate,Maintained Favourable,True,842.0
+15301,Champions,0,14,9,4637.09,0.4827586206896552,Healthy,Moderate,Champions,0,14,14,6260.49,0.56,Healthy,Moderate,Maintained Favourable,True,1623.4
+16316,Champions,0,15,10,4635.11,0.5555555555555556,Healthy,Moderate,Champions,0,58,11,4025.06,2.5217391304347827,At Risk,Moderate,Maintained Favourable,True,-610.05
+15719,Champions,0,8,15,4625.89,0.3137254901960784,Healthy,Strong,Champions,0,27,15,5049.3,1.2,Needs Attention,Strong,Maintained Favourable,True,423.41
+16320,Champions,0,22,4,4620.0599999999995,0.36666666666666664,Healthy,Limited,Champions,0,73,3,2425.96,0.5195729537366548,Healthy,Limited,Maintained Favourable,True,-2194.1
+16919,Champions,0,1,22,4571.11,0.125,Healthy,Limited,Champions,0,57,22,4771.27,6.333333333333333,Critical,Limited,Maintained Favourable,True,200.16
+15497,Champions,0,128,3,4549.78,1.695364238410596,Needs Attention,Limited,Inactive Customers,1,220,2,2976.28,,Insufficient Evidence,Insufficient,Deteriorated,False,-1573.5
+13756,Champions,0,14,9,4533.950000000001,0.7368421052631579,Healthy,Limited,Champions,0,30,11,5333.93,1.5789473684210527,Needs Attention,Limited,Maintained Favourable,True,799.98
+13615,Champions,0,127,5,4532.56,2.6458333333333335,At Risk,Moderate,Champions,0,219,4,2783.9900000000002,12.882352941176471,Critical,Limited,Maintained Favourable,True,-1748.57
+13263,Champions,0,7,18,4517.8,1.0,Needs Attention,Limited,Champions,0,9,27,6094.06,1.2857142857142858,Needs Attention,Limited,Maintained Favourable,True,1576.26
+13654,Champions,0,10,6,4514.83,0.24390243902439024,Healthy,Moderate,Champions,0,46,6,4571.91,1.1219512195121952,Needs Attention,Moderate,Maintained Favourable,True,57.08
+15521,Champions,0,21,9,4506.21,0.44680851063829785,Healthy,Moderate,Champions,0,49,8,3727.49,0.9423076923076923,Healthy,Moderate,Maintained Favourable,True,-778.72
+13230,Champions,0,10,21,4489.91,0.8,Healthy,Moderate,Champions,0,39,17,3609.6,3.0,Critical,Moderate,Maintained Favourable,True,-880.31
+13680,Champions,0,146,4,4461.21,5.407407407407407,Critical,Limited,Inactive Customers,1,238,2,2391.59,,Insufficient Evidence,Insufficient,Deteriorated,False,-2069.62
+15379,Champions,0,17,6,4437.66,0.40476190476190477,Healthy,Moderate,Champions,0,70,8,4877.84,3.1818181818181817,Critical,Moderate,Maintained Favourable,True,440.18
+16992,Champions,0,8,9,4418.46,0.26229508196721313,Healthy,Moderate,Champions,0,100,6,2708.7,3.7037037037037037,Critical,Moderate,Maintained Favourable,True,-1709.76
+15903,Champions,0,36,6,4414.92,0.782608695652174,Healthy,Moderate,Champions,0,128,5,4100.52,2.6122448979591835,At Risk,Moderate,Maintained Favourable,True,-314.4
+16401,Champions,0,19,16,4412.72,0.7307692307692307,Healthy,Moderate,Champions,0,32,12,4427.73,1.032258064516129,Needs Attention,Moderate,Maintained Favourable,True,15.01
+13141,Champions,0,23,11,4402.22,0.6388888888888888,Healthy,Moderate,Champions,0,115,8,3319.12,3.1944444444444446,Critical,Moderate,Maintained Favourable,True,-1083.1
+18118,Champions,0,16,17,4379.78,2.6666666666666665,At Risk,Moderate,Champions,0,48,21,5132.11,6.0,Critical,Moderate,Maintained Favourable,True,752.33
+14292,Champions,0,13,7,4378.5,0.1780821917808219,Healthy,Moderate,Champions,0,46,7,5078.2,0.6715328467153284,Healthy,Moderate,Maintained Favourable,True,699.7
+17365,Champions,0,8,8,4369.17,0.14814814814814814,Healthy,Moderate,Champions,0,70,8,3874.05,1.6666666666666667,Needs Attention,Moderate,Maintained Favourable,True,-495.12
+13448,Champions,0,27,7,4355.860000000001,0.8307692307692308,Healthy,Limited,Champions,0,119,7,4355.860000000001,3.6615384615384614,Critical,Limited,Maintained Favourable,True,0.0
+17091,Champions,0,49,10,4347.9800000000005,1.6333333333333333,Needs Attention,Moderate,Champions,0,86,8,3547.26,2.263157894736842,At Risk,Moderate,Maintained Favourable,True,-800.72
+17306,Champions,0,13,10,4346.7,0.5652173913043478,Healthy,Moderate,Champions,0,29,16,7274.360000000001,1.5263157894736843,Needs Attention,Moderate,Maintained Favourable,True,2927.66
+12967,Champions,0,167,3,4306.92,13.36,Critical,Limited,Inactive Customers,1,259,3,4306.92,20.72,Critical,Limited,Deteriorated,True,0.0
+18109,Champions,0,3,23,4299.92,0.3157894736842105,Healthy,Moderate,Champions,0,11,26,5784.33,1.1,Needs Attention,Moderate,Maintained Favourable,True,1484.41
+15249,Champions,0,5,8,4296.21,0.2631578947368421,Healthy,Limited,Champions,0,8,11,5791.93,0.4444444444444444,Healthy,Limited,Maintained Favourable,True,1495.72
+13329,Champions,0,175,6,4293.52,3.888888888888889,Critical,Moderate,Champions,0,267,4,3639.12,8.215384615384615,Critical,Limited,Maintained Favourable,True,-654.4
+16253,Champions,0,64,4,4263.36,0.5714285714285714,Healthy,Moderate,Champions,0,156,3,3009.5,1.793103448275862,Needs Attention,Limited,Maintained Favourable,True,-1253.86
+15179,Champions,0,42,7,4241.7699999999995,0.84,Healthy,Moderate,Champions,0,134,5,2655.36,2.68,At Risk,Moderate,Maintained Favourable,True,-1586.41
+16523,Champions,0,8,12,4210.23,0.3902439024390244,Healthy,Moderate,Champions,0,16,15,5708.43,0.7272727272727273,Healthy,Moderate,Maintained Favourable,True,1498.2
+17133,Champions,0,55,4,4203.67,0.7236842105263158,Healthy,Moderate,Champions,0,91,3,2478.79,2.3947368421052633,At Risk,Limited,Maintained Favourable,True,-1724.88
+16570,Champions,0,14,11,4182.72,0.36363636363636365,Healthy,Moderate,Champions,0,28,11,3869.75,0.7466666666666667,Healthy,Moderate,Maintained Favourable,True,-312.97
+16945,Champions,0,10,16,4157.49,0.2631578947368421,Healthy,Strong,Champions,0,14,16,4088.2400000000002,0.4,Healthy,Strong,Maintained Favourable,True,-69.25
+16008,Champions,0,13,9,4150.11,0.9285714285714286,Healthy,Limited,Champions,0,105,8,4002.93,7.5,Critical,Limited,Maintained Favourable,True,-147.18
+12643,Champions,0,29,7,4113.3,0.5471698113207547,Healthy,Moderate,Champions,0,29,9,6031.0199999999995,0.7631578947368421,Healthy,Moderate,Maintained Favourable,True,1917.72
+13599,Champions,0,7,13,4110.5,0.19444444444444445,Healthy,Strong,Champions,0,57,14,4418.68,1.4615384615384615,Needs Attention,Strong,Maintained Favourable,True,308.18
+13317,Champions,0,7,14,4095.281,0.24561403508771928,Healthy,Moderate,Champions,0,99,10,3121.641,3.6666666666666665,Critical,Limited,Maintained Favourable,True,-973.64
+15867,Champions,0,5,15,4058.22,0.20833333333333334,Healthy,Moderate,Champions,0,14,15,4313.94,0.5833333333333334,Healthy,Moderate,Maintained Favourable,True,255.72
+14395,Champions,0,31,10,4045.04,1.2916666666666667,Needs Attention,Moderate,Champions,0,78,9,3008.58,2.3636363636363638,At Risk,Strong,Maintained Favourable,True,-1036.46
+17409,Champions,0,57,4,4022.19,0.6551724137931034,Healthy,Limited,Champions,0,85,5,4533.49,1.328125,Needs Attention,Limited,Maintained Favourable,True,511.3
+14841,Champions,0,83,7,4021.5,2.3714285714285714,At Risk,Moderate,Champions,0,80,6,3602.7200000000003,3.8095238095238093,Critical,Moderate,Maintained Favourable,True,-418.78
+13883,Champions,0,27,8,3966.88,0.9310344827586207,Healthy,Limited,Champions,0,119,8,3966.88,4.103448275862069,Critical,Limited,Maintained Favourable,True,0.0
+12867,Champions,0,23,7,3941.69,0.46938775510204084,Healthy,Strong,Champions,0,66,7,3957.59,1.346938775510204,Needs Attention,Strong,Maintained Favourable,True,15.9
+18231,Champions,0,1,14,3916.59,0.047619047619047616,Healthy,Limited,Champions,0,93,7,2670.7200000000003,3.152542372881356,Critical,Moderate,Maintained Favourable,True,-1245.87
+14105,Champions,0,48,3,3898.48,0.48,Healthy,Limited,Champions,0,140,3,3898.48,1.4,Needs Attention,Limited,Maintained Favourable,True,0.0
+13590,Champions,0,8,11,3887.17,0.4444444444444444,Healthy,Moderate,Champions,0,51,11,3605.19,2.8333333333333335,At Risk,Moderate,Maintained Favourable,True,-281.98
+13362,Champions,0,54,5,3884.86,1.5211267605633803,Needs Attention,Moderate,Champions,0,146,5,3884.86,4.112676056338028,Critical,Moderate,Maintained Favourable,True,0.0
+17611,Champions,0,10,12,3883.75,0.2702702702702703,Healthy,Moderate,Champions,0,24,12,3642.11,0.75,Healthy,Moderate,Maintained Favourable,True,-241.64
+17873,Champions,0,49,10,3828.6,1.4848484848484849,Needs Attention,Moderate,Champions,0,85,7,3234.98,1.9540229885057472,Needs Attention,Moderate,Maintained Favourable,True,-593.62
+17838,Champions,0,101,6,3823.7200000000003,3.607142857142857,Critical,Moderate,Champions,0,193,3,2557.86,4.825,Critical,Limited,Maintained Favourable,True,-1265.86
+14001,Champions,0,41,8,3796.15,1.64,Needs Attention,Limited,Champions,0,133,6,2910.28,5.659574468085107,Critical,Limited,Maintained Favourable,True,-885.87
+13148,Champions,0,41,13,3784.2200000000003,0.8367346938775511,Healthy,Strong,Champions,0,34,15,4274.86,0.8607594936708861,Healthy,Strong,Maintained Favourable,True,490.64
+16710,Champions,0,16,12,3783.89,1.0666666666666667,Needs Attention,Limited,Champions,0,39,11,3371.76,2.1666666666666665,At Risk,Moderate,Maintained Favourable,True,-412.13
+13552,Champions,0,14,12,3754.08,0.27450980392156865,Healthy,Moderate,Champions,0,24,13,3679.61,0.47058823529411764,Healthy,Moderate,Maintained Favourable,True,-74.47
+14442,Champions,0,13,5,3745.47,0.1326530612244898,Healthy,Moderate,Champions,0,105,5,3745.47,1.0714285714285714,Needs Attention,Moderate,Maintained Favourable,True,0.0
+13015,Champions,0,6,8,3743.33,0.125,Healthy,Limited,Champions,0,98,7,3105.89,3.5,Critical,Limited,Maintained Favourable,True,-637.44
+12380,Champions,0,274,4,3734.19,,Insufficient Evidence,Insufficient,Inactive Customers,1,86,1,607.5500000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,-3126.64
+12839,Champions,0,7,9,3714.22,0.2028985507246377,Healthy,Moderate,Champions,0,14,11,4177.46,0.6222222222222222,Healthy,Moderate,Maintained Favourable,True,463.24
+17819,Champions,0,3,6,3691.5699999999997,0.05263157894736842,Healthy,Strong,Champions,0,83,7,4291.0199999999995,1.6116504854368932,Needs Attention,Moderate,Maintained Favourable,True,599.45
+13983,Champions,0,41,10,3677.99,1.1232876712328768,Needs Attention,Strong,Champions,0,88,10,3007.36,2.3783783783783785,At Risk,Strong,Maintained Favourable,True,-670.63
+14092,Champions,0,5,11,3666.7000000000003,0.15873015873015872,Healthy,Moderate,Champions,0,32,12,3619.64,1.0158730158730158,Needs Attention,Moderate,Maintained Favourable,True,-47.06
+12749,Champions,0,22,5,3665.58,0.22916666666666666,Healthy,Moderate,Champions,0,31,6,4728.81,0.37349397590361444,Healthy,Moderate,Maintained Favourable,True,1063.23
+13426,Champions,0,47,11,3646.41,2.0434782608695654,At Risk,Moderate,Champions,0,83,10,3116.36,3.608695652173913,Critical,Moderate,Maintained Favourable,True,-530.05
+17230,Champions,0,73,8,3638.41,1.6590909090909092,Needs Attention,Moderate,Champions,0,165,8,3638.41,3.75,Critical,Moderate,Maintained Favourable,True,0.0
+13451,Champions,0,20,7,3633.94,0.3508771929824561,Healthy,Strong,Champions,0,27,6,3247.67,0.4153846153846154,Healthy,Strong,Maintained Favourable,True,-386.27
+14944,Champions,0,26,8,3630.4500000000003,0.4094488188976378,Healthy,Moderate,Champions,0,45,9,3930.4300000000003,0.9375,Healthy,Strong,Maintained Favourable,True,299.98
+14145,Champions,0,26,3,3602.85,0.1625,Healthy,Limited,Champions,0,57,4,4039.2,0.9661016949152542,Healthy,Limited,Maintained Favourable,True,436.35
+14291,Champions,0,19,11,3574.49,0.36538461538461536,Healthy,Moderate,Champions,0,21,14,3788.33,0.45161290322580644,Healthy,Moderate,Maintained Favourable,True,213.84
+13842,Champions,0,8,11,3552.32,0.26229508196721313,Healthy,Strong,Champions,0,56,10,3565.25,1.8064516129032258,Needs Attention,Strong,Maintained Favourable,True,12.93
+17238,Champions,0,15,16,3535.27,0.75,Healthy,Moderate,Champions,0,37,15,3435.15,1.7619047619047619,Needs Attention,Moderate,Maintained Favourable,True,-100.12
+16497,Champions,0,12,15,3518.79,0.5454545454545454,Healthy,Moderate,Champions,0,104,9,2583.43,2.08,At Risk,Moderate,Maintained Favourable,True,-935.36
+15394,Champions,0,13,6,3512.04,0.35135135135135137,Healthy,Moderate,Champions,0,105,4,2656.26,2.282608695652174,At Risk,Moderate,Maintained Favourable,True,-855.78
+13523,Champions,0,8,4,3505.88,0.07881773399014778,Healthy,Limited,Champions,0,100,4,3505.88,0.9852216748768473,Healthy,Limited,Maintained Favourable,True,0.0
+14388,Champions,0,12,8,3503.28,0.24,Healthy,Moderate,Champions,0,22,7,3055.12,0.5365853658536586,Healthy,Moderate,Maintained Favourable,True,-448.16
+16592,Champions,0,10,14,3492.1,0.2222222222222222,Healthy,Strong,Champions,0,37,13,3373.7,0.7551020408163265,Healthy,Strong,Maintained Favourable,True,-118.4
+13381,Champions,0,16,5,3491.94,0.22377622377622378,Healthy,Moderate,Champions,0,14,6,3942.48,0.22580645161290322,Healthy,Strong,Maintained Favourable,True,450.54
+12843,Champions,0,22,17,3483.7200000000003,2.3157894736842106,At Risk,Limited,Champions,0,60,12,2346.18,6.666666666666667,Critical,Limited,Maintained Favourable,True,-1137.54
+17406,Champions,0,142,5,3480.08,1.8205128205128205,Needs Attention,Moderate,Champions,0,234,4,3186.97,4.216216216216216,Critical,Limited,Maintained Favourable,True,-293.11
+13769,Champions,0,16,11,3467.8700000000003,0.47058823529411764,Healthy,Strong,Champions,0,23,10,3109.53,0.6216216216216216,Healthy,Moderate,Maintained Favourable,True,-358.34
+14913,Champions,0,82,6,3461.53,2.5625,At Risk,Moderate,Champions,0,84,6,3111.39,2.625,At Risk,Moderate,Maintained Favourable,True,-350.14
+12578,Champions,0,139,3,3456.6,2.4601769911504423,At Risk,Limited,Inactive Customers,1,231,3,3456.6,4.088495575221239,Critical,Limited,Deteriorated,True,0.0
+16607,Champions,0,16,16,3451.18,0.7619047619047619,Healthy,Moderate,Champions,0,29,17,3530.48,1.9333333333333333,Needs Attention,Moderate,Maintained Favourable,True,79.3
+17829,Champions,0,107,4,3446.44,2.018867924528302,At Risk,Moderate,Inactive Customers,1,199,3,1399.16,3.1587301587301586,Critical,Limited,Deteriorated,True,-2047.28
+14439,Champions,0,128,2,3441.3,,Insufficient Evidence,Insufficient,Inactive Customers,1,220,2,3441.3,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17457,Champions,0,13,9,3407.93,0.29545454545454547,Healthy,Strong,Champions,0,27,8,3174.64,0.675,Healthy,Moderate,Maintained Favourable,True,-233.29
+13124,Champions,0,61,3,3401.8,0.9172932330827067,Healthy,Limited,Champions,0,153,3,3401.8,2.300751879699248,At Risk,Limited,Maintained Favourable,True,0.0
+16539,Champions,0,28,9,3396.81,1.018181818181818,Needs Attention,Limited,Champions,0,120,5,2279.36,4.363636363636363,Critical,Limited,Maintained Favourable,True,-1117.45
+15673,Champions,0,23,4,3393.32,0.20353982300884957,Healthy,Moderate,Champions,0,57,4,2576.1,0.504424778761062,Healthy,Moderate,Maintained Favourable,True,-817.22
+16477,Champions,0,23,9,3378.07,0.7419354838709677,Healthy,Strong,Champions,0,32,9,3309.79,1.032258064516129,Needs Attention,Moderate,Maintained Favourable,True,-68.28
+14440,Champions,0,125,6,3373.01,5.208333333333333,Critical,Moderate,Champions,0,217,6,3373.01,9.041666666666666,Critical,Moderate,Maintained Favourable,True,0.0
+17739,Champions,0,5,8,3372.58,0.14705882352941177,Healthy,Moderate,Champions,0,97,6,2738.4100000000003,3.4642857142857144,Critical,Limited,Maintained Favourable,True,-634.17
+13135,Champions,0,5,2,3371.45,,Insufficient Evidence,Insufficient,Inactive Customers,1,97,1,3096.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-275.45
+18245,Champions,0,20,12,3370.3,0.5714285714285714,Healthy,Moderate,Champions,0,50,11,2905.58,1.4285714285714286,Needs Attention,Moderate,Maintained Favourable,True,-464.72
+13707,Champions,0,76,5,3365.86,0.7102803738317757,Healthy,Moderate,Champions,0,168,4,2645.36,2.074074074074074,At Risk,Limited,Maintained Favourable,True,-720.5
+12594,Champions,0,1,10,3362.7400000000002,0.02531645569620253,Healthy,Strong,Champions,0,22,11,3872.9500000000003,0.5789473684210527,Healthy,Strong,Maintained Favourable,True,510.21
+16242,Champions,0,23,7,3355.19,0.36507936507936506,Healthy,Strong,Champions,0,66,6,2615.18,1.1785714285714286,Needs Attention,Moderate,Maintained Favourable,True,-740.01
+14189,Champions,0,9,9,3316.38,0.3,Healthy,Strong,Champions,0,14,11,4067.27,0.4666666666666667,Healthy,Strong,Maintained Favourable,True,750.89
+15854,Champions,0,13,12,3293.2200000000003,0.4642857142857143,Healthy,Moderate,Champions,0,41,12,3185.98,1.5185185185185186,Needs Attention,Moderate,Maintained Favourable,True,-107.24
+13031,Champions,0,216,5,3292.84,5.142857142857143,Critical,Moderate,Inactive Customers,1,308,2,1146.46,,Insufficient Evidence,Insufficient,Deteriorated,False,-2146.38
+14113,Champions,0,163,7,3282.8,7.951219512195122,Critical,Moderate,Champions,0,255,6,3194.8,12.75,Critical,Strong,Maintained Favourable,True,-88.0
+17685,Champions,0,75,8,3268.8,2.4193548387096775,At Risk,Strong,Champions,0,167,7,2834.6800000000003,6.423076923076923,Critical,Strong,Maintained Favourable,True,-434.12
+15046,Champions,0,3,12,3253.04,0.17647058823529413,Healthy,Moderate,Champions,0,28,11,4217.04,1.4736842105263157,Needs Attention,Moderate,Maintained Favourable,True,964.0
+18097,Champions,0,14,7,3250.82,0.417910447761194,Healthy,Moderate,Champions,0,27,7,2884.16,0.45,Healthy,Moderate,Maintained Favourable,True,-366.66
+17061,Champions,0,1,7,3250.23,0.11764705882352941,Healthy,Moderate,Champions,0,11,10,4658.83,0.6111111111111112,Healthy,Moderate,Maintained Favourable,True,1408.6
+15485,Champions,0,145,3,3231.2200000000003,3.7662337662337664,Critical,Limited,Inactive Customers,1,237,3,3231.2200000000003,6.1558441558441555,Critical,Limited,Deteriorated,True,0.0
+15622,Champions,0,6,8,3230.69,0.06666666666666667,Healthy,Moderate,Champions,0,98,6,2915.9,1.719298245614035,Needs Attention,Moderate,Maintained Favourable,True,-314.79
+14701,Champions,0,56,10,3222.7400000000002,2.9473684210526314,At Risk,Limited,Champions,0,73,10,2893.25,3.8421052631578947,Critical,Limited,Maintained Favourable,True,-329.49
+15674,Champions,0,22,8,3220.31,0.6666666666666666,Healthy,Limited,Champions,0,114,6,2443.08,3.4545454545454546,Critical,Limited,Maintained Favourable,True,-777.23
+12613,Champions,0,6,7,3209.78,0.07692307692307693,Healthy,Moderate,Champions,0,98,5,1912.66,1.0261780104712042,Needs Attention,Limited,Maintained Favourable,True,-1297.12
+14825,Champions,0,13,14,3201.86,0.7647058823529411,Healthy,Moderate,Champions,0,28,12,2637.6800000000003,1.2727272727272727,Needs Attention,Moderate,Maintained Favourable,True,-564.18
+15785,Champions,0,6,8,3197.43,0.10909090909090909,Healthy,Strong,Champions,0,58,8,2998.5,0.8923076923076924,Healthy,Moderate,Maintained Favourable,True,-198.93
+13495,Champions,0,41,5,3191.31,1.4642857142857142,Needs Attention,Limited,Champions,0,133,5,3191.31,4.75,Critical,Limited,Maintained Favourable,True,0.0
+15514,Champions,0,34,8,3182.58,0.6181818181818182,Healthy,Moderate,Champions,0,126,8,3182.58,2.290909090909091,At Risk,Moderate,Maintained Favourable,True,0.0
+12913,Champions,0,91,6,3179.88,6.066666666666666,Critical,Moderate,Champions,0,183,6,3179.88,12.2,Critical,Moderate,Maintained Favourable,True,0.0
+14209,Champions,0,22,9,3144.84,0.5238095238095238,Healthy,Strong,Champions,0,22,9,3147.82,0.5789473684210527,Healthy,Moderate,Maintained Favourable,True,2.98
+14534,Champions,0,8,15,3135.89,0.5333333333333333,Healthy,Limited,Champions,0,20,18,3889.79,1.3333333333333333,Needs Attention,Moderate,Maintained Favourable,True,753.9
+14625,Champions,0,5,8,3129.46,0.2,Healthy,Limited,Champions,0,97,7,2573.68,5.388888888888889,Critical,Limited,Maintained Favourable,True,-555.78
+17231,Champions,0,24,12,3128.55,0.6857142857142857,Healthy,Strong,Champions,0,27,9,2770.54,0.8571428571428571,Healthy,Strong,Maintained Favourable,True,-358.01
+17019,Champions,0,70,8,3126.99,1.5909090909090908,Needs Attention,Moderate,Champions,0,162,7,2688.75,4.2631578947368425,Critical,Moderate,Maintained Favourable,True,-438.24
+17050,Champions,0,59,7,3110.12,1.6388888888888888,Needs Attention,Moderate,Champions,0,88,6,2917.79,3.142857142857143,Critical,Moderate,Maintained Favourable,True,-192.33
+13831,Champions,0,9,6,3081.77,0.17307692307692307,Healthy,Moderate,Champions,0,39,5,2883.17,0.6842105263157895,Healthy,Moderate,Maintained Favourable,True,-198.6
+12656,Champions,0,12,4,3071.2599999999998,0.16216216216216217,Healthy,Moderate,Champions,0,17,4,3697.08,0.19540229885057472,Healthy,Moderate,Maintained Favourable,True,625.82
+15123,Champions,0,15,3,3069.67,0.12931034482758622,Healthy,Limited,Champions,0,107,3,3069.67,0.9224137931034483,Healthy,Limited,Maintained Favourable,True,0.0
+17059,Champions,0,6,5,3068.18,0.06976744186046512,Healthy,Moderate,Champions,0,11,4,2959.46,0.12643678160919541,Healthy,Moderate,Maintained Favourable,True,-108.72
+16156,Champions,0,15,10,3052.94,0.32608695652173914,Healthy,Strong,Champions,0,52,9,2539.06,1.1304347826086956,Needs Attention,Moderate,Maintained Favourable,True,-513.88
+15529,Champions,0,19,8,3047.28,0.6785714285714286,Healthy,Moderate,Champions,0,43,9,3503.95,1.323076923076923,Needs Attention,Moderate,Maintained Favourable,True,456.67
+12857,Champions,0,19,4,3043.35,0.20652173913043478,Healthy,Moderate,Champions,0,111,3,2214.0,0.9823008849557522,Healthy,Limited,Maintained Favourable,True,-829.35
+13246,Champions,0,15,9,3016.27,0.4838709677419355,Healthy,Moderate,Champions,0,77,9,3071.57,2.6551724137931036,At Risk,Moderate,Maintained Favourable,True,55.3
+12754,Champions,0,44,3,3010.74,1.2054794520547945,Needs Attention,Limited,Champions,0,136,3,3010.74,3.7260273972602738,Critical,Limited,Maintained Favourable,True,0.0
+18065,Champions,0,28,15,3002.73,0.7887323943661971,Healthy,Moderate,Champions,0,84,14,2493.4500000000003,3.5,Critical,Moderate,Maintained Favourable,True,-509.28
+17618,Champions,0,57,8,2993.17,1.6285714285714286,Needs Attention,Moderate,Champions,0,149,4,1480.21,3.0408163265306123,Critical,Moderate,Maintained Favourable,True,-1512.96
+18094,Champions,0,27,4,2978.52,0.5094339622641509,Healthy,Moderate,Champions,0,37,6,3603.62,0.5481481481481482,Healthy,Moderate,Maintained Favourable,True,625.1
+14817,Champions,0,9,5,2972.48,0.10714285714285714,Healthy,Moderate,Champions,0,101,4,2400.13,1.3116883116883118,Needs Attention,Moderate,Maintained Favourable,True,-572.35
+14334,Champions,0,12,8,2967.61,0.2926829268292683,Healthy,Strong,Champions,0,23,7,2571.35,0.5348837209302325,Healthy,Strong,Maintained Favourable,True,-396.26
+12727,Champions,0,90,6,2946.83,1.3953488372093024,Needs Attention,Moderate,Champions,0,88,6,3205.48,1.4915254237288136,Needs Attention,Moderate,Maintained Favourable,True,258.65
+15235,Champions,0,26,16,2937.81,2.0,At Risk,Moderate,Champions,0,118,16,2937.81,9.076923076923077,Critical,Moderate,Maintained Favourable,True,0.0
+16293,Champions,0,16,7,2928.3900000000003,0.2689075630252101,Healthy,Moderate,Champions,0,108,7,2928.3900000000003,1.815126050420168,Needs Attention,Moderate,Maintained Favourable,True,0.0
+15708,Champions,0,31,7,2926.4,0.9841269841269841,Healthy,Strong,Champions,0,39,8,3558.53,1.1142857142857143,Needs Attention,Moderate,Maintained Favourable,True,632.13
+14713,Champions,0,27,11,2917.05,0.7012987012987013,Healthy,Moderate,Champions,0,28,11,3151.34,0.835820895522388,Healthy,Moderate,Maintained Favourable,True,234.29
+17567,Champions,0,42,5,2898.52,0.717948717948718,Healthy,Moderate,Champions,0,50,6,3359.6,0.7246376811594203,Healthy,Strong,Maintained Favourable,True,461.08
+15271,Champions,0,13,14,2882.56,0.8125,Healthy,Limited,Champions,0,17,16,2685.88,0.9444444444444444,Healthy,Limited,Maintained Favourable,True,-196.68
+16735,Champions,0,48,5,2875.79,0.9896907216494846,Healthy,Moderate,Champions,0,140,5,2875.79,2.88659793814433,At Risk,Moderate,Maintained Favourable,True,0.0
+17700,Champions,0,22,7,2866.64,0.39285714285714285,Healthy,Strong,Champions,0,114,5,2080.24,1.6764705882352942,Needs Attention,Moderate,Maintained Favourable,True,-786.4
+13209,Champions,0,36,4,2853.84,0.36363636363636365,Healthy,Moderate,Champions,0,29,5,4156.08,0.48739495798319327,Healthy,Moderate,Maintained Favourable,True,1302.24
+12910,Champions,0,6,7,2846.02,0.10526315789473684,Healthy,Moderate,Champions,0,35,7,2869.0,0.5426356589147286,Healthy,Moderate,Maintained Favourable,True,22.98
+17669,Champions,0,19,5,2840.74,0.3958333333333333,Healthy,Limited,Champions,0,23,6,3067.57,0.575,Healthy,Limited,Maintained Favourable,True,226.83
+15353,Champions,0,63,6,2834.38,1.26,Needs Attention,Moderate,Champions,0,155,3,1549.71,2.3484848484848486,At Risk,Limited,Maintained Favourable,True,-1284.67
+17799,Champions,0,51,11,2826.92,1.3421052631578947,Needs Attention,Strong,Champions,0,64,10,2608.55,1.9104477611940298,Needs Attention,Moderate,Maintained Favourable,True,-218.37
+14740,Champions,0,6,7,2826.47,0.13953488372093023,Healthy,Moderate,Champions,0,98,6,2625.62,3.5,Critical,Moderate,Maintained Favourable,True,-200.85
+16729,Champions,0,9,9,2824.05,1.2857142857142858,Needs Attention,Strong,Champions,0,15,16,4996.29,1.875,Needs Attention,Moderate,Maintained Favourable,True,2172.24
+16444,Champions,0,3,13,2821.4,0.14285714285714285,Healthy,Limited,Champions,0,95,9,2156.92,4.75,Critical,Limited,Maintained Favourable,True,-664.48
+14367,Champions,0,21,6,2821.16,1.0,Needs Attention,Moderate,Champions,0,38,10,5419.7,1.5510204081632653,Needs Attention,Strong,Maintained Favourable,True,2598.54
+12370,Champions,0,83,3,2802.66,1.930232558139535,Needs Attention,Limited,Champions,0,175,3,2802.66,4.069767441860465,Critical,Limited,Maintained Favourable,True,0.0
+17667,Champions,0,20,6,2797.16,0.26490066225165565,Healthy,Moderate,Champions,0,62,5,2053.91,0.7126436781609196,Healthy,Moderate,Maintained Favourable,True,-743.25
+13975,Champions,0,24,6,2790.12,0.39344262295081966,Healthy,Moderate,Champions,0,29,7,2859.08,0.7837837837837838,Healthy,Moderate,Maintained Favourable,True,68.96
+15796,Champions,0,9,10,2778.88,0.2571428571428571,Healthy,Moderate,Champions,0,10,10,2678.13,0.45454545454545453,Healthy,Moderate,Maintained Favourable,True,-100.75
+13958,Champions,0,188,3,2766.53,,Insufficient Evidence,Insufficient,Inactive Customers,1,280,1,765.72,,Insufficient Evidence,Insufficient,Deteriorated,False,-2000.81
+14390,Champions,0,20,7,2765.29,0.7142857142857143,Healthy,Limited,Champions,0,45,8,3321.87,1.5254237288135593,Needs Attention,Limited,Maintained Favourable,True,556.58
+16455,Champions,0,13,8,2764.31,0.5,Healthy,Limited,Champions,0,105,8,2764.31,4.038461538461538,Critical,Limited,Maintained Favourable,True,0.0
+12838,Champions,0,182,7,2763.24,9.1,Critical,Moderate,Champions,0,274,6,2545.7,14.421052631578947,Critical,Strong,Maintained Favourable,True,-217.54
+13953,Champions,0,19,5,2750.0,0.2676056338028169,Healthy,Moderate,Champions,0,16,6,3104.36,0.2807017543859649,Healthy,Strong,Maintained Favourable,True,354.36
+12916,Champions,0,10,4,2743.83,0.15873015873015872,Healthy,Moderate,Champions,0,39,5,3437.2,0.6190476190476191,Healthy,Moderate,Maintained Favourable,True,693.37
+12840,Champions,0,23,4,2743.17,0.20535714285714285,Healthy,Moderate,Champions,0,44,5,3400.2799999999997,1.2394366197183098,Needs Attention,Limited,Maintained Favourable,True,657.11
+18230,Champions,0,16,5,2735.1600000000003,0.25396825396825395,Healthy,Moderate,Champions,0,74,5,2836.1400000000003,1.5578947368421052,Needs Attention,Moderate,Maintained Favourable,True,100.98
+14307,Champions,0,28,4,2733.53,0.26666666666666666,Healthy,Moderate,Champions,0,35,4,3091.0,0.4117647058823529,Healthy,Moderate,Maintained Favourable,True,357.47
+14159,Champions,0,65,7,2714.02,1.8571428571428572,Needs Attention,Moderate,Champions,0,45,8,2992.56,2.25,At Risk,Moderate,Maintained Favourable,True,278.54
+17526,Champions,0,99,7,2712.49,1.9603960396039604,Needs Attention,Moderate,Champions,0,191,5,1932.74,6.586206896551724,Critical,Moderate,Maintained Favourable,True,-779.75
+15898,Champions,0,35,11,2706.1,1.1864406779661016,Needs Attention,Moderate,Champions,0,127,7,2082.1,4.618181818181818,Critical,Limited,Maintained Favourable,True,-624.0
+17449,Champions,0,43,6,2703.01,0.8775510204081632,Healthy,Moderate,Champions,0,135,5,2402.46,3.5064935064935066,Critical,Moderate,Maintained Favourable,True,-300.55
+17646,Champions,0,28,7,2700.25,0.5773195876288659,Healthy,Strong,Champions,0,120,5,2010.71,2.1052631578947367,At Risk,Moderate,Maintained Favourable,True,-689.54
+17621,Champions,0,121,5,2697.0,4.321428571428571,Critical,Moderate,Champions,0,213,5,2697.0,7.607142857142857,Critical,Moderate,Maintained Favourable,True,0.0
+14107,Champions,0,29,6,2686.53,0.453125,Healthy,Strong,Champions,0,77,6,2311.26,1.75,Needs Attention,Strong,Maintained Favourable,True,-375.27
+15100,Champions,0,142,6,2677.5,20.285714285714285,Critical,Moderate,Champions,0,234,6,2677.5,33.42857142857143,Critical,Moderate,Maintained Favourable,True,0.0
+14882,Champions,0,199,10,2672.85,49.75,Critical,Limited,Inactive Customers,1,291,4,1852.65,97.0,Critical,Moderate,Deteriorated,True,-820.2
+15527,Champions,0,28,12,2648.01,0.7,Healthy,Moderate,Champions,0,45,8,2085.79,1.139240506329114,Needs Attention,Strong,Maintained Favourable,True,-562.22
+14565,Champions,0,14,3,2637.65,0.1044776119402985,Healthy,Limited,Champions,0,14,3,2560.32,0.11290322580645161,Healthy,Limited,Maintained Favourable,True,-77.33
+15665,Champions,0,52,3,2629.85,0.45021645021645024,Healthy,Limited,Champions,0,69,3,2732.26,0.5679012345679012,Healthy,Limited,Maintained Favourable,True,102.41
+14047,Champions,0,8,10,2611.94,0.25,Healthy,Moderate,Champions,0,100,7,1876.8300000000002,3.125,Critical,Limited,Maintained Favourable,True,-735.11
+13963,Champions,0,117,15,2607.7,7.548387096774194,Critical,Strong,Champions,0,209,9,1904.71,12.294117647058824,Critical,Strong,Maintained Favourable,True,-702.99
+16499,Champions,0,169,8,2578.34,9.941176470588236,Critical,Moderate,Inactive Customers,1,261,5,1872.8700000000001,16.3125,Critical,Moderate,Deteriorated,True,-705.47
+14744,Champions,0,106,8,2575.43,5.170731707317073,Critical,Moderate,Champions,0,198,8,2575.43,9.658536585365853,Critical,Moderate,Maintained Favourable,True,0.0
+17663,Champions,0,7,10,2573.04,0.28,Healthy,Moderate,Champions,0,55,7,1689.46,1.375,Needs Attention,Moderate,Maintained Favourable,True,-883.58
+15367,Champions,0,54,4,2571.05,1.35,Needs Attention,Moderate,Champions,0,146,4,2571.05,3.65,Critical,Moderate,Maintained Favourable,True,0.0
+13911,Champions,0,6,10,2570.75,0.2,Healthy,Moderate,Champions,0,45,9,2703.22,1.836734693877551,Needs Attention,Moderate,Maintained Favourable,True,132.47
+15255,Champions,0,205,7,2554.73,8.91304347826087,Critical,Moderate,Inactive Customers,1,297,5,2069.58,21.214285714285715,Critical,Limited,Deteriorated,True,-485.15
+16931,Champions,0,3,11,2532.51,0.15789473684210525,Healthy,Moderate,Champions,0,4,16,3526.73,0.23529411764705882,Healthy,Strong,Maintained Favourable,True,994.22
+14482,Champions,0,48,7,2522.01,1.28,Needs Attention,Moderate,Champions,0,140,5,1988.6100000000001,2.8,At Risk,Moderate,Maintained Favourable,True,-533.4
+15571,Champions,0,195,6,2521.18,18.571428571428573,Critical,Moderate,Champions,0,287,6,2521.18,27.333333333333332,Critical,Moderate,Maintained Favourable,True,0.0
+17613,Champions,0,3,7,2512.41,0.12,Healthy,Strong,Champions,0,18,9,2976.69,0.72,Healthy,Strong,Maintained Favourable,True,464.28
+17682,Champions,0,1,6,2499.16,0.017241379310344827,Healthy,Strong,Champions,0,16,6,2448.6,0.2909090909090909,Healthy,Moderate,Maintained Favourable,True,-50.56
+13692,Champions,0,22,4,2497.66,0.9565217391304348,Healthy,Limited,Champions,0,114,4,2497.66,4.956521739130435,Critical,Limited,Maintained Favourable,True,0.0
+17218,Champions,0,23,10,2497.45,1.4375,Needs Attention,Limited,Champions,0,115,9,2286.55,8.846153846153847,Critical,Limited,Maintained Favourable,True,-210.9
+13266,Champions,0,12,8,2493.63,0.8,Healthy,Limited,Champions,0,13,10,3043.1,0.8125,Healthy,Limited,Maintained Favourable,True,549.47
+15757,Champions,0,26,5,2487.3,0.4444444444444444,Healthy,Moderate,Champions,0,118,3,1220.83,1.0216450216450217,Needs Attention,Limited,Maintained Favourable,True,-1266.47
+14032,Champions,0,15,7,2487.27,0.43478260869565216,Healthy,Moderate,Champions,0,69,7,2495.2999999999997,2.0,At Risk,Moderate,Maintained Favourable,True,8.03
+12483,Champions,0,14,10,2483.36,0.4827586206896552,Healthy,Moderate,Champions,0,84,10,2597.11,3.652173913043478,Critical,Limited,Maintained Favourable,True,113.75
+15370,Champions,0,12,4,2480.9,0.15384615384615385,Healthy,Moderate,Champions,0,42,5,2866.42,0.6,Healthy,Moderate,Maintained Favourable,True,385.52
+15416,Champions,0,48,4,2473.9,0.401673640167364,Healthy,Limited,Champions,0,56,3,3144.33,0.8818897637795275,Healthy,Limited,Maintained Favourable,True,670.43
+17732,Champions,0,181,8,2470.39,10.969696969696969,Critical,Strong,Inactive Customers,1,273,6,1759.93,13.0,Critical,Moderate,Deteriorated,True,-710.46
+14978,Champions,0,44,8,2468.01,1.375,Needs Attention,Moderate,Champions,0,136,5,1860.47,3.317073170731707,Critical,Moderate,Maintained Favourable,True,-607.54
+12721,Champions,0,55,5,2464.77,1.0185185185185186,Needs Attention,Moderate,Champions,0,84,5,2304.31,1.5555555555555556,Needs Attention,Moderate,Maintained Favourable,True,-160.46
+17512,Champions,0,9,10,2463.86,0.45,Healthy,Limited,Champions,0,22,10,2627.94,0.7333333333333333,Healthy,Limited,Maintained Favourable,True,164.08
+14226,Champions,0,19,3,2462.34,0.1645021645021645,Healthy,Limited,Champions,0,111,3,2462.34,0.961038961038961,Healthy,Limited,Maintained Favourable,True,0.0
+15240,Champions,0,50,7,2451.28,1.0,Needs Attention,Moderate,Champions,0,92,7,2316.06,2.1149425287356323,At Risk,Strong,Maintained Favourable,True,-135.22
+13213,Champions,0,8,7,2450.67,0.34782608695652173,Healthy,Limited,Champions,0,29,8,2679.87,1.4871794871794872,Needs Attention,Limited,Maintained Favourable,True,229.2
+17644,Champions,0,12,7,2446.67,0.21052631578947367,Healthy,Moderate,Champions,0,21,9,2542.09,0.4883720930232558,Healthy,Moderate,Maintained Favourable,True,95.42
+14934,Champions,0,91,4,2441.4,1.1446540880503144,Needs Attention,Limited,Champions,0,183,4,2441.4,2.30188679245283,At Risk,Limited,Maintained Favourable,True,0.0
+16858,Champions,0,177,4,2437.84,3.6122448979591835,Critical,Moderate,Inactive Customers,1,269,3,2050.02,6.183908045977011,Critical,Limited,Deteriorated,True,-387.82
+15288,Champions,0,9,6,2432.05,0.1651376146788991,Healthy,Moderate,Champions,0,56,7,2814.41,1.2444444444444445,Needs Attention,Strong,Maintained Favourable,True,382.36
+17287,Champions,0,14,10,2427.2,0.4117647058823529,Healthy,Moderate,Champions,0,44,9,2279.29,1.4193548387096775,Needs Attention,Moderate,Maintained Favourable,True,-147.91
+18145,Champions,0,13,6,2419.36,0.203125,Healthy,Strong,Champions,0,105,4,1783.8,1.5,Needs Attention,Moderate,Maintained Favourable,True,-635.56
+15983,Champions,0,169,4,2412.68,21.125,Critical,Moderate,Inactive Customers,1,261,4,2412.68,32.625,Critical,Moderate,Deteriorated,True,0.0
+14249,Champions,0,219,5,2397.68,3.106382978723404,Critical,Limited,Inactive Customers,1,311,1,526.25,,Insufficient Evidence,Insufficient,Deteriorated,False,-1871.43
+16393,Champions,0,24,12,2392.06,1.1428571428571428,Needs Attention,Moderate,Champions,0,43,12,2631.88,1.7916666666666667,Needs Attention,Moderate,Maintained Favourable,True,239.82
+16812,Champions,0,169,4,2392.0,56.333333333333336,Critical,Limited,Inactive Customers,1,261,4,2392.0,87.0,Critical,Limited,Deteriorated,True,0.0
+15057,Champions,0,84,3,2390.92,1.0,Needs Attention,Limited,Champions,0,176,3,2390.92,2.0952380952380953,At Risk,Limited,Maintained Favourable,True,0.0
+14112,Champions,0,12,6,2387.12,0.16666666666666666,Healthy,Moderate,Champions,0,31,5,2096.42,0.4246575342465753,Healthy,Moderate,Maintained Favourable,True,-290.7
+12957,Champions,0,13,5,2380.9,0.1566265060240964,Healthy,Moderate,Champions,0,87,4,1715.29,1.6730769230769231,Needs Attention,Moderate,Maintained Favourable,True,-665.61
+12592,Champions,0,22,4,2376.86,,Insufficient Evidence,Insufficient,Inactive Customers,1,114,1,231.8,,Insufficient Evidence,Insufficient,Deteriorated,False,-2145.06
+13659,Champions,0,14,6,2376.19,0.18421052631578946,Healthy,Moderate,Champions,0,106,3,1857.15,1.004739336492891,Needs Attention,Limited,Maintained Favourable,True,-519.04
+14878,Champions,0,10,13,2372.59,0.35714285714285715,Healthy,Moderate,Champions,0,74,11,1944.66,2.642857142857143,At Risk,Moderate,Maintained Favourable,True,-427.93
+14441,Champions,0,64,5,2368.15,0.9552238805970149,Healthy,Moderate,Inactive Customers,1,156,3,1365.02,1.5918367346938775,Needs Attention,Limited,Deteriorated,True,-1003.13
+15858,Champions,0,98,6,2365.42,1.6065573770491803,Needs Attention,Strong,Inactive Customers,1,190,3,1625.79,2.7338129496402876,At Risk,Limited,Deteriorated,True,-739.63
+14309,Champions,0,43,6,2364.16,0.7818181818181819,Healthy,Moderate,Champions,0,69,7,2074.06,1.38,Needs Attention,Moderate,Maintained Favourable,True,-290.1
+16065,Champions,0,174,8,2359.27,10.875,Critical,Strong,Champions,0,266,8,2359.27,16.625,Critical,Strong,Maintained Favourable,True,0.0
+18168,Champions,0,13,10,2358.91,0.37142857142857144,Healthy,Strong,Champions,0,77,8,1853.52,2.2,At Risk,Strong,Maintained Favourable,True,-505.39
+14161,Champions,0,24,5,2346.38,0.3609022556390977,Healthy,Moderate,Champions,0,116,4,1520.82,1.6571428571428573,Needs Attention,Moderate,Maintained Favourable,True,-825.56
+17412,Champions,0,5,8,2330.19,0.09090909090909091,Healthy,Moderate,Champions,0,97,6,1775.67,2.0638297872340425,At Risk,Moderate,Maintained Favourable,True,-554.52
+17672,Champions,0,118,4,2329.14,1.8294573643410852,Needs Attention,Limited,Champions,0,210,4,2329.14,3.255813953488372,Critical,Limited,Maintained Favourable,True,0.0
+16912,Champions,0,16,7,2324.95,0.27586206896551724,Healthy,Moderate,Champions,0,35,9,2717.67,0.4794520547945205,Healthy,Strong,Maintained Favourable,True,392.72
+16748,Champions,0,26,8,2320.78,0.7428571428571429,Healthy,Moderate,Champions,0,118,7,2145.78,3.933333333333333,Critical,Moderate,Maintained Favourable,True,-175.0
+13136,Champions,0,21,7,2310.34,0.28378378378378377,Healthy,Moderate,Champions,0,43,7,2610.11,0.6142857142857143,Healthy,Moderate,Maintained Favourable,True,299.77
+14410,Champions,0,15,8,2305.63,0.32608695652173914,Healthy,Moderate,Champions,0,42,9,2506.81,0.8571428571428571,Healthy,Moderate,Maintained Favourable,True,201.18
+17470,Champions,0,26,9,2302.91,0.9122807017543859,Healthy,Moderate,Champions,0,28,7,1746.29,0.9333333333333333,Healthy,Moderate,Maintained Favourable,True,-556.62
+16719,Champions,0,44,8,2292.97,0.9565217391304348,Healthy,Moderate,Champions,0,49,8,2397.66,1.065217391304348,Needs Attention,Strong,Maintained Favourable,True,104.69
+13501,Champions,0,97,2,2289.94,,Insufficient Evidence,Insufficient,Inactive Customers,1,189,1,1340.32,,Insufficient Evidence,Insufficient,Deteriorated,False,-949.62
+16325,Champions,0,54,6,2285.08,2.7,At Risk,Limited,Champions,0,56,6,2176.03,2.8,At Risk,Limited,Maintained Favourable,True,-109.05
+13931,Champions,0,89,6,2266.64,2.1707317073170733,At Risk,Moderate,Champions,0,181,6,2266.64,4.414634146341464,Critical,Moderate,Maintained Favourable,True,0.0
+14211,Champions,0,16,11,2257.62,0.49230769230769234,Healthy,Moderate,Champions,0,108,7,1440.07,4.0,Critical,Limited,Maintained Favourable,True,-817.55
+17519,Champions,0,15,6,2257.57,0.20270270270270271,Healthy,Moderate,Champions,0,34,6,2132.14,0.6181818181818182,Healthy,Strong,Maintained Favourable,True,-125.43
+14560,Champions,0,5,18,2253.13,0.4166666666666667,Healthy,Moderate,Champions,0,10,18,2006.83,0.4878048780487805,Healthy,Moderate,Maintained Favourable,True,-246.3
+14081,Champions,0,111,3,2251.63,2.1346153846153846,At Risk,Limited,Inactive Customers,1,203,3,2251.63,3.9038461538461537,Critical,Limited,Deteriorated,True,0.0
+18044,Champions,0,7,13,2246.36,0.35,Healthy,Limited,Champions,0,67,12,1920.48,2.4814814814814814,At Risk,Moderate,Maintained Favourable,True,-325.88
+17422,Champions,0,29,7,2243.46,0.6987951807228916,Healthy,Strong,Champions,0,43,7,2307.27,1.075,Needs Attention,Strong,Maintained Favourable,True,63.81
+13421,Champions,0,99,4,2237.34,1.2375,Needs Attention,Moderate,Inactive Customers,1,191,2,1523.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-714.34
+12849,Champions,0,77,4,2236.23,2.138888888888889,At Risk,Moderate,Champions,0,169,4,2236.23,4.694444444444445,Critical,Moderate,Maintained Favourable,True,0.0
+14217,Champions,0,16,13,2235.8,0.7441860465116279,Healthy,Moderate,Champions,0,56,13,1807.83,2.604651162790698,At Risk,Moderate,Maintained Favourable,True,-427.97
+16686,Champions,0,3,9,2225.79,0.061224489795918366,Healthy,Strong,Champions,0,4,9,2751.2400000000002,0.08163265306122448,Healthy,Strong,Maintained Favourable,True,525.45
+15791,Champions,0,13,2,2221.5099999999998,,Insufficient Evidence,Insufficient,Inactive Customers,1,105,1,1223.24,,Insufficient Evidence,Insufficient,Deteriorated,False,-998.27
+12377,Champions,0,124,3,2215.36,3.757575757575758,Critical,Limited,Inactive Customers,1,216,3,2215.36,6.545454545454546,Critical,Limited,Deteriorated,True,0.0
+13848,Champions,0,106,5,2215.0,1.5703703703703704,Needs Attention,Moderate,Inactive Customers,1,198,3,1575.0,3.63302752293578,Critical,Limited,Deteriorated,True,-640.0
+15476,Champions,0,189,4,2209.98,6.096774193548387,Critical,Limited,Inactive Customers,1,281,4,2209.98,9.064516129032258,Critical,Limited,Deteriorated,True,0.0
+15199,Champions,0,44,7,2209.95,0.88,Healthy,Strong,Champions,0,136,5,1571.8999999999999,2.1587301587301586,At Risk,Moderate,Maintained Favourable,True,-638.05
+14514,Champions,0,10,5,2208.51,0.11049723756906077,Healthy,Moderate,Champions,0,102,3,1347.31,0.8680851063829788,Healthy,Limited,Maintained Favourable,True,-861.2
+13450,Champions,0,13,7,2206.62,0.325,Healthy,Moderate,Champions,0,25,6,2034.24,0.5813953488372093,Healthy,Moderate,Maintained Favourable,True,-172.38
+16283,Champions,0,17,3,2203.3,0.10658307210031348,Healthy,Limited,Champions,0,21,4,1896.63,0.375,Healthy,Moderate,Maintained Favourable,True,-306.67
+15067,Champions,0,91,2,2201.53,,Insufficient Evidence,Insufficient,Inactive Customers,1,183,2,2201.53,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14593,Champions,0,7,6,2197.92,0.05223880597014925,Healthy,Moderate,Champions,0,99,4,1449.53,0.9705882352941176,Healthy,Limited,Maintained Favourable,True,-748.39
+13126,Champions,0,62,8,2193.74,1.4761904761904763,Needs Attention,Strong,Champions,0,154,7,1887.19,3.7560975609756095,Critical,Strong,Maintained Favourable,True,-306.55
+15953,Champions,0,20,11,2184.63,0.7272727272727273,Healthy,Moderate,Champions,0,112,9,1944.07,4.072727272727272,Critical,Moderate,Maintained Favourable,True,-240.56
+16094,Champions,0,28,6,2178.68,0.6829268292682927,Healthy,Moderate,Champions,0,120,3,1185.1499999999999,1.3714285714285714,Needs Attention,Limited,Maintained Favourable,True,-993.53
+15819,Champions,0,8,4,2176.18,0.0761904761904762,Healthy,Moderate,Champions,0,32,4,2156.6,0.4155844155844156,Healthy,Moderate,Maintained Favourable,True,-19.58
+17758,Champions,0,17,6,2172.75,0.7727272727272727,Healthy,Limited,Champions,0,53,7,2554.12,1.2619047619047619,Needs Attention,Limited,Maintained Favourable,True,381.37
+17508,Champions,0,89,4,2172.72,0.967391304347826,Healthy,Moderate,Inactive Customers,1,181,2,1148.61,,Insufficient Evidence,Insufficient,Deteriorated,False,-1024.11
+15649,Champions,0,145,4,2170.35,12.083333333333334,Critical,Moderate,Inactive Customers,1,237,4,2170.35,19.75,Critical,Moderate,Deteriorated,True,0.0
+16889,Champions,0,3,5,2169.65,0.03896103896103896,Healthy,Moderate,Champions,0,95,4,1877.11,1.5573770491803278,Needs Attention,Moderate,Maintained Favourable,True,-292.54
+13824,Champions,0,12,7,2160.54,0.24489795918367346,Healthy,Strong,Champions,0,36,7,2111.64,0.6371681415929203,Healthy,Strong,Maintained Favourable,True,-48.9
+17894,Champions,0,94,16,2159.39,13.428571428571429,Critical,Moderate,Champions,0,186,15,2027.05,26.571428571428573,Critical,Moderate,Maintained Favourable,True,-132.34
+18239,Champions,0,27,6,2150.36,0.54,Healthy,Strong,Champions,0,119,6,2150.36,2.38,At Risk,Strong,Maintained Favourable,True,0.0
+14732,Champions,0,29,7,2150.25,0.5321100917431193,Healthy,Moderate,Champions,0,44,7,2452.93,0.9166666666666666,Healthy,Strong,Maintained Favourable,True,302.68
+16817,Champions,0,27,10,2149.4,1.9285714285714286,Needs Attention,Limited,Champions,0,86,11,2379.58,5.733333333333333,Critical,Moderate,Maintained Favourable,True,230.18
+12598,Champions,0,29,4,2147.04,0.23868312757201646,Healthy,Limited,Champions,0,62,5,2445.68,0.96875,Healthy,Moderate,Maintained Favourable,True,298.64
+14758,Champions,0,14,5,2145.35,0.1917808219178082,Healthy,Moderate,Champions,0,45,5,1805.42,0.9473684210526315,Healthy,Moderate,Maintained Favourable,True,-339.93
+12726,Champions,0,23,7,2135.42,0.48936170212765956,Healthy,Moderate,Champions,0,85,7,2335.94,1.9767441860465116,Needs Attention,Strong,Maintained Favourable,True,200.52
+15365,Champions,0,124,6,2126.3,1.467455621301775,Needs Attention,Limited,Inactive Customers,1,216,3,1470.66,,Insufficient Evidence,Insufficient,Deteriorated,False,-655.64
+13464,Champions,0,203,4,2123.62,5.139240506329114,Critical,Limited,Inactive Customers,1,295,2,1708.8,,Insufficient Evidence,Insufficient,Deteriorated,False,-414.82
+15142,Champions,0,219,5,2121.18,9.125,Critical,Moderate,Inactive Customers,1,311,3,838.12,,Insufficient Evidence,Insufficient,Deteriorated,False,-1283.06
+15321,Champions,0,100,2,2114.98,,Insufficient Evidence,Insufficient,Inactive Customers,1,192,2,2114.98,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12963,Champions,0,174,5,2110.76,4.702702702702703,Critical,Moderate,Inactive Customers,1,266,3,1334.08,5.659574468085107,Critical,Limited,Deteriorated,True,-776.68
+16791,Champions,0,22,9,2108.5,0.39285714285714285,Healthy,Strong,Champions,0,23,8,1682.16,0.45098039215686275,Healthy,Strong,Maintained Favourable,True,-426.34
+17220,Champions,0,15,8,2097.65,0.28846153846153844,Healthy,Strong,Champions,0,27,11,2800.32,0.54,Healthy,Strong,Maintained Favourable,True,702.67
+15658,Champions,0,6,6,2094.32,0.09523809523809523,Healthy,Strong,Champions,0,91,6,1741.1000000000001,1.4444444444444444,Needs Attention,Moderate,Maintained Favourable,True,-353.22
+15967,Champions,0,127,7,2091.33,3.097560975609756,Critical,Strong,Champions,0,219,5,1428.25,5.341463414634147,Critical,Moderate,Maintained Favourable,True,-663.08
+12872,Champions,0,135,7,2084.04,3.8028169014084505,Critical,Strong,Champions,0,227,5,1673.33,6.485714285714286,Critical,Moderate,Maintained Favourable,True,-410.71
+14431,Champions,0,111,3,2076.95,1.4509803921568627,Needs Attention,Limited,Inactive Customers,1,203,3,2076.95,2.65359477124183,At Risk,Limited,Deteriorated,True,0.0
+13021,Champions,0,24,8,2073.4700000000003,0.75,Healthy,Moderate,Champions,0,67,8,2192.66,2.09375,At Risk,Moderate,Maintained Favourable,True,119.19
+14312,Champions,0,82,8,2072.72,3.037037037037037,Critical,Moderate,Champions,0,87,8,1547.96,3.2222222222222223,Critical,Moderate,Maintained Favourable,True,-524.76
+14515,Champions,0,27,7,2072.57,2.25,At Risk,Limited,Champions,0,92,7,2216.72,7.666666666666667,Critical,Limited,Maintained Favourable,True,144.15
+14465,Champions,0,55,6,2072.3900000000003,0.8270676691729323,Healthy,Moderate,Champions,0,147,4,1432.64,1.6153846153846154,Needs Attention,Limited,Maintained Favourable,True,-639.75
+12951,Champions,0,13,9,2068.9300000000003,0.3170731707317073,Healthy,Moderate,Champions,0,74,8,1790.53,1.9473684210526316,Needs Attention,Moderate,Maintained Favourable,True,-278.4
+14532,Champions,0,45,7,2066.56,1.0227272727272727,Needs Attention,Strong,Champions,0,137,6,1704.48,3.5128205128205128,Critical,Strong,Maintained Favourable,True,-362.08
+14451,Champions,0,3,7,2061.03,0.10526315789473684,Healthy,Limited,Champions,0,95,4,1360.21,3.2758620689655173,Critical,Limited,Maintained Favourable,True,-700.82
+14573,Champions,0,9,10,2053.8,0.375,Healthy,Limited,Champions,0,80,9,2041.82,4.444444444444445,Critical,Limited,Maintained Favourable,True,-11.98
+16775,Champions,0,14,9,2053.03,0.717948717948718,Healthy,Moderate,Champions,0,23,13,2535.78,1.1794871794871795,Needs Attention,Moderate,Maintained Favourable,True,482.75
+14546,Champions,0,10,5,2052.51,0.1360544217687075,Healthy,Moderate,Champions,0,102,4,1685.51,2.1702127659574466,At Risk,Moderate,Maintained Favourable,True,-367.0
+14673,Champions,0,176,3,2047.9,8.380952380952381,Critical,Limited,Inactive Customers,1,268,3,2047.9,12.761904761904763,Critical,Limited,Deteriorated,True,0.0
+15351,Champions,0,178,4,2044.8999999999999,9.88888888888889,Critical,Moderate,Inactive Customers,1,270,4,2044.8999999999999,15.0,Critical,Moderate,Deteriorated,True,0.0
+12585,Champions,0,43,2,2040.1,,Insufficient Evidence,Insufficient,Inactive Customers,1,135,2,2040.1,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18287,Champions,0,10,4,2039.3799999999999,0.0823045267489712,Healthy,Limited,Champions,0,102,4,2039.3799999999999,0.8395061728395061,Healthy,Limited,Maintained Favourable,True,0.0
+16871,Champions,0,19,4,2037.82,0.6333333333333333,Healthy,Limited,Champions,0,111,4,2037.82,3.7,Critical,Limited,Maintained Favourable,True,0.0
+14239,Champions,0,9,9,2026.95,0.24324324324324326,Healthy,Moderate,Champions,0,31,8,1835.15,0.8611111111111112,Healthy,Moderate,Maintained Favourable,True,-191.8
+13118,Champions,0,17,7,2017.3,0.5396825396825397,Healthy,Moderate,Champions,0,109,7,2017.3,3.4603174603174605,Critical,Moderate,Maintained Favourable,True,0.0
+15140,Champions,0,7,4,2016.8899999999999,0.19444444444444445,Healthy,Limited,Champions,0,16,6,2617.55,0.2689075630252101,Healthy,Moderate,Maintained Favourable,True,600.66
+17152,Champions,0,3,4,2016.5,0.025974025974025976,Healthy,Limited,Champions,0,95,4,2016.5,0.8225108225108225,Healthy,Limited,Maintained Favourable,True,0.0
+14344,Champions,0,15,14,2013.53,0.7894736842105263,Healthy,Moderate,Champions,0,28,13,2021.03,1.4736842105263157,Needs Attention,Limited,Maintained Favourable,True,7.5
+17591,Champions,0,12,5,2011.5700000000002,0.3037974683544304,Healthy,Moderate,Champions,0,23,6,2225.17,0.4791666666666667,Healthy,Strong,Maintained Favourable,True,213.6
+15079,Champions,0,21,8,2011.3899999999999,0.42,Healthy,Moderate,Champions,0,113,4,1037.56,1.477124183006536,Needs Attention,Limited,Maintained Favourable,True,-973.83
+16163,Champions,0,41,4,2011.3000000000002,0.3178294573643411,Healthy,Moderate,Champions,0,133,3,1689.0500000000002,1.4378378378378378,Needs Attention,Limited,Maintained Favourable,True,-322.25
+17262,Champions,0,36,6,2005.42,0.5179856115107914,Healthy,Moderate,Champions,0,128,4,1224.22,1.841726618705036,Needs Attention,Limited,Maintained Favourable,True,-781.2
+17203,Champions,0,197,4,2004.01,,Insufficient Evidence,Insufficient,Inactive Customers,1,289,4,2004.01,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17307,Champions,0,204,6,1999.63,7.555555555555555,Critical,Moderate,Inactive Customers,1,296,4,1755.5800000000002,13.454545454545455,Critical,Moderate,Deteriorated,True,-244.05
+12868,Champions,0,27,7,1999.0,0.9473684210526315,Healthy,Moderate,Champions,0,86,8,2247.06,2.606060606060606,At Risk,Moderate,Maintained Favourable,True,248.06
+16208,Champions,0,98,6,1997.97,3.5,Critical,Moderate,Inactive Customers,1,190,4,1277.29,4.222222222222222,Critical,Moderate,Deteriorated,True,-720.68
+15696,Champions,0,29,8,1989.49,0.8285714285714286,Healthy,Moderate,Champions,0,121,7,1983.04,4.172413793103448,Critical,Limited,Maintained Favourable,True,-6.45
+16609,Champions,0,6,3,1987.6200000000001,0.21818181818181817,Healthy,Limited,Champions,0,36,5,2710.04,1.309090909090909,Needs Attention,Moderate,Maintained Favourable,True,722.42
+13880,Champions,0,26,8,1972.95,0.6341463414634146,Healthy,Strong,Champions,0,46,10,2508.94,1.1219512195121952,Needs Attention,Strong,Maintained Favourable,True,535.99
+18116,Champions,0,43,12,1970.93,3.5833333333333335,Critical,Limited,Champions,0,135,12,1970.93,11.25,Critical,Limited,Maintained Favourable,True,0.0
+15716,Champions,0,10,6,1970.08,0.17857142857142858,Healthy,Strong,Champions,0,46,5,1844.9,0.6571428571428571,Healthy,Moderate,Maintained Favourable,True,-125.18
+12986,Champions,0,237,8,1969.1200000000001,9.115384615384615,Critical,Moderate,Inactive Customers,1,329,4,945.1700000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,-1023.95
+15680,Champions,0,175,3,1965.8,3.30188679245283,Critical,Limited,Inactive Customers,1,267,2,1640.94,,Insufficient Evidence,Insufficient,Deteriorated,False,-324.86
+16032,Champions,0,265,6,1965.72,15.588235294117647,Critical,Moderate,Inactive Customers,1,357,1,186.56,,Insufficient Evidence,Insufficient,Deteriorated,False,-1779.16
+18219,Champions,0,23,9,1957.49,0.46938775510204084,Healthy,Moderate,Champions,0,50,10,2097.47,1.492537313432836,Needs Attention,Moderate,Maintained Favourable,True,139.98
+14449,Champions,0,55,6,1955.31,2.156862745098039,At Risk,Limited,Champions,0,147,6,1955.31,5.764705882352941,Critical,Limited,Maintained Favourable,True,0.0
+15602,Champions,0,9,9,1948.19,0.45,Healthy,Limited,Champions,0,101,8,1849.53,5.05,Critical,Limited,Maintained Favourable,True,-98.66
+17337,Champions,0,20,3,1948.11,0.40404040404040403,Healthy,Limited,Champions,0,52,4,1981.06,0.8666666666666667,Healthy,Moderate,Maintained Favourable,True,32.95
+17372,Champions,0,52,11,1945.27,2.6,At Risk,Moderate,Champions,0,67,11,1989.6000000000001,3.7222222222222223,Critical,Moderate,Maintained Favourable,True,44.33
+12664,Champions,0,41,3,1942.66,0.2907801418439716,Healthy,Limited,Champions,0,44,3,1957.48,0.49162011173184356,Healthy,Limited,Maintained Favourable,True,14.82
+16081,Champions,0,68,3,1940.88,1.0149253731343284,Needs Attention,Limited,Champions,0,86,4,2365.12,1.162162162162162,Needs Attention,Moderate,Maintained Favourable,True,424.24
+13077,Champions,0,99,7,1929.25,2.020408163265306,At Risk,Moderate,Champions,0,191,6,1697.67,4.658536585365853,Critical,Moderate,Maintained Favourable,True,-231.58
+13542,Champions,0,185,8,1923.23,8.80952380952381,Critical,Moderate,Inactive Customers,1,277,3,857.16,7.914285714285715,Critical,Limited,Deteriorated,False,-1066.07
+16496,Champions,0,16,5,1916.29,0.14678899082568808,Healthy,Moderate,Champions,0,108,3,1463.29,0.9642857142857143,Healthy,Limited,Maintained Favourable,True,-453.0
+16692,Champions,0,65,4,1914.6999999999998,1.9696969696969697,Needs Attention,Moderate,Champions,0,157,4,1914.6999999999998,4.757575757575758,Critical,Moderate,Maintained Favourable,True,0.0
+16341,Champions,0,10,3,1914.29,0.08264462809917356,Healthy,Limited,Champions,0,102,3,1914.29,0.8429752066115702,Healthy,Limited,Maintained Favourable,True,0.0
+13571,Champions,0,1,12,1911.59,0.037037037037037035,Healthy,Limited,Champions,0,28,11,1580.32,1.1666666666666667,Needs Attention,Limited,Maintained Favourable,True,-331.27
+12352,Champions,0,71,7,1905.61,4.4375,Critical,Limited,Champions,0,163,7,1905.61,10.1875,Critical,Limited,Maintained Favourable,True,0.0
+16883,Champions,0,180,15,1902.94,30.0,Critical,Limited,Inactive Customers,1,88,2,400.51,,Insufficient Evidence,Insufficient,Deteriorated,False,-1502.43
+16584,Champions,0,63,3,1900.31,0.5142857142857142,Healthy,Limited,Inactive Customers,1,155,2,1401.17,,Insufficient Evidence,Insufficient,Deteriorated,False,-499.14
+12360,Champions,0,9,3,1894.37,0.09375,Healthy,Limited,Champions,0,13,4,2429.07,0.14772727272727273,Healthy,Moderate,Maintained Favourable,True,534.7
+16905,Champions,0,45,7,1894.25,2.0,At Risk,Limited,Champions,0,137,6,1764.5,6.523809523809524,Critical,Limited,Maintained Favourable,True,-129.75
+16206,Champions,0,17,9,1886.06,0.3541666666666667,Healthy,Moderate,Champions,0,25,8,1387.63,0.43859649122807015,Healthy,Moderate,Maintained Favourable,True,-498.43
+12393,Champions,0,54,5,1877.95,1.125,Needs Attention,Moderate,Champions,0,146,5,1877.95,3.0416666666666665,Critical,Moderate,Maintained Favourable,True,0.0
+13037,Champions,0,28,6,1877.3400000000001,0.49122807017543857,Healthy,Moderate,Champions,0,39,5,1352.78,0.5416666666666666,Healthy,Moderate,Maintained Favourable,True,-524.56
+16676,Champions,0,22,5,1868.28,0.5176470588235295,Healthy,Moderate,Champions,0,114,5,1868.28,2.6823529411764704,At Risk,Moderate,Maintained Favourable,True,0.0
+12909,Champions,0,10,4,1866.28,0.08968609865470852,Healthy,Limited,Champions,0,102,4,1866.28,0.9147982062780269,Healthy,Limited,Maintained Favourable,True,0.0
+16771,Champions,0,84,5,1866.0,1.3770491803278688,Needs Attention,Moderate,Champions,0,176,4,1759.91,5.0285714285714285,Critical,Moderate,Maintained Favourable,True,-106.09
+15421,Champions,0,24,5,1860.39,0.25806451612903225,Healthy,Moderate,Champions,0,116,4,1530.3700000000001,1.3647058823529412,Needs Attention,Limited,Maintained Favourable,True,-330.02
+14540,Champions,0,118,5,1851.07,2.36,At Risk,Moderate,Inactive Customers,1,210,3,1062.93,3.4710743801652892,Critical,Limited,Deteriorated,True,-788.14
+13481,Champions,0,1,5,1849.23,0.00847457627118644,Healthy,Moderate,Champions,0,9,5,1812.28,0.10714285714285714,Healthy,Moderate,Maintained Favourable,True,-36.95
+16125,Champions,0,176,6,1842.55,5.5,Critical,Moderate,Inactive Customers,1,268,3,1246.55,6.871794871794871,Critical,Limited,Deteriorated,True,-596.0
+18069,Champions,0,44,4,1831.82,0.6376811594202898,Healthy,Moderate,Champions,0,81,5,2136.13,1.296,Needs Attention,Moderate,Maintained Favourable,True,304.31
+15062,Champions,0,26,6,1826.07,0.3880597014925373,Healthy,Strong,Champions,0,118,4,1349.3700000000001,1.7611940298507462,Needs Attention,Moderate,Maintained Favourable,True,-476.7
+14524,Champions,0,45,8,1819.76,0.9574468085106383,Healthy,Moderate,Champions,0,79,9,2094.9,1.6122448979591837,Needs Attention,Moderate,Maintained Favourable,True,275.14
+16837,Champions,0,6,8,1814.74,0.75,Healthy,Strong,Champions,0,58,9,1911.74,5.523809523809524,Critical,Moderate,Maintained Favourable,True,97.0
+17884,Champions,0,120,11,1814.59,6.0,Critical,Moderate,Champions,0,212,7,1235.65,12.114285714285714,Critical,Moderate,Maintained Favourable,True,-578.94
+16134,Champions,0,168,4,1810.78,2.625,At Risk,Moderate,Inactive Customers,1,260,3,904.11,5.3061224489795915,Critical,Limited,Deteriorated,True,-906.67
+13268,Champions,0,7,5,1810.34,0.4117647058823529,Healthy,Moderate,Champions,0,70,6,2117.81,3.3333333333333335,Critical,Strong,Maintained Favourable,True,307.47
+14229,Champions,0,100,6,1808.97,2.5974025974025974,At Risk,Moderate,Champions,0,192,5,1419.33,4.571428571428571,Critical,Moderate,Maintained Favourable,True,-389.64
+13032,Champions,0,201,7,1805.78,7.444444444444445,Critical,Moderate,Champions,0,293,7,1805.78,10.851851851851851,Critical,Moderate,Maintained Favourable,True,0.0
+14854,Champions,0,36,5,1805.45,0.5294117647058824,Healthy,Moderate,Champions,0,34,7,2589.28,1.2142857142857142,Needs Attention,Moderate,Maintained Favourable,True,783.83
+16770,Champions,0,45,8,1802.01,1.6071428571428572,Needs Attention,Moderate,Champions,0,137,7,1633.2,4.6440677966101696,Critical,Moderate,Maintained Favourable,True,-168.81
+15410,Champions,0,12,4,1800.89,0.48,Healthy,Moderate,Champions,0,30,6,2702.67,0.967741935483871,Healthy,Moderate,Maintained Favourable,True,901.78
+14903,Champions,0,9,3,1796.93,0.23076923076923078,Healthy,Limited,Champions,0,25,4,2398.62,0.5434782608695652,Healthy,Moderate,Maintained Favourable,True,601.69
+16229,Champions,0,21,4,1795.1,0.15,Healthy,Moderate,Inactive Customers,1,113,2,1127.1,,Insufficient Evidence,Insufficient,Deteriorated,False,-668.0
+17388,Champions,0,20,6,1794.6000000000001,0.26666666666666666,Healthy,Moderate,Champions,0,32,5,1427.5500000000002,0.41025641025641024,Healthy,Moderate,Maintained Favourable,True,-367.05
+16105,Champions,0,57,4,1790.64,1.0754716981132075,Needs Attention,Moderate,Inactive Customers,1,149,2,944.15,,Insufficient Evidence,Insufficient,Deteriorated,False,-846.49
+16823,Champions,0,36,5,1787.71,1.180327868852459,Needs Attention,Limited,Champions,0,128,5,1787.71,4.19672131147541,Critical,Limited,Maintained Favourable,True,0.0
+14655,Champions,0,31,3,1784.3,0.20666666666666667,Healthy,Limited,Inactive Customers,1,123,2,1223.1,,Insufficient Evidence,Insufficient,Deteriorated,False,-561.2
+14748,Champions,0,21,6,1780.58,0.2978723404255319,Healthy,Moderate,Champions,0,24,6,2126.97,0.3037974683544304,Healthy,Moderate,Maintained Favourable,True,346.39
+16016,Champions,0,5,7,1771.98,0.3333333333333333,Healthy,Limited,Champions,0,97,7,1771.98,6.466666666666667,Critical,Limited,Maintained Favourable,True,0.0
+14235,Champions,0,35,4,1770.02,0.25735294117647056,Healthy,Limited,Champions,0,58,4,2802.86,1.1262135922330097,Needs Attention,Limited,Maintained Favourable,True,1032.84
+17702,Champions,0,15,3,1759.47,0.15463917525773196,Healthy,Limited,Champions,0,9,5,2658.44,0.1836734693877551,Healthy,Moderate,Maintained Favourable,True,898.97
+16043,Champions,0,20,7,1759.0900000000001,0.41237113402061853,Healthy,Moderate,Champions,0,112,6,1234.64,3.2,Critical,Moderate,Maintained Favourable,True,-524.45
+17090,Champions,0,36,9,1754.58,0.8,Healthy,Moderate,Champions,0,128,6,1142.82,2.8444444444444446,At Risk,Moderate,Maintained Favourable,True,-611.76
+15777,Champions,0,50,6,1753.31,1.2658227848101267,Needs Attention,Moderate,Champions,0,142,6,1753.31,3.5949367088607596,Critical,Moderate,Maintained Favourable,True,0.0
+13725,Champions,0,34,6,1751.6,2.6153846153846154,At Risk,Moderate,Champions,0,70,7,1865.7,3.7837837837837838,Critical,Moderate,Maintained Favourable,True,114.1
+12383,Champions,0,47,4,1751.11,1.46875,Needs Attention,Moderate,Champions,0,85,5,1850.56,1.9767441860465116,Needs Attention,Moderate,Maintained Favourable,True,99.45
+14341,Champions,0,24,9,1746.58,0.24742268041237114,Healthy,Moderate,Champions,0,31,10,1834.89,0.36904761904761907,Healthy,Moderate,Maintained Favourable,True,88.31
+17147,Champions,0,15,4,1741.81,0.14285714285714285,Healthy,Moderate,Champions,0,107,3,1437.56,0.8699186991869918,Healthy,Limited,Maintained Favourable,True,-304.25
+18173,Champions,0,8,3,1728.8400000000001,0.21333333333333335,Healthy,Limited,Champions,0,100,3,1728.8400000000001,2.6666666666666665,At Risk,Limited,Maintained Favourable,True,0.0
+13748,Champions,0,41,6,1727.85,2.5625,At Risk,Limited,Champions,0,133,6,1727.85,8.3125,Critical,Limited,Maintained Favourable,True,0.0
+16214,Champions,0,61,3,1725.17,0.6666666666666666,Healthy,Limited,Champions,0,71,4,2038.25,0.8658536585365854,Healthy,Moderate,Maintained Favourable,True,313.08
+16007,Champions,0,24,4,1723.22,0.24742268041237114,Healthy,Moderate,Champions,0,81,4,1730.09,1.2857142857142858,Needs Attention,Moderate,Maintained Favourable,True,6.87
+17211,Champions,0,42,6,1720.3700000000001,1.3548387096774193,Needs Attention,Moderate,Champions,0,81,7,1931.32,2.025,At Risk,Moderate,Maintained Favourable,True,210.95
+13652,Champions,0,65,3,1720.05,0.7558139534883721,Healthy,Limited,Champions,0,157,3,1720.05,1.8255813953488371,Needs Attention,Limited,Maintained Favourable,True,0.0
+15392,Champions,0,169,4,1715.07,7.681818181818182,Critical,Moderate,Inactive Customers,1,261,4,1715.07,11.863636363636363,Critical,Moderate,Deteriorated,True,0.0
+17288,Champions,0,16,9,1714.5,0.5,Healthy,Strong,Champions,0,108,9,1714.5,3.375,Critical,Strong,Maintained Favourable,True,0.0
+17790,Champions,0,7,15,1712.1200000000001,0.2978723404255319,Healthy,Moderate,Champions,0,21,14,1608.53,1.2352941176470589,Needs Attention,Moderate,Maintained Favourable,True,-103.59
+13485,Champions,0,42,7,1710.17,0.6885245901639344,Healthy,Moderate,Champions,0,134,6,1461.99,4.962962962962963,Critical,Limited,Maintained Favourable,True,-248.18
+12348,Champions,0,57,4,1709.4,0.8142857142857143,Healthy,Moderate,Champions,0,149,4,1709.4,2.1285714285714286,At Risk,Moderate,Maintained Favourable,True,0.0
+15081,Champions,0,17,9,1708.97,0.576271186440678,Healthy,Limited,Champions,0,109,6,893.57,3.7586206896551726,Critical,Limited,Maintained Favourable,True,-815.4
+14492,Champions,0,239,6,1707.8,15.933333333333334,Critical,Limited,Inactive Customers,1,331,2,698.29,,Insufficient Evidence,Insufficient,Deteriorated,False,-1009.51
+12937,Champions,0,6,5,1707.0,0.08823529411764706,Healthy,Moderate,Inactive Customers,1,98,3,791.08,0.7368421052631579,Healthy,Limited,Deteriorated,True,-915.92
+14648,Champions,0,225,6,1700.4,10.714285714285714,Critical,Moderate,Inactive Customers,1,317,3,660.48,24.384615384615383,Critical,Limited,Deteriorated,True,-1039.92
+12457,Champions,0,42,4,1699.93,8.4,Critical,Limited,Champions,0,134,4,1699.93,26.8,Critical,Limited,Maintained Favourable,True,0.0
+13719,Champions,0,14,7,1698.78,0.4745762711864407,Healthy,Moderate,Inactive Customers,1,106,3,822.47,1.127659574468085,Needs Attention,Limited,Deteriorated,True,-876.31
+12520,Champions,0,13,3,1697.56,0.37681159420289856,Healthy,Limited,Champions,0,43,4,2045.85,0.7818181818181819,Healthy,Moderate,Maintained Favourable,True,348.29
+17235,Champions,0,181,7,1696.72,12.066666666666666,Critical,Limited,Inactive Customers,1,273,3,1113.0,18.82758620689655,Critical,Limited,Deteriorated,True,-583.72
+17913,Champions,0,164,7,1695.27,5.290322580645161,Critical,Strong,Inactive Customers,1,256,4,850.73,10.24,Critical,Moderate,Deteriorated,True,-844.54
+16010,Champions,0,54,11,1694.86,7.714285714285714,Critical,Limited,Champions,0,146,11,1694.86,20.857142857142858,Critical,Limited,Maintained Favourable,True,0.0
+14245,Champions,0,28,2,1693.45,,Insufficient Evidence,Insufficient,Inactive Customers,1,120,2,1693.45,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16841,Champions,0,22,5,1692.53,0.3464566929133858,Healthy,Moderate,Champions,0,38,6,1905.16,1.1515151515151516,Needs Attention,Moderate,Maintained Favourable,True,212.63
+15638,Champions,0,187,4,1689.8,6.448275862068965,Critical,Limited,Inactive Customers,1,279,4,1689.8,9.620689655172415,Critical,Limited,Deteriorated,True,0.0
+16086,Champions,0,9,6,1688.49,0.11392405063291139,Healthy,Moderate,Champions,0,101,5,1379.8,1.6290322580645162,Needs Attention,Moderate,Maintained Favourable,True,-308.69
+16359,Champions,0,23,10,1678.81,0.7931034482758621,Healthy,Moderate,Champions,0,77,7,1462.23,2.566666666666667,At Risk,Strong,Maintained Favourable,True,-216.58
+13059,Champions,0,58,8,1677.08,2.761904761904762,At Risk,Limited,Inactive Customers,1,150,3,384.8,1.7543859649122806,Needs Attention,Limited,Deteriorated,False,-1292.28
+13736,Champions,0,69,5,1669.3600000000001,0.8117647058823529,Healthy,Moderate,Inactive Customers,1,161,4,1022.54,1.6180904522613064,Needs Attention,Limited,Deteriorated,True,-646.82
+17530,Champions,0,15,6,1665.9,0.35714285714285715,Healthy,Moderate,Champions,0,107,6,1665.9,2.5476190476190474,At Risk,Moderate,Maintained Favourable,True,0.0
+17719,Champions,0,8,4,1665.61,0.5714285714285714,Healthy,Moderate,Champions,0,7,12,4477.4,0.6363636363636364,Healthy,Moderate,Maintained Favourable,True,2811.79
+13611,Champions,0,168,5,1664.81,4.421052631578948,Critical,Moderate,Champions,0,71,4,1302.29,4.733333333333333,Critical,Limited,Maintained Favourable,True,-362.52
+16833,Champions,0,68,4,1660.92,0.7555555555555555,Healthy,Limited,Champions,0,160,4,1660.92,1.7777777777777777,Needs Attention,Limited,Maintained Favourable,True,0.0
+13988,Champions,0,9,3,1655.72,0.09836065573770492,Healthy,Limited,Champions,0,63,4,2223.14,1.1666666666666667,Needs Attention,Moderate,Maintained Favourable,True,567.42
+15845,Champions,0,19,4,1655.71,0.24675324675324675,Healthy,Moderate,Champions,0,45,5,2526.76,1.0588235294117647,Needs Attention,Moderate,Maintained Favourable,True,871.05
+16625,Champions,0,83,5,1654.03,1.7849462365591398,Needs Attention,Moderate,Inactive Customers,1,175,3,1073.53,1.9662921348314606,Needs Attention,Limited,Deteriorated,True,-580.5
+16470,Champions,0,1,7,1653.78,0.017857142857142856,Healthy,Moderate,Champions,0,16,5,1333.71,0.24060150375939848,Healthy,Moderate,Maintained Favourable,True,-320.07
+13649,Champions,0,65,6,1651.48,1.8055555555555556,Needs Attention,Moderate,Inactive Customers,1,157,3,922.97,2.226950354609929,At Risk,Limited,Deteriorated,True,-728.51
+14631,Champions,0,44,5,1648.79,0.6518518518518519,Healthy,Moderate,Champions,0,136,4,1330.8400000000001,2.1587301587301586,At Risk,Moderate,Maintained Favourable,True,-317.95
+15906,Champions,0,28,6,1645.66,0.7,Healthy,Moderate,Champions,0,45,7,1760.21,1.0227272727272727,Needs Attention,Moderate,Maintained Favourable,True,114.55
+15518,Champions,0,24,6,1644.54,0.32,Healthy,Moderate,Champions,0,25,8,1995.05,0.6944444444444444,Healthy,Moderate,Maintained Favourable,True,350.51
+16221,Champions,0,84,8,1641.17,4.0,Critical,Moderate,Champions,0,176,6,1195.72,7.333333333333333,Critical,Moderate,Maintained Favourable,True,-445.45
+13506,Champions,0,125,5,1639.2,3.5211267605633805,Critical,Moderate,Champions,0,217,5,1639.2,6.112676056338028,Critical,Moderate,Maintained Favourable,True,0.0
+17002,Champions,0,24,3,1637.3799999999999,0.21052631578947367,Healthy,Limited,Champions,0,116,3,1637.3799999999999,1.0175438596491229,Needs Attention,Limited,Maintained Favourable,True,0.0
+13012,Champions,0,22,5,1636.49,0.27672955974842767,Healthy,Moderate,Champions,0,49,5,1535.79,0.7,Healthy,Moderate,Maintained Favourable,True,-100.7
+14496,Champions,0,120,5,1636.49,8.275862068965518,Critical,Limited,Champions,0,212,5,1636.49,14.620689655172415,Critical,Limited,Maintained Favourable,True,0.0
+12562,Champions,0,7,3,1630.14,0.05907172995780591,Healthy,Limited,Champions,0,27,5,2790.41,0.54,Healthy,Moderate,Maintained Favourable,True,1160.27
+13554,Champions,0,189,7,1629.35,15.75,Critical,Strong,Champions,0,281,7,1629.35,23.416666666666668,Critical,Strong,Maintained Favourable,True,0.0
+15027,Champions,0,28,4,1627.4099999999999,1.4736842105263157,Needs Attention,Limited,Champions,0,69,5,1940.26,1.9714285714285715,Needs Attention,Limited,Maintained Favourable,True,312.85
+13742,Champions,0,22,5,1626.33,0.9565217391304348,Healthy,Moderate,Champions,0,63,10,2632.57,3.3157894736842106,Critical,Moderate,Maintained Favourable,True,1006.24
+18257,Champions,0,15,5,1618.97,0.21739130434782608,Healthy,Moderate,Champions,0,15,6,2085.59,0.2777777777777778,Healthy,Moderate,Maintained Favourable,True,466.62
+17671,Champions,0,20,3,1617.36,0.24390243902439024,Healthy,Limited,Champions,0,58,4,1929.18,1.0740740740740742,Needs Attention,Limited,Maintained Favourable,True,311.82
+17744,Champions,0,59,5,1615.7,2.36,At Risk,Moderate,Champions,0,151,5,1615.7,6.04,Critical,Moderate,Maintained Favourable,True,0.0
+15810,Champions,0,41,4,1611.98,0.5256410256410257,Healthy,Moderate,Champions,0,71,5,2119.05,1.0,Needs Attention,Moderate,Maintained Favourable,True,507.07
+12877,Champions,0,9,13,1606.47,0.2903225806451613,Healthy,Strong,Champions,0,25,12,1577.27,0.8620689655172413,Healthy,Moderate,Maintained Favourable,True,-29.2
+14205,Champions,0,73,6,1606.2,1.2695652173913043,Needs Attention,Moderate,Champions,0,165,4,1140.3,1.7277486910994764,Needs Attention,Limited,Maintained Favourable,True,-465.9
+16725,Champions,0,111,13,1605.68,9.25,Critical,Moderate,Champions,0,203,12,1341.52,16.916666666666668,Critical,Strong,Maintained Favourable,True,-264.16
+14700,Champions,0,47,3,1602.51,0.3805668016194332,Healthy,Limited,Champions,0,90,3,2080.69,0.7964601769911505,Healthy,Limited,Maintained Favourable,True,478.18
+13239,Champions,0,70,5,1594.69,2.3333333333333335,At Risk,Limited,Inactive Customers,1,162,2,665.76,,Insufficient Evidence,Insufficient,Deteriorated,False,-928.93
+13196,Champions,0,71,3,1583.22,0.6311111111111111,Healthy,Limited,Inactive Customers,1,163,2,1159.31,,Insufficient Evidence,Insufficient,Deteriorated,False,-423.91
+15660,Champions,0,13,7,1583.03,0.16455696202531644,Healthy,Strong,Champions,0,36,8,1528.97,0.5217391304347826,Healthy,Strong,Maintained Favourable,True,-54.06
+15789,Champions,0,167,5,1578.26,2.737704918032787,At Risk,Moderate,Inactive Customers,1,259,2,655.5699999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,-922.69
+17368,Champions,0,68,8,1576.62,2.193548387096774,At Risk,Limited,Champions,0,74,8,1874.05,3.2888888888888888,Critical,Limited,Maintained Favourable,True,297.43
+15944,Champions,0,85,3,1575.84,0.8133971291866029,Healthy,Limited,Inactive Customers,1,177,2,959.8399999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,-616.0
+15065,Champions,0,36,3,1575.13,0.39344262295081966,Healthy,Limited,Champions,0,65,4,3027.48,1.015625,Needs Attention,Moderate,Maintained Favourable,True,1452.35
+16554,Champions,0,31,5,1574.94,0.3924050632911392,Healthy,Moderate,Champions,0,123,4,1265.09,2.2363636363636363,At Risk,Moderate,Maintained Favourable,True,-309.85
+15974,Champions,0,20,3,1573.49,0.5194805194805194,Healthy,Limited,Champions,0,34,5,2547.13,0.8717948717948718,Healthy,Moderate,Maintained Favourable,True,973.64
+16347,Champions,0,197,4,1568.36,6.793103448275862,Critical,Limited,Inactive Customers,1,289,3,1376.91,12.297872340425531,Critical,Limited,Deteriorated,True,-191.45
+13662,Champions,0,21,8,1568.32,0.28378378378378377,Healthy,Moderate,Champions,0,113,6,1139.64,2.1320754716981134,At Risk,Moderate,Maintained Favourable,True,-428.68
+12670,Champions,0,8,3,1565.03,0.08602150537634409,Healthy,Limited,Champions,0,100,3,1565.03,1.075268817204301,Needs Attention,Limited,Maintained Favourable,True,0.0
+18179,Champions,0,61,5,1553.16,1.4878048780487805,Needs Attention,Limited,Champions,0,153,4,1103.16,15.3,Critical,Limited,Maintained Favourable,True,-450.0
+14649,Champions,0,21,4,1552.68,0.18502202643171806,Healthy,Limited,Champions,0,113,4,1552.68,0.9955947136563876,Healthy,Limited,Maintained Favourable,True,0.0
+14988,Champions,0,20,5,1547.23,0.8163265306122449,Healthy,Limited,Champions,0,112,5,1547.23,4.571428571428571,Critical,Limited,Maintained Favourable,True,0.0
+15381,Champions,0,22,4,1541.0700000000002,0.1864406779661017,Healthy,Moderate,Inactive Customers,1,114,3,790.71,1.0857142857142856,Needs Attention,Limited,Deteriorated,True,-750.36
+12976,Champions,0,20,4,1537.36,0.15037593984962405,Healthy,Limited,Inactive Customers,1,112,2,1144.26,,Insufficient Evidence,Insufficient,Deteriorated,False,-393.1
+12873,Champions,0,91,2,1534.9,,Insufficient Evidence,Insufficient,Inactive Customers,1,183,2,1534.9,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17515,Champions,0,15,8,1534.86,0.3191489361702128,Healthy,Strong,Champions,0,107,5,1027.47,1.9107142857142858,Needs Attention,Moderate,Maintained Favourable,True,-507.39
+13577,Champions,0,50,4,1533.95,0.4672897196261682,Healthy,Moderate,Champions,0,49,4,1684.31,0.5268817204301075,Healthy,Moderate,Maintained Favourable,True,150.36
+12835,Champions,0,236,13,1530.81,21.454545454545453,Critical,Moderate,Inactive Customers,1,328,3,328.81,26.24,Critical,Limited,Deteriorated,True,-1202.0
+15841,Champions,0,27,5,1527.86,0.4,Healthy,Moderate,Champions,0,119,4,1212.05,1.9193548387096775,Needs Attention,Moderate,Maintained Favourable,True,-315.81
+15916,Champions,0,55,5,1526.98,1.5277777777777777,Needs Attention,Moderate,Champions,0,92,6,1640.33,2.021978021978022,At Risk,Moderate,Maintained Favourable,True,113.35
+17648,Champions,0,1,4,1526.26,0.010362694300518135,Healthy,Limited,Champions,0,93,4,1526.26,0.9637305699481865,Healthy,Limited,Maintained Favourable,True,0.0
+13357,Champions,0,66,2,1520.87,,Insufficient Evidence,Insufficient,Inactive Customers,1,158,1,609.4,,Insufficient Evidence,Insufficient,Deteriorated,False,-911.47
+14256,Champions,0,69,4,1520.49,0.5974025974025974,Healthy,Limited,Inactive Customers,1,161,2,969.0600000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,-551.43
+14130,Champions,0,128,3,1518.9,2.6122448979591835,At Risk,Limited,Inactive Customers,1,220,3,1518.9,4.489795918367347,Critical,Limited,Deteriorated,True,0.0
+16350,Champions,0,142,6,1514.1200000000001,6.604651162790698,Critical,Moderate,Champions,0,234,6,1514.1200000000001,10.883720930232558,Critical,Moderate,Maintained Favourable,True,0.0
+17324,Champions,0,140,5,1504.53,3.5,Critical,Moderate,Inactive Customers,1,232,4,1268.4299999999998,6.628571428571429,Critical,Moderate,Deteriorated,True,-236.1
+15734,Champions,0,9,3,1502.5,0.05187319884726225,Healthy,Limited,Champions,0,15,3,1952.65,0.09316770186335403,Healthy,Limited,Maintained Favourable,True,450.15
+17311,Champions,0,125,3,1495.68,2.380952380952381,At Risk,Limited,Inactive Customers,1,217,3,1495.68,4.133333333333334,Critical,Limited,Deteriorated,True,0.0
+13168,Champions,0,8,4,1494.2,0.08602150537634409,Healthy,Moderate,Champions,0,100,3,953.0600000000001,1.680672268907563,Needs Attention,Limited,Maintained Favourable,True,-541.14
+15452,Champions,0,73,4,1493.63,0.8902439024390244,Healthy,Moderate,Inactive Customers,1,165,2,417.78000000000003,,Insufficient Evidence,Insufficient,Deteriorated,False,-1075.85
+15021,Champions,0,27,6,1491.67,0.627906976744186,Healthy,Moderate,Champions,0,57,7,1672.07,1.8387096774193548,Needs Attention,Moderate,Maintained Favourable,True,180.4
+15227,Champions,0,24,5,1487.05,0.35294117647058826,Healthy,Moderate,Champions,0,116,5,1487.05,1.7058823529411764,Needs Attention,Moderate,Maintained Favourable,True,0.0
+16726,Champions,0,5,6,1482.3,0.10526315789473684,Healthy,Moderate,Champions,0,97,6,1482.3,2.042105263157895,At Risk,Moderate,Maintained Favourable,True,0.0
+17228,Champions,0,16,6,1479.56,0.25396825396825395,Healthy,Moderate,Champions,0,108,5,1253.54,1.5539568345323742,Needs Attention,Moderate,Maintained Favourable,True,-226.02
+17552,Champions,0,181,6,1478.53,2.742424242424242,At Risk,Moderate,Inactive Customers,1,273,3,993.09,,Insufficient Evidence,Insufficient,Deteriorated,False,-485.44
+12693,Champions,0,20,6,1477.88,0.35714285714285715,Healthy,Strong,Champions,0,28,6,1123.67,0.5,Healthy,Strong,Maintained Favourable,True,-354.21
+16365,Champions,0,62,6,1477.6,1.0508474576271187,Needs Attention,Moderate,Champions,0,24,8,1343.42,1.0666666666666667,Needs Attention,Limited,Maintained Favourable,True,-134.18
+15976,Champions,0,29,5,1476.76,0.5132743362831859,Healthy,Moderate,Champions,0,66,3,802.78,0.5387755102040817,Healthy,Limited,Maintained Favourable,True,-673.98
+16407,Champions,0,3,9,1471.76,0.08571428571428572,Healthy,Moderate,Champions,0,11,12,2164.34,0.3142857142857143,Healthy,Moderate,Maintained Favourable,True,692.58
+16275,Champions,0,5,2,1455.27,,Insufficient Evidence,Insufficient,Inactive Customers,1,97,1,559.87,,Insufficient Evidence,Insufficient,Deteriorated,False,-895.4
+16801,Champions,0,1,3,1453.38,0.024691358024691357,Healthy,Limited,Champions,0,64,4,1594.23,2.206896551724138,At Risk,Moderate,Maintained Favourable,True,140.85
+15197,Champions,0,61,4,1453.19,1.3863636363636365,Needs Attention,Moderate,Champions,0,153,4,1453.19,3.477272727272727,Critical,Moderate,Maintained Favourable,True,0.0
+13055,Champions,0,22,2,1451.56,,Insufficient Evidence,Insufficient,Inactive Customers,1,114,2,1451.56,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18136,Champions,0,20,4,1447.88,0.2222222222222222,Healthy,Moderate,Champions,0,112,4,1447.88,1.2444444444444445,Needs Attention,Moderate,Maintained Favourable,True,0.0
+13094,Champions,0,14,8,1446.24,0.6666666666666666,Healthy,Moderate,Champions,0,30,11,2051.52,1.25,Needs Attention,Moderate,Maintained Favourable,True,605.28
+14236,Champions,0,181,4,1443.08,4.641025641025641,Critical,Moderate,Inactive Customers,1,273,2,918.4,,Insufficient Evidence,Insufficient,Deteriorated,False,-524.68
+16618,Champions,0,19,4,1441.29,0.3392857142857143,Healthy,Limited,Champions,0,111,4,1441.29,1.9821428571428572,Needs Attention,Limited,Maintained Favourable,True,0.0
+12724,Champions,0,141,4,1441.01,2.764705882352941,At Risk,Moderate,Inactive Customers,1,74,3,592.91,0.7047619047619048,Healthy,Limited,Deteriorated,False,-848.1
+12701,Champions,0,51,4,1438.46,2.125,At Risk,Limited,Inactive Customers,1,143,1,337.08,,Insufficient Evidence,Insufficient,Deteriorated,False,-1101.38
+15965,Champions,0,176,6,1434.95,4.821917808219178,Critical,Moderate,Inactive Customers,1,268,4,1203.42,19.142857142857142,Critical,Moderate,Deteriorated,True,-231.53
+14555,Champions,0,111,3,1427.79,0.9866666666666667,Healthy,Limited,Inactive Customers,1,203,2,900.19,,Insufficient Evidence,Insufficient,Deteriorated,False,-527.6
+15910,Champions,0,16,8,1424.24,0.38095238095238093,Healthy,Strong,Champions,0,108,5,971.41,2.6666666666666665,At Risk,Moderate,Maintained Favourable,True,-452.83
+16980,Champions,0,64,3,1422.8300000000002,0.7398843930635838,Healthy,Limited,Inactive Customers,1,156,3,1422.8300000000002,1.8034682080924855,Needs Attention,Limited,Deteriorated,True,0.0
+12399,Champions,0,22,4,1416.6200000000001,0.1774193548387097,Healthy,Moderate,Champions,0,20,5,1422.8500000000001,0.35714285714285715,Healthy,Moderate,Maintained Favourable,True,6.23
+14129,Champions,0,69,4,1416.46,1.2321428571428572,Needs Attention,Moderate,Inactive Customers,1,161,3,1125.76,1.6512820512820512,Needs Attention,Limited,Deteriorated,True,-290.7
+15241,Champions,0,1,4,1410.86,0.011627906976744186,Healthy,Moderate,Champions,0,28,7,1790.32,1.0,Needs Attention,Limited,Maintained Favourable,True,379.46
+17714,Champions,0,129,5,1410.18,3.44,Critical,Moderate,Inactive Customers,1,221,2,586.11,,Insufficient Evidence,Insufficient,Deteriorated,False,-824.07
+17272,Champions,0,8,2,1409.44,,Insufficient Evidence,Insufficient,Inactive Customers,1,100,2,1409.44,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12623,Champions,0,85,4,1409.25,1.0759493670886076,Needs Attention,Moderate,Inactive Customers,1,177,2,667.25,,Insufficient Evidence,Insufficient,Deteriorated,False,-742.0
+14541,Champions,0,23,8,1408.9,0.6216216216216216,Healthy,Moderate,Champions,0,69,8,1405.6000000000001,1.864864864864865,Needs Attention,Moderate,Maintained Favourable,True,-3.3
+16520,Champions,0,48,3,1405.49,0.518918918918919,Healthy,Limited,Champions,0,87,4,1829.14,1.4745762711864407,Needs Attention,Moderate,Maintained Favourable,True,423.65
+15687,Champions,0,77,4,1402.45,3.6666666666666665,Critical,Moderate,Champions,0,87,5,1679.45,4.046511627906977,Critical,Moderate,Maintained Favourable,True,277.0
+14195,Champions,0,10,3,1400.2,0.08403361344537816,Healthy,Limited,Champions,0,102,3,1400.2,0.8571428571428571,Healthy,Limited,Maintained Favourable,True,0.0
+16926,Champions,0,180,5,1399.8600000000001,6.206896551724138,Critical,Moderate,Inactive Customers,1,272,2,666.65,,Insufficient Evidence,Insufficient,Deteriorated,False,-733.21
+16650,Champions,0,229,6,1397.69,9.541666666666666,Critical,Moderate,Inactive Customers,1,321,2,365.51,,Insufficient Evidence,Insufficient,Deteriorated,False,-1032.18
+15815,Champions,0,21,3,1394.08,0.8936170212765957,Healthy,Limited,Champions,0,41,4,1874.7,1.2424242424242424,Needs Attention,Moderate,Maintained Favourable,True,480.62
+13208,Champions,0,15,5,1391.49,0.19607843137254902,Healthy,Moderate,Champions,0,56,5,1232.18,0.9333333333333333,Healthy,Moderate,Maintained Favourable,True,-159.31
+14152,Champions,0,43,5,1389.25,0.7543859649122807,Healthy,Moderate,Champions,0,135,4,1058.15,1.2857142857142858,Needs Attention,Limited,Maintained Favourable,True,-331.1
+17961,Champions,0,5,42,1389.22,0.5555555555555556,Healthy,Moderate,Champions,0,24,40,1422.36,3.0,Critical,Moderate,Maintained Favourable,True,33.14
+13044,Champions,0,100,3,1388.05,0.8928571428571429,Healthy,Limited,Inactive Customers,1,192,1,560.47,,Insufficient Evidence,Insufficient,Deteriorated,False,-827.58
+18085,Champions,0,139,3,1387.0,4.412698412698413,Critical,Limited,Inactive Customers,1,231,3,1387.0,7.333333333333333,Critical,Limited,Deteriorated,True,0.0
+13572,Champions,0,14,1,1384.25,,Insufficient Evidence,Insufficient,Inactive Customers,1,106,1,1384.25,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16202,Champions,0,169,5,1379.94,2.9649122807017543,At Risk,Moderate,Inactive Customers,1,261,3,1074.64,6.868421052631579,Critical,Limited,Deteriorated,True,-305.3
+14467,Champions,0,121,6,1376.04,2.1228070175438596,At Risk,Moderate,Inactive Customers,1,213,4,927.45,3.736842105263158,Critical,Moderate,Deteriorated,True,-448.59
+13772,Champions,0,48,4,1373.73,0.3516483516483517,Healthy,Limited,Inactive Customers,1,140,3,1109.47,,Insufficient Evidence,Insufficient,Deteriorated,False,-264.26
+12982,Champions,0,51,5,1372.59,0.8292682926829268,Healthy,Moderate,Inactive Customers,1,143,3,968.55,1.6436781609195403,Needs Attention,Limited,Deteriorated,True,-404.04
+14665,Champions,0,105,4,1366.01,1.6030534351145038,Needs Attention,Limited,Inactive Customers,1,197,4,1366.01,3.0076335877862594,Critical,Limited,Deteriorated,True,0.0
+15426,Champions,0,66,5,1365.71,0.9041095890410958,Healthy,Moderate,Champions,0,158,4,1207.26,1.7081081081081082,Needs Attention,Limited,Maintained Favourable,True,-158.45
+15347,Champions,0,175,4,1363.6,7.954545454545454,Critical,Moderate,Inactive Customers,1,267,4,1363.6,12.136363636363637,Critical,Moderate,Deteriorated,True,0.0
+14233,Champions,0,20,4,1363.45,0.20202020202020202,Healthy,Moderate,Champions,0,112,3,959.1,2.1132075471698113,At Risk,Limited,Maintained Favourable,True,-404.35
+18220,Champions,0,35,4,1360.48,0.6730769230769231,Healthy,Moderate,Inactive Customers,1,127,3,1027.6000000000001,1.1598173515981736,Needs Attention,Limited,Deteriorated,True,-332.88
+13155,Champions,0,135,4,1347.6200000000001,3.0,Critical,Moderate,Inactive Customers,1,227,3,1111.92,5.218390804597701,Critical,Limited,Deteriorated,True,-235.7
+14770,Champions,0,41,4,1344.9,0.45054945054945056,Healthy,Moderate,Inactive Customers,1,133,2,876.42,,Insufficient Evidence,Insufficient,Deteriorated,False,-468.48
+16654,Champions,0,44,5,1342.35,0.7154471544715447,Healthy,Moderate,Champions,0,42,5,983.6700000000001,0.7241379310344828,Healthy,Moderate,Maintained Favourable,True,-358.68
+13900,Champions,0,1,4,1341.59,0.008695652173913044,Healthy,Moderate,Champions,0,84,4,1027.67,1.2,Needs Attention,Moderate,Maintained Favourable,True,-313.92
+17075,Champions,0,62,5,1340.5,1.441860465116279,Needs Attention,Moderate,Champions,0,154,4,1095.75,4.162162162162162,Critical,Moderate,Maintained Favourable,True,-244.75
+12947,Champions,0,43,3,1339.31,0.6187050359712231,Healthy,Limited,Champions,0,44,6,1908.03,1.1282051282051282,Needs Attention,Moderate,Maintained Favourable,True,568.72
+12591,Champions,0,126,3,1338.95,2.769230769230769,At Risk,Limited,Inactive Customers,1,218,3,1338.95,4.791208791208791,Critical,Limited,Deteriorated,True,0.0
+13631,Champions,0,10,4,1330.0,0.30303030303030304,Healthy,Limited,Champions,0,44,10,3017.92,2.0952380952380953,At Risk,Moderate,Maintained Favourable,True,1687.92
+14897,Champions,0,105,3,1328.0,1.4893617021276595,Needs Attention,Limited,Inactive Customers,1,197,3,1328.0,2.7943262411347516,At Risk,Limited,Deteriorated,True,0.0
+14794,Champions,0,12,7,1313.53,0.25806451612903225,Healthy,Strong,Champions,0,104,6,1191.94,2.08,At Risk,Moderate,Maintained Favourable,True,-121.59
+13092,Champions,0,20,8,1313.5,0.4,Healthy,Strong,Champions,0,112,6,706.05,2.24,At Risk,Strong,Maintained Favourable,True,-607.45
+15813,Champions,0,16,2,1303.9099999999999,,Insufficient Evidence,Insufficient,Inactive Customers,1,108,2,1303.9099999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13623,Champions,0,19,7,1303.35,0.4318181818181818,Healthy,Moderate,Champions,0,111,6,919.3,2.775,At Risk,Moderate,Maintained Favourable,True,-384.05
+18272,Champions,0,34,3,1300.14,0.21052631578947367,Healthy,Limited,Champions,0,14,4,2106.45,0.3783783783783784,Healthy,Moderate,Maintained Favourable,True,806.31
+16383,Champions,0,77,4,1298.18,1.0,Needs Attention,Moderate,Inactive Customers,1,169,3,882.6999999999999,1.9425287356321839,Needs Attention,Limited,Deteriorated,True,-415.48
+14850,Champions,0,120,5,1297.64,2.2429906542056073,At Risk,Limited,Champions,0,212,5,1297.64,3.9626168224299065,Critical,Limited,Maintained Favourable,True,0.0
+13440,Champions,0,232,7,1295.25,16.571428571428573,Critical,Limited,Inactive Customers,1,324,7,1295.25,23.142857142857142,Critical,Limited,Deteriorated,True,0.0
+13989,Champions,0,48,3,1294.97,0.3870967741935484,Healthy,Limited,Inactive Customers,1,140,2,950.75,,Insufficient Evidence,Insufficient,Deteriorated,False,-344.22
+12733,Champions,0,43,3,1294.65,0.3269961977186312,Healthy,Limited,Inactive Customers,1,135,2,786.55,,Insufficient Evidence,Insufficient,Deteriorated,False,-508.1
+14619,Champions,0,54,2,1291.24,,Insufficient Evidence,Insufficient,Inactive Customers,1,146,1,394.44,,Insufficient Evidence,Insufficient,Deteriorated,False,-896.8
+14021,Champions,0,20,5,1285.29,0.24096385542168675,Healthy,Moderate,Champions,0,56,5,1236.76,1.0769230769230769,Needs Attention,Moderate,Maintained Favourable,True,-48.53
+15862,Champions,0,13,4,1280.76,0.1111111111111111,Healthy,Moderate,Champions,0,13,4,1153.05,0.14130434782608695,Healthy,Moderate,Maintained Favourable,True,-127.71
+13475,Champions,0,26,3,1278.48,0.6419753086419753,Healthy,Limited,Champions,0,92,4,1431.78,2.4864864864864864,At Risk,Moderate,Maintained Favourable,True,153.3
+17796,Champions,0,122,6,1275.14,5.809523809523809,Critical,Moderate,Champions,0,214,6,1275.14,10.19047619047619,Critical,Moderate,Maintained Favourable,True,0.0
+12458,Champions,0,93,3,1272.01,0.916256157635468,Healthy,Limited,Inactive Customers,1,185,2,891.4,,Insufficient Evidence,Insufficient,Deteriorated,False,-380.61
+14553,Champions,0,27,6,1271.65,0.4,Healthy,Moderate,Champions,0,119,4,792.84,1.6527777777777777,Needs Attention,Moderate,Maintained Favourable,True,-478.81
+16416,Champions,0,199,5,1269.04,8.291666666666666,Critical,Limited,Inactive Customers,1,291,3,940.27,18.774193548387096,Critical,Limited,Deteriorated,True,-328.77
+16600,Champions,0,62,8,1267.34,2.48,At Risk,Moderate,Champions,0,154,7,1102.32,5.4035087719298245,Critical,Moderate,Maintained Favourable,True,-165.02
+16678,Champions,0,6,5,1266.65,0.27906976744186046,Healthy,Moderate,Champions,0,20,7,1830.34,0.8333333333333334,Healthy,Moderate,Maintained Favourable,True,563.69
+14644,Champions,0,107,5,1265.96,1.3896103896103895,Needs Attention,Moderate,Inactive Customers,1,199,4,860.96,3.3445378151260505,Critical,Limited,Deteriorated,True,-405.0
+15620,Champions,0,29,3,1264.19,0.30687830687830686,Healthy,Limited,Champions,0,121,3,1264.19,1.2804232804232805,Needs Attention,Limited,Maintained Favourable,True,0.0
+13065,Champions,0,182,5,1260.91,4.666666666666667,Critical,Moderate,Inactive Customers,1,274,3,862.87,13.047619047619047,Critical,Limited,Deteriorated,True,-398.04
+14587,Champions,0,22,7,1259.48,1.2941176470588236,Needs Attention,Moderate,Champions,0,85,8,1452.68,4.25,Critical,Strong,Maintained Favourable,True,193.2
+14669,Champions,0,50,3,1259.24,,Insufficient Evidence,Insufficient,Inactive Customers,1,142,3,1259.24,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13632,Champions,0,42,3,1255.58,0.5217391304347826,Healthy,Limited,Champions,0,74,4,1457.15,1.2333333333333334,Needs Attention,Moderate,Maintained Favourable,True,201.57
+16907,Champions,0,43,7,1253.16,1.0238095238095237,Needs Attention,Moderate,Champions,0,49,7,1276.39,1.1666666666666667,Needs Attention,Moderate,Maintained Favourable,True,23.23
+12576,Champions,0,27,5,1248.54,0.35064935064935066,Healthy,Moderate,Champions,0,50,5,1112.99,0.6451612903225806,Healthy,Moderate,Maintained Favourable,True,-135.55
+15551,Champions,0,203,6,1243.75,8.458333333333334,Critical,Moderate,Inactive Customers,1,295,5,962.88,12.553191489361701,Critical,Limited,Deteriorated,True,-280.87
+15563,Champions,0,9,3,1243.36,0.05732484076433121,Healthy,Limited,Inactive Customers,1,101,2,735.62,,Insufficient Evidence,Insufficient,Deteriorated,False,-507.74
+16960,Champions,0,61,5,1241.38,0.8356164383561644,Healthy,Limited,Inactive Customers,1,153,4,931.1800000000001,19.125,Critical,Limited,Deteriorated,True,-310.2
+16933,Champions,0,48,5,1236.49,0.5714285714285714,Healthy,Moderate,Champions,0,140,4,955.07,1.6,Needs Attention,Limited,Maintained Favourable,True,-281.42
+17180,Champions,0,50,6,1236.23,0.6024096385542169,Healthy,Moderate,Champions,0,142,5,943.38,1.8933333333333333,Needs Attention,Moderate,Maintained Favourable,True,-292.85
+13884,Champions,0,86,8,1233.68,7.166666666666667,Critical,Limited,Champions,0,178,7,985.23,16.952380952380953,Critical,Limited,Maintained Favourable,True,-248.45
+16434,Champions,0,1,5,1231.53,0.018691588785046728,Healthy,Moderate,Champions,0,93,5,1231.53,1.7383177570093458,Needs Attention,Moderate,Maintained Favourable,True,0.0
+12599,Champions,0,17,8,1228.52,0.3541666666666667,Healthy,Moderate,Champions,0,27,9,1374.22,1.0588235294117647,Needs Attention,Moderate,Maintained Favourable,True,145.7
+12866,Champions,0,92,3,1227.35,0.8401826484018264,Healthy,Limited,Inactive Customers,1,184,1,559.12,,Insufficient Evidence,Insufficient,Deteriorated,False,-668.23
+13310,Champions,0,15,4,1226.82,0.26785714285714285,Healthy,Moderate,Champions,0,107,4,1226.82,1.9107142857142858,Needs Attention,Moderate,Maintained Favourable,True,0.0
+15489,Champions,0,20,4,1220.39,0.2857142857142857,Healthy,Moderate,Champions,0,112,3,954.89,0.9032258064516129,Healthy,Limited,Maintained Favourable,True,-265.5
+13299,Champions,0,77,3,1218.7,0.5923076923076923,Healthy,Limited,Inactive Customers,1,169,2,867.52,,Insufficient Evidence,Insufficient,Deteriorated,False,-351.18
+12997,Champions,0,45,4,1217.79,0.569620253164557,Healthy,Moderate,Inactive Customers,1,137,3,914.01,1.7341772151898733,Needs Attention,Limited,Deteriorated,True,-303.78
+15339,Champions,0,127,4,1214.12,1.8273381294964028,Needs Attention,Limited,Inactive Customers,1,219,4,1214.12,3.1510791366906474,Critical,Limited,Deteriorated,True,0.0
+13240,Champions,0,66,3,1209.15,0.8571428571428571,Healthy,Limited,Champions,0,74,4,1320.35,0.8809523809523809,Healthy,Moderate,Maintained Favourable,True,111.2
+17594,Champions,0,63,2,1208.0,,Insufficient Evidence,Insufficient,Inactive Customers,1,155,2,1208.0,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17974,Champions,0,28,4,1199.17,2.1538461538461537,At Risk,Limited,Champions,0,120,4,1199.17,9.23076923076923,Critical,Limited,Maintained Favourable,True,0.0
+16634,Champions,0,31,4,1195.41,1.55,Needs Attention,Limited,Champions,0,123,4,1195.41,6.15,Critical,Limited,Maintained Favourable,True,0.0
+14462,Champions,0,22,7,1194.99,0.4631578947368421,Healthy,Moderate,Champions,0,21,10,1772.89,0.525,Healthy,Moderate,Maintained Favourable,True,577.9
+17990,Champions,0,45,5,1194.91,0.6617647058823529,Healthy,Moderate,Champions,0,137,4,991.9300000000001,7.2105263157894735,Critical,Limited,Maintained Favourable,True,-202.98
+13700,Champions,0,49,6,1193.96,1.1395348837209303,Needs Attention,Moderate,Champions,0,77,7,1496.1,1.375,Needs Attention,Moderate,Maintained Favourable,True,302.14
+16306,Champions,0,22,7,1192.82,0.6666666666666666,Healthy,Moderate,Champions,0,114,7,1192.82,3.4545454545454546,Critical,Moderate,Maintained Favourable,True,0.0
+17239,Champions,0,121,4,1189.45,1.6133333333333333,Needs Attention,Moderate,Inactive Customers,1,213,3,881.0,3.769911504424779,Critical,Limited,Deteriorated,True,-308.45
+13313,Champions,0,24,4,1187.07,0.1935483870967742,Healthy,Moderate,Champions,0,42,3,918.34,0.42424242424242425,Healthy,Limited,Maintained Favourable,True,-268.73
+14206,Champions,0,48,3,1185.01,0.588957055214724,Healthy,Limited,Inactive Customers,1,140,3,1185.01,1.7177914110429449,Needs Attention,Limited,Deteriorated,True,0.0
+16351,Champions,0,141,4,1184.52,2.7115384615384617,At Risk,Moderate,Inactive Customers,1,233,3,564.28,3.5572519083969465,Critical,Limited,Deteriorated,True,-620.24
+17062,Champions,0,122,6,1179.14,4.357142857142857,Critical,Moderate,Champions,0,214,6,1179.14,7.642857142857143,Critical,Moderate,Maintained Favourable,True,0.0
+14693,Champions,0,73,7,1165.36,3.3181818181818183,Critical,Limited,Inactive Customers,1,165,3,554.4,1.746031746031746,Needs Attention,Limited,Deteriorated,False,-610.96
+14659,Champions,0,26,4,1165.13,0.7647058823529411,Healthy,Moderate,Champions,0,46,6,1641.55,1.3529411764705883,Needs Attention,Strong,Maintained Favourable,True,476.42
+17460,Champions,0,34,10,1163.91,0.7906976744186046,Healthy,Moderate,Champions,0,126,8,913.0400000000001,3.9375,Critical,Moderate,Maintained Favourable,True,-250.87
+14000,Champions,0,20,3,1163.64,0.13793103448275862,Healthy,Limited,Inactive Customers,1,112,2,858.32,,Insufficient Evidence,Insufficient,Deteriorated,False,-305.32
+13557,Champions,0,89,6,1163.5,1.797979797979798,Needs Attention,Moderate,Champions,0,181,5,1007.77,6.464285714285714,Critical,Limited,Maintained Favourable,True,-155.73
+17095,Champions,0,108,4,1162.1200000000001,2.4545454545454546,At Risk,Moderate,Inactive Customers,1,200,3,858.36,3.053435114503817,Critical,Limited,Deteriorated,True,-303.76
+17438,Champions,0,62,4,1159.04,0.6391752577319587,Healthy,Moderate,Inactive Customers,1,154,2,850.49,,Insufficient Evidence,Insufficient,Deteriorated,False,-308.55
+16037,Champions,0,78,4,1155.6200000000001,1.4444444444444444,Needs Attention,Moderate,Inactive Customers,1,170,3,855.02,3.8202247191011236,Critical,Limited,Deteriorated,True,-300.6
+16966,Champions,0,6,3,1154.3999999999999,0.27906976744186046,Healthy,Limited,Champions,0,71,4,1486.56,2.6296296296296298,At Risk,Moderate,Maintained Favourable,True,332.16
+14447,Champions,0,5,3,1149.53,0.049019607843137254,Healthy,Limited,Champions,0,97,3,1149.53,0.9509803921568627,Healthy,Limited,Maintained Favourable,True,0.0
+15164,Champions,0,17,6,1148.7,0.34,Healthy,Moderate,Champions,0,109,4,845.33,2.18,At Risk,Moderate,Maintained Favourable,True,-303.37
+14896,Champions,0,13,4,1148.48,0.08783783783783784,Healthy,Moderate,Inactive Customers,1,105,2,725.99,,Insufficient Evidence,Insufficient,Deteriorated,False,-422.49
+15882,Champions,0,7,6,1148.04,0.04929577464788732,Healthy,Moderate,Champions,0,99,5,1028.3400000000001,1.0476190476190477,Needs Attention,Limited,Maintained Favourable,True,-119.7
+17560,Champions,0,13,4,1143.3,0.15294117647058825,Healthy,Moderate,Champions,0,56,5,1363.08,0.8,Healthy,Moderate,Maintained Favourable,True,219.78
+12582,Champions,0,47,3,1143.29,0.5108695652173914,Healthy,Limited,Inactive Customers,1,139,3,1143.29,1.5108695652173914,Needs Attention,Limited,Deteriorated,True,0.0
+17770,Champions,0,7,5,1143.27,0.5,Healthy,Limited,Champions,0,99,5,1143.27,7.071428571428571,Critical,Limited,Maintained Favourable,True,0.0
+17856,Champions,0,42,3,1142.63,1.75,Needs Attention,Limited,Inactive Customers,1,134,3,1142.63,5.583333333333333,Critical,Limited,Deteriorated,True,0.0
+15809,Champions,0,13,5,1141.98,0.203125,Healthy,Moderate,Champions,0,85,5,988.33,1.7346938775510203,Needs Attention,Moderate,Maintained Favourable,True,-153.65
+13819,Champions,0,110,3,1140.35,12.222222222222221,Critical,Limited,Inactive Customers,1,202,3,1140.35,22.444444444444443,Critical,Limited,Deteriorated,True,0.0
+15101,Champions,0,168,4,1139.74,4.9411764705882355,Critical,Limited,Inactive Customers,1,260,1,102.28,,Insufficient Evidence,Insufficient,Deteriorated,False,-1037.46
+16110,Champions,0,71,3,1138.82,0.5461538461538461,Healthy,Limited,Inactive Customers,1,163,2,678.18,,Insufficient Evidence,Insufficient,Deteriorated,False,-460.64
+16036,Champions,0,72,2,1137.97,,Insufficient Evidence,Insufficient,Inactive Customers,1,164,2,1137.97,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16586,Champions,0,57,2,1134.73,,Insufficient Evidence,Insufficient,Inactive Customers,1,149,2,1134.73,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13531,Champions,0,14,4,1131.21,0.09556313993174062,Healthy,Limited,Inactive Customers,1,106,2,789.25,,Insufficient Evidence,Insufficient,Deteriorated,False,-341.96
+14640,Champions,0,36,3,1130.63,0.2517482517482518,Healthy,Limited,Champions,0,28,5,1822.71,0.7,Healthy,Limited,Maintained Favourable,True,692.08
+15222,Champions,0,127,3,1130.25,1.3956043956043955,Needs Attention,Limited,Inactive Customers,1,219,1,585.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-545.25
+18149,Champions,0,24,5,1130.22,0.32653061224489793,Healthy,Moderate,Inactive Customers,1,116,3,709.48,1.2275132275132274,Needs Attention,Limited,Deteriorated,True,-420.74
+13752,Champions,0,17,4,1129.1200000000001,0.53125,Healthy,Limited,Champions,0,25,6,1175.38,0.8620689655172413,Healthy,Strong,Maintained Favourable,True,46.26
+17135,Champions,0,98,4,1128.18,1.240506329113924,Needs Attention,Moderate,Inactive Customers,1,190,3,942.63,3.1666666666666665,Critical,Limited,Deteriorated,True,-185.55
+14408,Champions,0,47,3,1126.6000000000001,0.4034334763948498,Healthy,Limited,Champions,0,31,5,1989.01,0.9253731343283582,Healthy,Moderate,Maintained Favourable,True,862.41
+14489,Champions,0,16,3,1124.08,0.11228070175438597,Healthy,Limited,Inactive Customers,1,108,2,809.83,,Insufficient Evidence,Insufficient,Deteriorated,False,-314.25
+17492,Champions,0,57,3,1122.42,0.4222222222222222,Healthy,Limited,Inactive Customers,1,149,1,374.57,,Insufficient Evidence,Insufficient,Deteriorated,False,-747.85
+13368,Champions,0,65,4,1121.5,0.8441558441558441,Healthy,Moderate,Champions,0,157,4,1121.5,2.038961038961039,At Risk,Moderate,Maintained Favourable,True,0.0
+14608,Champions,0,171,5,1121.4,5.7,Critical,Moderate,Inactive Customers,1,263,3,914.55,11.191489361702128,Critical,Limited,Deteriorated,True,-206.85
+15579,Champions,0,122,4,1118.38,2.772727272727273,At Risk,Moderate,Inactive Customers,1,214,4,1118.38,4.863636363636363,Critical,Moderate,Deteriorated,True,0.0
+14336,Champions,0,7,3,1114.39,0.1794871794871795,Healthy,Limited,Champions,0,99,3,1114.39,2.5384615384615383,At Risk,Limited,Maintained Favourable,True,0.0
+17158,Champions,0,41,3,1113.08,0.26031746031746034,Healthy,Limited,Inactive Customers,1,133,2,698.55,,Insufficient Evidence,Insufficient,Deteriorated,False,-414.53
+14915,Champions,0,86,7,1108.74,2.0,At Risk,Moderate,Champions,0,178,6,987.44,5.313432835820896,Critical,Moderate,Maintained Favourable,True,-121.3
+14870,Champions,0,70,4,1106.85,0.5533596837944664,Healthy,Limited,Inactive Customers,1,162,2,719.3000000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,-387.55
+13846,Champions,0,51,3,1106.66,0.6496815286624203,Healthy,Limited,Inactive Customers,1,143,3,1106.66,1.821656050955414,Needs Attention,Limited,Deteriorated,True,0.0
+14723,Champions,0,167,6,1105.38,6.185185185185185,Critical,Limited,Inactive Customers,1,259,5,954.65,18.5,Critical,Moderate,Deteriorated,True,-150.73
+13650,Champions,0,16,4,1103.3700000000001,0.14953271028037382,Healthy,Moderate,Champions,0,108,3,1056.1200000000001,1.2934131736526946,Needs Attention,Limited,Maintained Favourable,True,-47.25
+14075,Champions,0,70,4,1100.53,0.9859154929577465,Healthy,Moderate,Inactive Customers,1,162,2,731.14,,Insufficient Evidence,Insufficient,Deteriorated,False,-369.39
+14009,Champions,0,7,3,1099.91,0.05303030303030303,Healthy,Limited,Champions,0,99,3,1099.91,0.75,Healthy,Limited,Maintained Favourable,True,0.0
+13591,Champions,0,13,3,1099.23,0.11255411255411256,Healthy,Limited,Champions,0,105,3,1099.23,0.9090909090909091,Healthy,Limited,Maintained Favourable,True,0.0
+15237,Champions,0,12,2,1093.65,,Insufficient Evidence,Insufficient,Inactive Customers,1,104,2,1093.65,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14199,Champions,0,27,4,1091.7,0.27835051546391754,Healthy,Moderate,Inactive Customers,1,119,2,769.05,,Insufficient Evidence,Insufficient,Deteriorated,False,-322.65
+17179,Champions,0,41,4,1090.61,1.025,Needs Attention,Moderate,Champions,0,79,5,1314.09,1.6808510638297873,Needs Attention,Moderate,Maintained Favourable,True,223.48
+14421,Champions,0,20,3,1089.94,0.11799410029498525,Healthy,Limited,Inactive Customers,1,112,1,455.18,,Insufficient Evidence,Insufficient,Deteriorated,False,-634.76
+13477,Champions,0,20,5,1085.78,0.22988505747126436,Healthy,Moderate,Champions,0,39,6,1289.46,0.6446280991735537,Healthy,Moderate,Maintained Favourable,True,203.68
+15885,Champions,0,118,9,1082.62,4.452830188679245,Critical,Moderate,Inactive Customers,1,210,5,566.64,6.268656716417911,Critical,Moderate,Deteriorated,True,-515.98
+17924,Champions,0,110,3,1076.4,1.9469026548672566,Needs Attention,Limited,Inactive Customers,1,202,3,1076.4,3.575221238938053,Critical,Limited,Deteriorated,True,0.0
+15730,Champions,0,15,3,1073.13,0.13333333333333333,Healthy,Limited,Champions,0,107,3,1073.13,0.9511111111111111,Healthy,Limited,Maintained Favourable,True,0.0
+17190,Champions,0,16,5,1071.41,0.0935672514619883,Healthy,Limited,Inactive Customers,1,108,3,539.46,,Insufficient Evidence,Insufficient,Deteriorated,False,-531.95
+17550,Champions,0,6,5,1070.38,0.06896551724137931,Healthy,Moderate,Champions,0,98,4,624.89,0.98,Healthy,Limited,Maintained Favourable,True,-445.49
+17277,Champions,0,36,2,1065.3500000000001,,Insufficient Evidence,Insufficient,Inactive Customers,1,128,2,1065.3500000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18241,Champions,0,26,4,1063.43,0.5416666666666666,Healthy,Limited,Champions,0,7,12,1653.38,1.0,Needs Attention,Limited,Maintained Favourable,True,589.95
+18171,Champions,0,47,4,1062.84,0.49473684210526314,Healthy,Moderate,Champions,0,63,3,684.4200000000001,0.7368421052631579,Healthy,Limited,Maintained Favourable,True,-378.42
+15402,Champions,0,5,4,1060.7,0.05434782608695652,Healthy,Moderate,Champions,0,49,3,783.11,0.4100418410041841,Healthy,Limited,Maintained Favourable,True,-277.59
+14502,Champions,0,43,6,1059.94,2.0476190476190474,At Risk,Moderate,Champions,0,50,7,1163.22,2.380952380952381,At Risk,Moderate,Maintained Favourable,True,103.28
+14867,Champions,0,27,4,1059.08,0.2288135593220339,Healthy,Moderate,Champions,0,86,4,1068.68,1.4576271186440677,Needs Attention,Moderate,Maintained Favourable,True,9.6
+12639,Champions,0,47,2,1058.79,,Insufficient Evidence,Insufficient,Inactive Customers,1,139,2,1058.79,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16943,Champions,0,20,4,1058.11,0.3508771929824561,Healthy,Moderate,Inactive Customers,1,112,3,816.73,2.0934579439252334,At Risk,Limited,Deteriorated,True,-241.38
+14304,Champions,0,31,2,1053.04,,Insufficient Evidence,Insufficient,Inactive Customers,1,123,2,1053.04,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14114,Champions,0,82,6,1050.34,1.4385964912280702,Needs Attention,Moderate,Inactive Customers,1,174,5,794.74,3.5510204081632653,Critical,Moderate,Deteriorated,True,-255.6
+17142,Champions,0,48,3,1049.75,0.32653061224489793,Healthy,Limited,Inactive Customers,1,140,2,837.2,,Insufficient Evidence,Insufficient,Deteriorated,False,-212.55
+17578,Champions,0,27,7,1047.33,1.0188679245283019,Needs Attention,Limited,Inactive Customers,1,119,1,143.45999999999998,,Insufficient Evidence,Insufficient,Deteriorated,False,-903.87
+16777,Champions,0,66,3,1045.05,0.4835164835164835,Healthy,Limited,Inactive Customers,1,158,2,983.3100000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,-61.74
+12775,Champions,0,12,5,1044.96,0.2222222222222222,Healthy,Moderate,Champions,0,90,6,1464.76,1.836734693877551,Needs Attention,Moderate,Maintained Favourable,True,419.8
+12924,Champions,0,7,6,1042.98,0.1346153846153846,Healthy,Strong,Champions,0,99,6,1042.98,1.9038461538461537,Needs Attention,Strong,Maintained Favourable,True,0.0
+13946,Champions,0,10,3,1039.68,0.11428571428571428,Healthy,Limited,Champions,0,102,3,1039.68,1.1657142857142857,Needs Attention,Limited,Maintained Favourable,True,0.0
+12811,Champions,0,69,5,1033.9,1.9166666666666667,Needs Attention,Moderate,Champions,0,161,5,1033.9,4.472222222222222,Critical,Moderate,Maintained Favourable,True,0.0
+14607,Champions,0,70,3,1028.2,0.5072463768115942,Healthy,Limited,Inactive Customers,1,162,1,495.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-533.2
+14379,Champions,0,104,3,1028.04,1.1243243243243244,Needs Attention,Limited,Inactive Customers,1,196,2,711.03,,Insufficient Evidence,Insufficient,Deteriorated,False,-317.01
+16227,Champions,0,34,3,1027.22,0.21935483870967742,Healthy,Limited,Inactive Customers,1,126,1,314.22,,Insufficient Evidence,Insufficient,Deteriorated,False,-713.0
+17454,Champions,0,1,7,1021.24,0.01818181818181818,Healthy,Strong,Champions,0,93,5,706.83,1.4761904761904763,Needs Attention,Moderate,Maintained Favourable,True,-314.41
+18071,Champions,0,66,4,1021.08,0.616822429906542,Healthy,Limited,Inactive Customers,1,158,2,711.95,,Insufficient Evidence,Insufficient,Deteriorated,False,-309.13
+17429,Champions,0,27,3,1019.4,0.2559241706161137,Healthy,Limited,Champions,0,29,5,1357.46,0.6444444444444445,Healthy,Moderate,Maintained Favourable,True,338.06
+14682,Champions,0,10,3,1014.39,0.059880239520958084,Healthy,Limited,Champions,0,88,3,908.64,0.7302904564315352,Healthy,Limited,Maintained Favourable,True,-105.75
+12410,Champions,0,117,3,1013.71,,Insufficient Evidence,Insufficient,Inactive Customers,1,209,2,693.3299999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,-320.38
+16807,Champions,0,24,3,1010.32,0.18823529411764706,Healthy,Limited,Champions,0,43,3,1121.59,0.671875,Healthy,Limited,Maintained Favourable,True,111.27
+13561,Champions,0,24,6,1009.27,0.47058823529411764,Healthy,Limited,Champions,0,116,4,631.8,4.142857142857143,Critical,Limited,Maintained Favourable,True,-377.47
+14912,Champions,0,55,3,1007.1899999999999,,Insufficient Evidence,Insufficient,Inactive Customers,1,147,3,1007.1899999999999,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18242,Champions,0,5,3,1006.5,0.040160642570281124,Healthy,Limited,Champions,0,97,3,1006.5,0.7791164658634538,Healthy,Limited,Maintained Favourable,True,0.0
+16085,Champions,0,45,6,1004.91,0.75,Healthy,Moderate,Inactive Customers,1,137,4,672.71,1.7125,Needs Attention,Moderate,Deteriorated,True,-332.2
+14618,Champions,0,146,5,1000.6800000000001,3.65,Critical,Moderate,Inactive Customers,1,238,4,754.95,6.025316455696203,Critical,Limited,Deteriorated,True,-245.73
+15030,Champions,0,77,5,998.7900000000001,1.1,Needs Attention,Moderate,Inactive Customers,1,169,4,667.8600000000001,6.035714285714286,Critical,Moderate,Deteriorated,True,-330.93
+12494,Champions,0,5,5,997.5400000000001,0.09174311926605505,Healthy,Moderate,Champions,0,62,6,1150.76,1.3478260869565217,Needs Attention,Moderate,Maintained Favourable,True,153.22
+15456,Champions,0,92,5,997.29,1.2105263157894737,Needs Attention,Moderate,Inactive Customers,1,184,4,688.08,3.066666666666667,Critical,Limited,Deteriorated,True,-309.21
+16266,Champions,0,9,8,996.78,0.391304347826087,Healthy,Limited,Champions,0,16,7,920.52,0.6666666666666666,Healthy,Limited,Maintained Favourable,True,-76.26
+17582,Champions,0,45,3,994.36,0.30303030303030304,Healthy,Limited,Inactive Customers,1,137,2,684.61,,Insufficient Evidence,Insufficient,Deteriorated,False,-309.75
+15104,Champions,0,5,2,993.54,,Insufficient Evidence,Insufficient,Inactive Customers,1,97,2,993.54,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14905,Champions,0,42,4,989.59,0.5526315789473685,Healthy,Moderate,Champions,0,58,4,993.69,0.7631578947368421,Healthy,Moderate,Maintained Favourable,True,4.1
+13439,Champions,0,64,3,986.61,0.47232472324723246,Healthy,Limited,Inactive Customers,1,156,2,702.33,,Insufficient Evidence,Insufficient,Deteriorated,False,-284.28
+13647,Champions,0,43,3,986.0,,Insufficient Evidence,Insufficient,Inactive Customers,1,76,2,803.86,,Insufficient Evidence,Insufficient,Deteriorated,False,-182.14
+12778,Champions,0,68,5,982.91,1.402061855670103,Needs Attention,Moderate,Champions,0,84,6,1066.91,1.5272727272727273,Needs Attention,Moderate,Maintained Favourable,True,84.0
+14920,Champions,0,21,2,977.77,,Insufficient Evidence,Insufficient,Inactive Customers,1,113,2,977.77,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16175,Champions,0,13,4,976.18,0.325,Healthy,Limited,Champions,0,70,3,736.89,1.971830985915493,Needs Attention,Limited,Maintained Favourable,True,-239.29
+12577,Champions,0,168,5,975.84,6.72,Critical,Limited,Inactive Customers,1,260,5,975.84,10.4,Critical,Limited,Deteriorated,True,0.0
+18062,Champions,0,29,4,975.32,0.5918367346938775,Healthy,Moderate,Champions,0,74,5,1209.92,1.5416666666666667,Needs Attention,Moderate,Maintained Favourable,True,234.6
+13740,Champions,0,49,3,975.18,0.36981132075471695,Healthy,Limited,Inactive Customers,1,141,2,666.04,,Insufficient Evidence,Insufficient,Deteriorated,False,-309.14
+14350,Champions,0,83,3,972.03,1.064102564102564,Needs Attention,Limited,Inactive Customers,1,175,3,972.03,2.2435897435897436,At Risk,Limited,Deteriorated,True,0.0
+14590,Champions,0,233,7,971.6,15.533333333333333,Critical,Moderate,Inactive Customers,1,325,2,344.46000000000004,,Insufficient Evidence,Insufficient,Deteriorated,False,-627.14
+15167,Champions,0,129,4,968.1899999999999,2.064,At Risk,Limited,Inactive Customers,1,221,4,968.1899999999999,3.536,Critical,Limited,Deteriorated,True,0.0
+14628,Champions,0,51,2,963.89,,Insufficient Evidence,Insufficient,Inactive Customers,1,143,2,963.89,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16639,Champions,0,15,3,961.62,0.1477832512315271,Healthy,Limited,Champions,0,107,3,961.62,1.0541871921182266,Needs Attention,Limited,Maintained Favourable,True,0.0
+15038,Champions,0,24,6,961.28,1.1428571428571428,Needs Attention,Limited,Champions,0,88,7,1077.37,3.5918367346938775,Critical,Limited,Maintained Favourable,True,116.09
+14651,Champions,0,20,4,957.67,0.19047619047619047,Healthy,Moderate,Inactive Customers,1,112,3,857.77,1.051643192488263,Needs Attention,Limited,Deteriorated,True,-99.9
+14672,Champions,0,43,3,957.28,0.30604982206405695,Healthy,Limited,Inactive Customers,1,135,2,765.55,,Insufficient Evidence,Insufficient,Deteriorated,False,-191.73
+16374,Champions,0,71,3,955.73,0.7473684210526316,Healthy,Limited,Inactive Customers,1,163,3,955.73,1.7157894736842105,Needs Attention,Limited,Deteriorated,True,0.0
+15865,Champions,0,22,2,953.67,,Insufficient Evidence,Insufficient,Inactive Customers,1,114,2,953.67,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12414,Champions,0,26,6,952.41,0.3132530120481928,Healthy,Moderate,Champions,0,118,6,952.41,1.4216867469879517,Needs Attention,Moderate,Maintained Favourable,True,0.0
+15793,Champions,0,77,3,948.02,0.8148148148148148,Healthy,Limited,Inactive Customers,1,169,3,948.02,1.7883597883597884,Needs Attention,Limited,Deteriorated,True,0.0
+14479,Champions,0,62,3,943.98,0.7515151515151515,Healthy,Limited,Inactive Customers,1,154,3,943.98,1.8666666666666667,Needs Attention,Limited,Deteriorated,True,0.0
+14326,Champions,0,51,3,940.98,0.35172413793103446,Healthy,Limited,Inactive Customers,1,143,2,633.53,,Insufficient Evidence,Insufficient,Deteriorated,False,-307.45
+16233,Champions,0,138,5,940.68,3.325301204819277,Critical,Moderate,Inactive Customers,1,230,4,809.6,6.216216216216216,Critical,Moderate,Deteriorated,True,-131.08
+15107,Champions,0,120,9,940.35,9.23076923076923,Critical,Limited,Champions,0,212,9,940.35,16.307692307692307,Critical,Limited,Maintained Favourable,True,0.0
+15599,Champions,0,13,2,937.15,,Insufficient Evidence,Insufficient,Inactive Customers,1,105,2,937.15,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17886,Champions,0,19,4,936.78,0.48717948717948717,Healthy,Limited,Inactive Customers,1,111,3,772.0,0.9779735682819384,Healthy,Limited,Deteriorated,True,-164.78
+13863,Champions,0,56,3,935.03,0.37966101694915255,Healthy,Limited,Inactive Customers,1,148,1,305.78,,Insufficient Evidence,Insufficient,Deteriorated,False,-629.25
+18125,Champions,0,10,3,933.9,0.17391304347826086,Healthy,Limited,Champions,0,102,3,933.9,1.7739130434782608,Needs Attention,Limited,Maintained Favourable,True,0.0
+14662,Champions,0,43,4,929.09,1.048780487804878,Needs Attention,Moderate,Champions,0,135,4,929.09,3.292682926829268,Critical,Moderate,Maintained Favourable,True,0.0
+14231,Champions,0,41,3,927.86,0.3761467889908257,Healthy,Limited,Champions,0,84,4,1235.6200000000001,1.5,Needs Attention,Moderate,Maintained Favourable,True,307.76
+16643,Champions,0,54,2,923.11,,Insufficient Evidence,Insufficient,Inactive Customers,1,146,2,923.11,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14338,Champions,0,5,2,919.85,,Insufficient Evidence,Insufficient,Inactive Customers,1,62,2,588.22,,Insufficient Evidence,Insufficient,Deteriorated,False,-331.63
+15535,Champions,0,45,5,919.36,0.5844155844155844,Healthy,Moderate,Champions,0,74,6,1044.3700000000001,1.0571428571428572,Needs Attention,Moderate,Maintained Favourable,True,125.01
+17054,Champions,0,16,3,918.82,0.8421052631578947,Healthy,Limited,Champions,0,38,4,1207.32,1.3571428571428572,Needs Attention,Moderate,Maintained Favourable,True,288.5
+12684,Champions,0,6,3,917.1,0.75,Healthy,Limited,Champions,0,71,4,1379.48,7.1,Critical,Moderate,Maintained Favourable,True,462.38
+14147,Champions,0,94,5,917.0,1.236842105263158,Needs Attention,Limited,Inactive Customers,1,186,5,917.0,2.4473684210526314,At Risk,Limited,Deteriorated,True,0.0
+14176,Champions,0,106,5,916.01,3.6551724137931036,Critical,Moderate,Inactive Customers,1,198,5,916.01,6.827586206896552,Critical,Moderate,Deteriorated,True,0.0
+15201,Champions,0,13,3,915.62,0.11063829787234042,Healthy,Limited,Champions,0,27,5,1246.6100000000001,0.34615384615384615,Healthy,Moderate,Maintained Favourable,True,330.99
+12372,Champions,0,21,2,914.9200000000001,,Insufficient Evidence,Insufficient,Inactive Customers,1,113,2,914.9200000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13760,Champions,0,65,3,913.62,0.4659498207885305,Healthy,Limited,Inactive Customers,1,157,2,537.9,,Insufficient Evidence,Insufficient,Deteriorated,False,-375.72
+16034,Champions,0,5,6,911.3199999999999,0.4166666666666667,Healthy,Limited,Champions,0,97,6,911.3199999999999,8.083333333333334,Critical,Limited,Maintained Favourable,True,0.0
+17033,Champions,0,23,3,910.75,0.25136612021857924,Healthy,Limited,Inactive Customers,1,115,3,910.75,1.2568306010928962,Needs Attention,Limited,Deteriorated,True,0.0
+13627,Champions,0,13,3,908.95,0.09154929577464789,Healthy,Limited,Champions,0,77,3,1027.0,0.850828729281768,Healthy,Limited,Maintained Favourable,True,118.05
+13539,Champions,0,49,4,907.58,0.44144144144144143,Healthy,Moderate,Inactive Customers,1,141,3,414.05,1.5666666666666667,Needs Attention,Limited,Deteriorated,True,-493.53
+12679,Champions,0,14,2,906.38,,Insufficient Evidence,Insufficient,Inactive Customers,1,106,2,906.38,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16369,Champions,0,5,3,906.15,0.0364963503649635,Healthy,Limited,Inactive Customers,1,97,2,680.8,,Insufficient Evidence,Insufficient,Deteriorated,False,-225.35
+14163,Champions,0,8,3,898.5,0.060836501901140684,Healthy,Limited,Champions,0,53,4,1808.1000000000001,1.127659574468085,Needs Attention,Limited,Maintained Favourable,True,909.6
+17616,Champions,0,63,3,897.5999999999999,0.6395939086294417,Healthy,Limited,Champions,0,74,4,1060.8,0.8809523809523809,Healthy,Moderate,Maintained Favourable,True,163.2
+15661,Champions,0,126,7,895.0,4.344827586206897,Critical,Strong,Inactive Customers,1,218,5,664.0,7.032258064516129,Critical,Moderate,Deteriorated,True,-231.0
+16809,Champions,0,17,5,894.41,0.27419354838709675,Healthy,Moderate,Champions,0,37,5,905.74,0.5873015873015873,Healthy,Moderate,Maintained Favourable,True,11.33
+16092,Champions,0,6,3,890.39,0.03908794788273615,Healthy,Limited,Champions,0,15,3,817.86,0.21428571428571427,Healthy,Limited,Maintained Favourable,True,-72.53
+15605,Champions,0,61,3,885.03,1.0082644628099173,Needs Attention,Limited,Inactive Customers,1,153,3,885.03,2.5289256198347108,At Risk,Limited,Deteriorated,True,0.0
+13249,Champions,0,70,4,883.76,0.8045977011494253,Healthy,Moderate,Inactive Customers,1,162,2,545.52,,Insufficient Evidence,Insufficient,Deteriorated,False,-338.24
+16199,Champions,0,201,6,876.75,6.28125,Critical,Strong,Inactive Customers,1,293,2,583.05,,Insufficient Evidence,Insufficient,Deteriorated,False,-293.7
+16681,Champions,0,14,3,875.84,0.5833333333333334,Healthy,Limited,Champions,0,45,4,1332.68,1.7307692307692308,Needs Attention,Moderate,Maintained Favourable,True,456.84
+17109,Champions,0,41,4,875.01,0.30943396226415093,Healthy,Limited,Inactive Customers,1,133,3,690.32,,Insufficient Evidence,Insufficient,Deteriorated,False,-184.69
+15210,Champions,0,34,2,874.27,,Insufficient Evidence,Insufficient,Inactive Customers,1,126,2,874.27,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17849,Champions,0,27,6,872.6800000000001,0.6,Healthy,Moderate,Inactive Customers,1,119,4,605.8000000000001,2.8333333333333335,At Risk,Moderate,Deteriorated,True,-266.88
+16146,Champions,0,12,3,871.38,0.09795918367346938,Healthy,Limited,Champions,0,58,4,946.38,1.2608695652173914,Needs Attention,Limited,Maintained Favourable,True,75.0
+17423,Champions,0,26,2,869.96,,Insufficient Evidence,Insufficient,Inactive Customers,1,118,2,869.96,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16756,Champions,0,23,5,866.0500000000001,0.46,Healthy,Moderate,Inactive Customers,1,115,3,557.5,0.9829059829059829,Healthy,Limited,Deteriorated,True,-308.55
+16567,Champions,0,3,2,865.6,,Insufficient Evidence,Insufficient,Inactive Customers,1,95,2,865.6,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+15422,Champions,0,132,5,861.27,2.357142857142857,At Risk,Moderate,Inactive Customers,1,224,5,861.27,4.0,Critical,Moderate,Deteriorated,True,0.0
+17236,Champions,0,51,6,860.42,1.0625,Needs Attention,Moderate,Champions,0,80,6,870.88,1.6666666666666667,Needs Attention,Strong,Maintained Favourable,True,10.46
+15220,Champions,0,12,3,858.1899999999999,0.3116883116883117,Healthy,Limited,Champions,0,16,5,1284.05,0.4155844155844156,Healthy,Moderate,Maintained Favourable,True,425.86
+17867,Champions,0,12,7,857.6,0.2033898305084746,Healthy,Moderate,Champions,0,44,7,1040.73,0.6068965517241379,Healthy,Moderate,Maintained Favourable,True,183.13
+12878,Champions,0,45,2,854.99,,Insufficient Evidence,Insufficient,Inactive Customers,1,137,2,854.99,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16660,Champions,0,19,4,854.66,0.18446601941747573,Healthy,Moderate,Champions,0,111,4,854.66,1.0776699029126213,Needs Attention,Moderate,Maintained Favourable,True,0.0
+13479,Champions,0,9,4,851.37,0.2647058823529412,Healthy,Limited,Inactive Customers,1,101,3,464.01,0.8015873015873016,Healthy,Limited,Deteriorated,True,-387.36
+12728,Champions,0,66,4,851.15,1.375,Needs Attention,Moderate,Inactive Customers,1,158,4,851.15,3.2916666666666665,Critical,Moderate,Deteriorated,True,0.0
+17723,Champions,0,9,3,848.8000000000001,0.10285714285714286,Healthy,Limited,Champions,0,28,7,3378.4000000000005,1.5555555555555556,Needs Attention,Limited,Maintained Favourable,True,2529.6
+17165,Champions,0,93,3,848.39,0.6838235294117647,Healthy,Limited,Inactive Customers,1,185,2,585.39,,Insufficient Evidence,Insufficient,Deteriorated,False,-263.0
+17138,Champions,0,84,3,847.51,0.6536964980544747,Healthy,Limited,Inactive Customers,1,176,2,525.4,,Insufficient Evidence,Insufficient,Deteriorated,False,-322.11
+13221,Champions,0,49,2,847.41,,Insufficient Evidence,Insufficient,Inactive Customers,1,141,2,847.41,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16810,Champions,0,1,2,842.0400000000001,,Insufficient Evidence,Insufficient,Inactive Customers,1,93,2,842.0400000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16203,Champions,0,36,4,839.9399999999999,0.32432432432432434,Healthy,Moderate,Champions,0,48,4,617.81,0.6,Healthy,Moderate,Maintained Favourable,True,-222.13
+13601,Champions,0,20,3,839.87,0.11940298507462686,Healthy,Limited,Inactive Customers,1,112,2,657.44,,Insufficient Evidence,Insufficient,Deteriorated,False,-182.43
+12820,Champions,0,135,4,834.34,1.9014084507042253,Needs Attention,Moderate,Inactive Customers,1,227,3,627.01,5.159090909090909,Critical,Limited,Deteriorated,True,-207.33
+12970,Champions,0,131,7,833.94,3.91044776119403,Critical,Limited,Champions,0,223,7,833.94,6.656716417910448,Critical,Limited,Maintained Favourable,True,0.0
+15314,Champions,0,8,3,820.4499999999999,0.06986899563318777,Healthy,Limited,Champions,0,100,3,820.4499999999999,0.8733624454148472,Healthy,Limited,Maintained Favourable,True,0.0
+15561,Champions,0,24,3,820.3499999999999,0.1458966565349544,Healthy,Limited,Champions,0,50,4,549.87,0.42735042735042733,Healthy,Limited,Maintained Favourable,True,-270.48
+17058,Champions,0,8,2,819.66,,Insufficient Evidence,Insufficient,Inactive Customers,1,100,2,819.66,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16838,Champions,0,6,3,818.38,0.036036036036036036,Healthy,Limited,Inactive Customers,1,98,2,588.85,,Insufficient Evidence,Insufficient,Deteriorated,False,-229.53
+17194,Champions,0,82,3,812.5,0.6381322957198443,Healthy,Limited,Inactive Customers,1,174,2,262.62,,Insufficient Evidence,Insufficient,Deteriorated,False,-549.88
+15026,Champions,0,49,4,810.67,0.6712328767123288,Healthy,Moderate,Inactive Customers,1,141,4,810.67,1.9315068493150684,Needs Attention,Moderate,Deteriorated,True,0.0
+17609,Champions,0,111,5,809.83,4.44,Critical,Limited,Inactive Customers,1,203,5,809.83,8.12,Critical,Limited,Deteriorated,True,0.0
+17624,Champions,0,27,2,808.62,,Insufficient Evidence,Insufficient,Inactive Customers,1,119,2,808.62,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13959,Champions,0,90,5,808.17,1.5254237288135593,Needs Attention,Moderate,Inactive Customers,1,182,4,764.92,4.918918918918919,Critical,Moderate,Deteriorated,True,-43.25
+13005,Champions,0,55,3,807.63,0.5213270142180095,Healthy,Limited,Champions,0,74,4,999.68,1.0136986301369864,Needs Attention,Moderate,Maintained Favourable,True,192.05
+12413,Champions,0,45,3,805.25,0.5421686746987951,Healthy,Limited,Inactive Customers,1,137,3,805.25,1.6506024096385543,Needs Attention,Limited,Deteriorated,True,0.0
+18283,Champions,0,9,8,802.87,0.2222222222222222,Healthy,Moderate,Champions,0,49,11,1147.28,1.8148148148148149,Needs Attention,Moderate,Maintained Favourable,True,344.41
+13309,Champions,0,15,3,796.22,0.16129032258064516,Healthy,Limited,Inactive Customers,1,107,3,796.22,1.1505376344086022,Needs Attention,Limited,Deteriorated,True,0.0
+17212,Champions,0,62,3,794.41,0.5321888412017167,Healthy,Limited,Inactive Customers,1,154,2,345.89,,Insufficient Evidence,Insufficient,Deteriorated,False,-448.52
+15732,Champions,0,21,3,792.44,0.14189189189189189,Healthy,Limited,Inactive Customers,1,113,2,432.22,,Insufficient Evidence,Insufficient,Deteriorated,False,-360.22
+14022,Champions,0,34,2,792.15,,Insufficient Evidence,Insufficient,Inactive Customers,1,126,1,440.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-352.15
+16250,Champions,0,70,3,791.38,1.12,Needs Attention,Limited,Inactive Customers,1,162,3,791.38,2.592,At Risk,Limited,Deteriorated,True,0.0
+14584,Champions,0,6,4,787.24,0.05660377358490566,Healthy,Limited,Champions,0,70,5,1197.46,5.0,Critical,Limited,Maintained Favourable,True,410.22
+16623,Champions,0,54,3,786.99,0.3711340206185567,Healthy,Limited,Inactive Customers,1,146,2,439.7,,Insufficient Evidence,Insufficient,Deteriorated,False,-347.29
+17604,Champions,0,26,5,785.3,0.3151515151515151,Healthy,Moderate,Inactive Customers,1,118,3,512.2,1.1512195121951219,Needs Attention,Limited,Deteriorated,True,-273.1
+14320,Champions,0,15,3,784.54,0.08823529411764706,Healthy,Limited,Inactive Customers,1,107,2,477.79,,Insufficient Evidence,Insufficient,Deteriorated,False,-306.75
+17764,Champions,0,20,3,784.54,0.12158054711246201,Healthy,Limited,Inactive Customers,1,112,2,499.78000000000003,,Insufficient Evidence,Insufficient,Deteriorated,False,-284.76
+14083,Champions,0,8,6,783.07,0.1032258064516129,Healthy,Moderate,Champions,0,27,7,827.4,0.4090909090909091,Healthy,Moderate,Maintained Favourable,True,44.33
+15246,Champions,0,47,3,780.4,0.29652996845425866,Healthy,Limited,Inactive Customers,1,139,2,514.15,,Insufficient Evidence,Insufficient,Deteriorated,False,-266.25
+15092,Champions,0,24,3,776.46,0.19433198380566802,Healthy,Limited,Inactive Customers,1,116,3,776.46,0.9392712550607287,Healthy,Limited,Deteriorated,True,0.0
+16099,Champions,0,34,3,776.4,0.24817518248175183,Healthy,Limited,Champions,0,38,3,750.5,0.2714285714285714,Healthy,Limited,Maintained Favourable,True,-25.9
+13723,Champions,0,26,4,773.5,0.26262626262626265,Healthy,Limited,Champions,0,118,4,773.5,1.1919191919191918,Needs Attention,Limited,Maintained Favourable,True,0.0
+16899,Champions,0,16,4,772.26,0.8421052631578947,Healthy,Limited,Champions,0,50,5,934.89,1.2987012987012987,Needs Attention,Limited,Maintained Favourable,True,162.63
+13376,Champions,0,12,2,770.0,,Insufficient Evidence,Insufficient,Inactive Customers,1,104,2,770.0,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17980,Champions,0,13,3,764.02,0.13756613756613756,Healthy,Limited,Champions,0,66,4,1012.72,1.6923076923076923,Needs Attention,Moderate,Maintained Favourable,True,248.7
+15223,Champions,0,34,2,755.75,,Insufficient Evidence,Insufficient,Inactive Customers,1,126,2,755.75,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14247,Champions,0,87,5,753.56,1.4621848739495797,Needs Attention,Moderate,Inactive Customers,1,179,3,436.58,2.130952380952381,At Risk,Limited,Deteriorated,True,-316.98
+12402,Champions,0,132,4,751.55,1.9130434782608696,Needs Attention,Moderate,Inactive Customers,1,224,3,531.65,3.52755905511811,Critical,Limited,Deteriorated,True,-219.9
+17080,Champions,0,78,6,746.23,4.875,Critical,Limited,Inactive Customers,1,170,3,378.58,2.857142857142857,At Risk,Limited,Deteriorated,False,-367.65
+13192,Champions,0,14,3,744.99,,Insufficient Evidence,Insufficient,Inactive Customers,1,106,1,464.32,,Insufficient Evidence,Insufficient,Deteriorated,False,-280.67
+17358,Champions,0,112,4,743.79,3.2,Critical,Moderate,Inactive Customers,1,204,4,743.79,5.828571428571428,Critical,Moderate,Deteriorated,True,0.0
+16387,Champions,0,131,4,742.27,3.5405405405405403,Critical,Moderate,Inactive Customers,1,223,4,742.27,6.027027027027027,Critical,Moderate,Deteriorated,True,0.0
+13497,Champions,0,91,3,738.1,0.7913043478260869,Healthy,Limited,Inactive Customers,1,183,2,501.55,,Insufficient Evidence,Insufficient,Deteriorated,False,-236.55
+17854,Champions,0,36,4,733.06,0.2508710801393728,Healthy,Limited,Champions,0,86,3,799.32,0.6209386281588448,Healthy,Limited,Maintained Favourable,True,66.26
+15987,Champions,0,8,5,732.78,0.4,Healthy,Limited,Champions,0,21,7,1410.33,0.75,Healthy,Limited,Maintained Favourable,True,677.55
+17548,Champions,0,42,4,731.26,3.230769230769231,Critical,Limited,Inactive Customers,1,134,4,731.26,10.307692307692308,Critical,Limited,Deteriorated,True,0.0
+16121,Champions,0,24,3,730.25,,Insufficient Evidence,Insufficient,Inactive Customers,1,116,3,730.25,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17889,Champions,0,21,6,729.98,0.40384615384615385,Healthy,Moderate,Champions,0,113,6,729.98,2.173076923076923,At Risk,Moderate,Maintained Favourable,True,0.0
+13452,Champions,0,68,3,729.8,0.6384976525821596,Healthy,Limited,Inactive Customers,1,160,2,590.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-139.8
+17374,Champions,0,27,3,727.11,0.3050847457627119,Healthy,Limited,Inactive Customers,1,119,3,727.11,1.344632768361582,Needs Attention,Limited,Deteriorated,True,0.0
+15145,Champions,0,36,2,724.03,,Insufficient Evidence,Insufficient,Inactive Customers,1,128,2,724.03,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14684,Champions,0,24,3,721.96,0.2742857142857143,Healthy,Limited,Inactive Customers,1,116,3,721.96,1.3257142857142856,Needs Attention,Limited,Deteriorated,True,0.0
+16906,Champions,0,14,3,719.66,0.12556053811659193,Healthy,Limited,Champions,0,87,4,900.96,2.0232558139534884,At Risk,Limited,Maintained Favourable,True,181.3
+12573,Champions,0,36,5,717.41,0.8780487804878049,Healthy,Limited,Inactive Customers,1,128,4,565.39,3.1219512195121952,Critical,Limited,Deteriorated,True,-152.02
+17521,Champions,0,8,3,714.41,0.06808510638297872,Healthy,Limited,Inactive Customers,1,100,3,714.41,0.851063829787234,Healthy,Limited,Deteriorated,True,0.0
+18177,Champions,0,13,4,713.1,0.5909090909090909,Healthy,Moderate,Champions,0,58,5,1037.27,2.32,At Risk,Moderate,Maintained Favourable,True,324.17
+18043,Champions,0,15,2,709.5,,Insufficient Evidence,Insufficient,Inactive Customers,1,107,2,709.5,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16449,Champions,0,6,2,707.69,,Insufficient Evidence,Insufficient,Inactive Customers,1,98,2,707.69,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14699,Champions,0,23,4,702.6,0.39655172413793105,Healthy,Moderate,Inactive Customers,1,115,2,285.06,,Insufficient Evidence,Insufficient,Deteriorated,False,-417.54
+12955,Champions,0,12,3,697.42,0.375,Healthy,Limited,Champions,0,44,5,1346.9199999999998,1.4666666666666666,Needs Attention,Moderate,Maintained Favourable,True,649.5
+16642,Champions,0,16,2,696.85,,Insufficient Evidence,Insufficient,Inactive Customers,1,108,2,696.85,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14853,Champions,0,20,3,695.0999999999999,0.12048192771084337,Healthy,Limited,Inactive Customers,1,112,2,533.7,,Insufficient Evidence,Insufficient,Deteriorated,False,-161.4
+17007,Champions,0,10,5,692.9,0.125,Healthy,Moderate,Champions,0,56,6,805.61,0.8888888888888888,Healthy,Moderate,Maintained Favourable,True,112.71
+18160,Champions,0,9,2,684.37,,Insufficient Evidence,Insufficient,Inactive Customers,1,101,2,684.37,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+15855,Champions,0,15,4,682.99,0.4411764705882353,Healthy,Limited,Champions,0,37,5,712.24,1.2982456140350878,Needs Attention,Moderate,Maintained Favourable,True,29.25
+13502,Champions,0,83,4,677.66,0.9021739130434783,Healthy,Moderate,Inactive Customers,1,175,3,369.76,2.482269503546099,At Risk,Limited,Deteriorated,True,-307.9
+13232,Champions,0,5,3,674.9,0.2127659574468085,Healthy,Limited,Champions,0,81,4,861.45,5.0625,Critical,Moderate,Maintained Favourable,True,186.55
+16226,Champions,0,12,5,672.1700000000001,0.38095238095238093,Healthy,Limited,Champions,0,104,5,672.1700000000001,3.3015873015873014,Critical,Limited,Maintained Favourable,True,0.0
+14423,Champions,0,27,2,671.81,,Insufficient Evidence,Insufficient,Inactive Customers,1,119,2,671.81,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12527,Champions,0,103,4,671.72,2.942857142857143,At Risk,Limited,Inactive Customers,1,195,2,284.92,,Insufficient Evidence,Insufficient,Deteriorated,False,-386.8
+17926,Champions,0,12,3,671.63,0.09195402298850575,Healthy,Limited,Champions,0,34,4,857.19,0.4857142857142857,Healthy,Limited,Maintained Favourable,True,185.56
+16188,Champions,0,35,3,671.57,0.38461538461538464,Healthy,Limited,Champions,0,42,4,860.83,0.49411764705882355,Healthy,Moderate,Maintained Favourable,True,189.26
+13398,Champions,0,1,2,670.34,,Insufficient Evidence,Insufficient,Inactive Customers,1,93,2,670.34,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16389,Champions,0,14,2,670.17,,Insufficient Evidence,Insufficient,Inactive Customers,1,106,2,670.17,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17817,Champions,0,86,5,670.17,2.324324324324324,At Risk,Moderate,Inactive Customers,1,178,5,670.17,4.8108108108108105,Critical,Moderate,Deteriorated,True,0.0
+16027,Champions,0,27,5,669.3100000000001,0.6428571428571429,Healthy,Limited,Champions,0,38,7,928.86,0.9382716049382716,Healthy,Moderate,Maintained Favourable,True,259.55
+13405,Champions,0,13,3,666.0500000000001,0.09386281588447654,Healthy,Limited,Inactive Customers,1,105,2,557.45,,Insufficient Evidence,Insufficient,Deteriorated,False,-108.6
+15938,Champions,0,10,8,665.53,0.2127659574468085,Healthy,Moderate,Champions,0,13,6,458.4,0.22033898305084745,Healthy,Moderate,Maintained Favourable,True,-207.13
+13292,Champions,0,93,4,665.14,1.1772151898734178,Needs Attention,Moderate,Inactive Customers,1,185,2,320.78999999999996,,Insufficient Evidence,Insufficient,Deteriorated,False,-344.35
+17615,Champions,0,12,5,664.5,0.24489795918367346,Healthy,Moderate,Champions,0,31,5,599.1,0.45255474452554745,Healthy,Moderate,Maintained Favourable,True,-65.4
+17375,Champions,0,8,4,660.55,0.11428571428571428,Healthy,Moderate,Champions,0,100,4,660.55,1.4285714285714286,Needs Attention,Moderate,Maintained Favourable,True,0.0
+13976,Champions,0,15,2,659.54,,Insufficient Evidence,Insufficient,Inactive Customers,1,107,1,357.98,,Insufficient Evidence,Insufficient,Deteriorated,False,-301.56
+14577,Champions,0,41,3,651.66,0.5061728395061729,Healthy,Limited,Champions,0,64,4,830.29,0.927536231884058,Healthy,Moderate,Maintained Favourable,True,178.63
+14859,Champions,0,13,2,648.76,,Insufficient Evidence,Insufficient,Inactive Customers,1,105,1,296.86,,Insufficient Evidence,Insufficient,Deteriorated,False,-351.9
+17345,Champions,0,5,5,648.04,0.029585798816568046,Healthy,Limited,Inactive Customers,1,97,3,423.72,,Insufficient Evidence,Insufficient,Deteriorated,False,-224.32
+13546,Champions,0,9,3,647.41,0.08035714285714286,Healthy,Limited,Inactive Customers,1,101,3,647.41,0.9017857142857143,Healthy,Limited,Deteriorated,True,0.0
+13474,Champions,0,45,3,646.59,0.3474903474903475,Healthy,Limited,Inactive Customers,1,137,2,295.99,,Insufficient Evidence,Insufficient,Deteriorated,False,-350.6
+18218,Champions,0,20,2,641.92,,Insufficient Evidence,Insufficient,Inactive Customers,1,112,2,641.92,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14512,Champions,0,41,3,640.66,0.2907801418439716,Healthy,Limited,Inactive Customers,1,88,3,592.29,0.8979591836734694,Healthy,Limited,Deteriorated,True,-48.37
+15648,Champions,0,13,2,639.5,,Insufficient Evidence,Insufficient,Inactive Customers,1,105,2,639.5,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14538,Champions,0,65,3,636.49,0.4513888888888889,Healthy,Limited,Inactive Customers,1,157,1,106.5,,Insufficient Evidence,Insufficient,Deteriorated,False,-529.99
+14264,Champions,0,54,3,632.25,0.5192307692307693,Healthy,Limited,Champions,0,55,4,850.52,0.6043956043956044,Healthy,Moderate,Maintained Favourable,True,218.27
+15508,Champions,0,28,3,629.11,3.5,Critical,Limited,Champions,0,90,6,1000.27,9.0,Critical,Moderate,Maintained Favourable,True,371.16
+16431,Champions,0,22,3,623.28,,Insufficient Evidence,Insufficient,Inactive Customers,1,114,3,623.28,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17176,Champions,0,10,2,615.98,,Insufficient Evidence,Insufficient,Inactive Customers,1,102,1,306.13,,Insufficient Evidence,Insufficient,Deteriorated,False,-309.85
+17639,Champions,0,85,6,615.17,0.9770114942528736,Healthy,Moderate,Inactive Customers,1,177,3,346.04,,Insufficient Evidence,Insufficient,Deteriorated,False,-269.13
+12601,Champions,0,13,5,613.16,0.2653061224489796,Healthy,Moderate,Champions,0,90,6,681.26,1.836734693877551,Needs Attention,Moderate,Maintained Favourable,True,68.1
+17214,Champions,0,58,4,611.97,1.3488372093023255,Needs Attention,Moderate,Inactive Customers,1,150,4,611.97,3.488372093023256,Critical,Moderate,Deteriorated,True,0.0
+15304,Champions,0,27,6,606.75,1.08,Needs Attention,Moderate,Champions,0,65,7,717.0500000000001,1.6666666666666667,Needs Attention,Moderate,Maintained Favourable,True,110.3
+14681,Champions,0,20,2,602.1500000000001,,Insufficient Evidence,Insufficient,Inactive Customers,1,112,2,602.1500000000001,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13549,Champions,0,1,4,600.15,0.024390243902439025,Healthy,Limited,Champions,0,43,6,849.65,1.048780487804878,Needs Attention,Limited,Maintained Favourable,True,249.5
+12891,Champions,0,29,7,598.0,0.6823529411764706,Healthy,Limited,Inactive Customers,1,86,4,399.0,1.1944444444444444,Needs Attention,Moderate,Deteriorated,True,-199.0
+15424,Champions,0,63,3,597.78,,Insufficient Evidence,Insufficient,Inactive Customers,1,155,3,597.78,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12987,Champions,0,6,2,597.13,,Insufficient Evidence,Insufficient,Inactive Customers,1,98,2,597.13,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14289,Champions,0,8,3,594.22,0.17777777777777778,Healthy,Limited,Champions,0,35,5,832.78,0.8333333333333334,Healthy,Moderate,Maintained Favourable,True,238.56
+12790,Champions,0,1,2,591.85,,Insufficient Evidence,Insufficient,Inactive Customers,1,93,2,591.85,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+14931,Champions,0,15,2,586.0,,Insufficient Evidence,Insufficient,Inactive Customers,1,107,2,586.0,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+12993,Champions,0,16,4,583.72,0.13445378151260504,Healthy,Limited,Champions,0,21,5,780.8199999999999,0.23076923076923078,Healthy,Moderate,Maintained Favourable,True,197.1
+15759,Champions,0,27,5,578.0,0.38571428571428573,Healthy,Moderate,Inactive Customers,1,119,3,253.04,1.7,Needs Attention,Limited,Deteriorated,True,-324.96
+13487,Champions,0,22,3,576.32,0.1506849315068493,Healthy,Limited,Inactive Customers,1,114,2,408.8,,Insufficient Evidence,Insufficient,Deteriorated,False,-167.52
+14583,Champions,0,14,3,570.38,0.08536585365853659,Healthy,Limited,Champions,0,45,5,917.62,2.1951219512195124,At Risk,Limited,Maintained Favourable,True,347.24
+13223,Champions,0,9,4,566.4000000000001,0.08571428571428572,Healthy,Moderate,Inactive Customers,1,101,3,364.8,0.905829596412556,Healthy,Limited,Deteriorated,True,-201.6
+13573,Champions,0,62,4,564.19,0.6326530612244898,Healthy,Limited,Inactive Customers,1,154,4,564.19,1.5714285714285714,Needs Attention,Limited,Deteriorated,True,0.0
+14342,Champions,0,19,3,559.48,0.1450381679389313,Healthy,Limited,Champions,0,38,3,508.34000000000003,0.2576271186440678,Healthy,Limited,Maintained Favourable,True,-51.14
+16696,Champions,0,12,3,558.9000000000001,0.5333333333333333,Healthy,Limited,Champions,0,36,4,657.9000000000001,1.0285714285714285,Needs Attention,Moderate,Maintained Favourable,True,99.0
+17955,Champions,0,7,4,557.3,0.6666666666666666,Healthy,Limited,Champions,0,99,4,557.3,9.428571428571429,Critical,Limited,Maintained Favourable,True,0.0
+12787,Champions,0,1,2,556.62,,Insufficient Evidence,Insufficient,Inactive Customers,1,93,2,556.62,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+13417,Champions,0,14,3,550.26,,Insufficient Evidence,Insufficient,Inactive Customers,1,106,1,236.0,,Insufficient Evidence,Insufficient,Deteriorated,False,-314.26
+17572,Champions,0,47,6,547.0,1.0681818181818181,Needs Attention,Moderate,Inactive Customers,1,139,5,507.85,4.711864406779661,Critical,Limited,Deteriorated,True,-39.15
+14191,Champions,0,8,3,546.1,0.08205128205128205,Healthy,Limited,Champions,0,9,8,2375.26,0.42857142857142855,Healthy,Limited,Maintained Favourable,True,1829.16
+17871,Champions,0,13,3,545.41,0.12560386473429952,Healthy,Limited,Inactive Customers,1,105,3,545.41,1.0144927536231885,Needs Attention,Limited,Deteriorated,True,0.0
+15754,Champions,0,55,3,544.02,0.43478260869565216,Healthy,Limited,Inactive Customers,1,147,1,91.8,,Insufficient Evidence,Insufficient,Deteriorated,False,-452.22
+16418,Champions,0,35,3,543.53,0.35714285714285715,Healthy,Limited,Inactive Customers,1,127,3,543.53,1.2959183673469388,Needs Attention,Limited,Deteriorated,True,0.0
+14504,Champions,0,52,3,542.71,2.9714285714285715,At Risk,Limited,Inactive Customers,1,144,3,542.71,8.228571428571428,Critical,Limited,Deteriorated,True,0.0
+13427,Champions,0,24,3,542.4300000000001,0.14814814814814814,Healthy,Limited,Inactive Customers,1,21,2,464.86,,Insufficient Evidence,Insufficient,Deteriorated,False,-77.57
+17580,Champions,0,61,5,541.02,1.326086956521739,Needs Attention,Moderate,Inactive Customers,1,153,5,541.02,3.3260869565217392,Critical,Moderate,Deteriorated,True,0.0
+17323,Champions,0,24,4,536.37,0.3116883116883117,Healthy,Moderate,Champions,0,25,5,662.44,0.3968253968253968,Healthy,Moderate,Maintained Favourable,True,126.07
+13258,Champions,0,14,3,535.4699999999999,0.14358974358974358,Healthy,Limited,Inactive Customers,1,106,3,535.4699999999999,1.087179487179487,Needs Attention,Limited,Deteriorated,True,0.0
+15717,Champions,0,43,4,533.5,0.6056338028169014,Healthy,Moderate,Inactive Customers,1,135,2,302.1,,Insufficient Evidence,Insufficient,Deteriorated,False,-231.4
+14616,Champions,0,51,5,527.78,0.9272727272727272,Healthy,Moderate,Inactive Customers,1,143,4,485.28000000000003,3.4047619047619047,Critical,Moderate,Deteriorated,True,-42.5
+14201,Champions,0,24,4,526.41,0.48,Healthy,Moderate,Champions,0,50,6,683.39,1.3513513513513513,Needs Attention,Moderate,Maintained Favourable,True,156.98
+14738,Champions,0,8,4,525.69,0.26666666666666666,Healthy,Moderate,Champions,0,34,5,757.6500000000001,0.7083333333333334,Healthy,Moderate,Maintained Favourable,True,231.96
+12897,Champions,0,13,4,514.25,0.13402061855670103,Healthy,Moderate,Inactive Customers,1,105,3,410.1,1.1864406779661016,Needs Attention,Limited,Deteriorated,True,-104.15
+16949,Champions,0,27,3,505.75,0.5510204081632653,Healthy,Limited,Champions,0,86,4,893.75,2.388888888888889,At Risk,Moderate,Maintained Favourable,True,388.0
+15881,Champions,0,121,5,501.39000000000004,4.653846153846154,Critical,Limited,Inactive Customers,1,213,5,501.39000000000004,8.192307692307692,Critical,Limited,Deteriorated,True,0.0
+17362,Champions,0,48,3,501.17,0.5962732919254659,Healthy,Limited,Inactive Customers,1,140,3,501.17,1.7391304347826086,Needs Attention,Limited,Deteriorated,True,0.0
+16023,Champions,0,1,2,500.69,,Insufficient Evidence,Insufficient,Inactive Customers,1,93,2,500.69,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+17746,Champions,0,49,3,499.59999999999997,,Insufficient Evidence,Insufficient,Inactive Customers,1,141,1,110.25,,Insufficient Evidence,Insufficient,Deteriorated,False,-389.35
+14871,Champions,0,64,4,493.32,0.6095238095238096,Healthy,Moderate,Inactive Customers,1,79,3,335.3,0.8681318681318682,Healthy,Limited,Deteriorated,True,-158.02
+17888,Champions,0,21,12,483.13,0.9545454545454546,Healthy,Moderate,Champions,0,62,9,440.90000000000003,1.5308641975308641,Needs Attention,Moderate,Maintained Favourable,True,-42.23
+13856,Champions,0,12,5,478.84,0.34782608695652173,Healthy,Limited,Champions,0,69,4,497.08000000000004,3.45,Critical,Limited,Maintained Favourable,True,18.24
+13642,Champions,0,24,4,472.2,,Insufficient Evidence,Insufficient,Inactive Customers,1,116,4,472.2,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+18078,Champions,0,26,3,469.31,0.25,Healthy,Limited,Inactive Customers,1,118,3,469.31,1.1346153846153846,Needs Attention,Limited,Deteriorated,True,0.0
+12999,Champions,0,5,3,455.88,0.20408163265306123,Healthy,Limited,Inactive Customers,1,97,3,455.88,3.9591836734693877,Critical,Limited,Deteriorated,True,0.0
+16647,Champions,0,13,3,455.59,0.07647058823529412,Healthy,Limited,Inactive Customers,1,70,3,397.77,0.5128205128205128,Healthy,Limited,Deteriorated,True,-57.82
+15134,Champions,0,22,4,447.75,0.5365853658536586,Healthy,Moderate,Champions,0,28,6,823.16,0.6829268292682927,Healthy,Moderate,Maintained Favourable,True,375.41
+13544,Champions,0,49,4,445.83,0.310126582278481,Healthy,Limited,Inactive Customers,1,141,2,284.46,,Insufficient Evidence,Insufficient,Deteriorated,False,-161.37
+17114,Champions,0,17,4,444.44,0.4146341463414634,Healthy,Moderate,Champions,0,39,6,601.9399999999999,0.9512195121951219,Healthy,Strong,Maintained Favourable,True,157.5
+13711,Champions,0,27,3,432.14000000000004,,Insufficient Evidence,Insufficient,Inactive Customers,1,119,3,432.14000000000004,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+16356,Champions,0,6,6,415.87,0.08053691275167785,Healthy,Moderate,Inactive Customers,1,98,4,317.57,1.96,Needs Attention,Moderate,Deteriorated,True,-98.3
+17765,Champions,0,19,3,414.67,0.15966386554621848,Healthy,Limited,Champions,0,59,4,524.0,1.1346153846153846,Needs Attention,Moderate,Maintained Favourable,True,109.33
+18048,Champions,0,12,3,394.93,,Insufficient Evidence,Insufficient,Inactive Customers,1,104,2,172.29000000000002,,Insufficient Evidence,Insufficient,Deteriorated,False,-222.64
+16998,Champions,0,13,4,394.1,0.10833333333333334,Healthy,Limited,Champions,0,50,5,402.0,0.5,Healthy,Moderate,Maintained Favourable,True,7.9
+12547,Champions,0,6,3,383.58,0.039603960396039604,Healthy,Limited,Inactive Customers,1,98,2,207.79999999999998,,Insufficient Evidence,Insufficient,Deteriorated,False,-175.78
+14353,Champions,0,24,3,376.5,0.2222222222222222,Healthy,Limited,Inactive Customers,1,116,3,376.5,1.0740740740740742,Needs Attention,Limited,Deteriorated,True,0.0
+17912,Champions,0,119,6,374.55,15.866666666666667,Critical,Limited,Inactive Customers,1,211,6,374.55,28.133333333333333,Critical,Limited,Deteriorated,True,0.0
+16832,Champions,0,12,4,355.11,0.4,Healthy,Limited,Champions,0,85,5,417.61,3.4693877551020407,Critical,Limited,Maintained Favourable,True,62.5
+12654,Champions,0,6,3,337.75,,Insufficient Evidence,Insufficient,Inactive Customers,1,98,3,337.75,,Insufficient Evidence,Insufficient,Deteriorated,False,0.0
+15724,Champions,0,10,3,310.85,0.10050251256281408,Healthy,Limited,Inactive Customers,1,102,3,310.85,1.0251256281407035,Needs Attention,Limited,Deteriorated,True,0.0

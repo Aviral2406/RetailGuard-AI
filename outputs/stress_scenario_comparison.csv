@@ -1,0 +1,8 @@
+scenario_id,scenario_label,category,description,status,unavailable_reason,eligible_customers,selected_customers,baseline_overlap,baseline_overlap_pct,jaccard_similarity,intersection_count,union_count
+S1_baseline,S1: Baseline Policy,baseline,"Standard dedup, gross positive spend, uncapped monetary, default weights (40/25/20/15), Limited+ evidence, ratio >= 2.0",evaluated,,812,333,1.0,100.0,1.0,333,333
+S2_alt_duplicates,S2: Keep Exact Duplicates,data_cleaning,Retains exact duplicate rows in raw transactions before RFM and risk recalculation,evaluated,,812,333,0.993993993993994,99.4,0.9881,331,335
+S3_net_spending,S3: Net Signed Spending,data_cleaning,Uses signed net customer spending (gross minus cancellations/adjustments) for Monetary & AOV,evaluated,,809,333,0.972972972972973,97.3,0.9474,324,342
+S4_outlier_cap,S4: Line Outlier Cap (99.9%),data_cleaning,Winsorizes positive line revenue at 99.9th percentile (£870.61) without deleting wholesale customers,evaluated,,812,333,0.996996996996997,99.7,0.994,332,334
+S5_weights_value,S5: Value-Heavy Weights,priority_weights,Emphasizes Monetary (35%) and AOV (30%) over Inactivity (20%) and Frequency (15%),evaluated,,812,333,0.8438438438438438,84.38,0.7299,281,385
+S6_weights_inactivity,S6: Inactivity-Heavy Weights,priority_weights,"Emphasizes Inactivity (65%) over AOV (15%), Monetary (10%), and Frequency (10%)",evaluated,,812,333,0.7717717717717718,77.18,0.6284,257,409
+S7_stricter_thresholds,S7: Stricter Eligibility,eligibility,Requires Moderate/Strong evidence and InactivityRatio >= 2.5,evaluated,,354,333,0.5735735735735735,57.36,0.4021,191,475
