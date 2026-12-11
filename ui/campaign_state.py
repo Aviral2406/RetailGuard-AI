@@ -193,14 +193,26 @@ def run_stress_test_for_applied() -> None:
     fp = st.session_state["applied_fingerprint"]
     valid_tx = load_valid_transactions_cached(processed_cache_mtime())
     effective_var_budget = max(0.0, float(cfg["budget_gbp"]) - float(cfg.get("fixed_cost_gbp", 0.0)))
-    s_res = run_decision_stress_test(
-        risk_df=risk_df,
-        valid_tx=valid_tx if valid_tx is not None else pd.DataFrame(),
-        raw_tx=pd.DataFrame() if valid_tx is None else None,
-        budget_gbp=effective_var_budget,
-        contact_cost_gbp=cfg["contact_cost_gbp"],
-        write_outputs=False,
-    )
+    use_cloud = (ROOT / "data" / "cloud" / "stress_scenario_features.parquet").exists()
+    if use_cloud:
+        s_res = run_decision_stress_test(
+            risk_df=risk_df,
+            valid_tx=None,
+            raw_tx=None,
+            budget_gbp=effective_var_budget,
+            contact_cost_gbp=cfg["contact_cost_gbp"],
+            write_outputs=False,
+        )
+    else:
+        valid_tx = load_valid_transactions_cached(processed_cache_mtime())
+        s_res = run_decision_stress_test(
+            risk_df=risk_df,
+            valid_tx=valid_tx if valid_tx is not None else pd.DataFrame(),
+            raw_tx=pd.DataFrame() if valid_tx is None else None,
+            budget_gbp=effective_var_budget,
+            contact_cost_gbp=cfg["contact_cost_gbp"],
+            write_outputs=False,
+        )
     s_res["fingerprint"] = fp
     st.session_state["stress_result"] = s_res
     refresh_actions_from_state()

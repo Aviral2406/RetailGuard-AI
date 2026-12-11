@@ -105,7 +105,7 @@ def _render_sidebar() -> None:
             "00  Editorial Home",
             key="nav_landing",
             type="primary" if active_page == "Landing" else "secondary",
-            use_container_width=True,
+            width='stretch',
         ):
             st.session_state["page"] = "Landing"
             st.rerun()
@@ -120,7 +120,7 @@ def _render_sidebar() -> None:
                     label,
                     key=f"nav_{page_name}",
                     type="primary" if is_active else "secondary",
-                    use_container_width=True,
+                    width='stretch',
                 ):
                     st.session_state["page"] = page_name
                     st.rerun()

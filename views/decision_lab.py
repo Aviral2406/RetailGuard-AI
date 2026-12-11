@@ -83,12 +83,12 @@ def render() -> None:
 
         b_apply, b_reset, _ = st.columns([2.5, 2, 5])
         with b_apply:
-            if st.button("Apply Campaign Settings", type="primary", key="dl_apply", use_container_width=True):
+            if st.button("Apply Campaign Settings", type="primary", key="dl_apply", width='stretch'):
                 with st.spinner("Recalculating targeting, financial simulation, and actions..."):
                     apply_campaign_settings(draft)
                 st.rerun()
         with b_reset:
-            if st.button("Reset Defaults", key="dl_reset", use_container_width=True):
+            if st.button("Reset Defaults", key="dl_reset", width='stretch'):
                 st.session_state["draft_config"] = default_campaign_config()
                 apply_campaign_settings(st.session_state["draft_config"])
                 st.rerun()
@@ -120,7 +120,7 @@ def render() -> None:
                 "PriorityRank", "CustomerID", "RFMSegment", "Monetary", "AverageOrderValue",
                 "InactivityRatio", "RiskCategory", "EvidenceLevel", "PriorityScore", "SelectionReason",
             ]
-            st.dataframe(format_display_df(targets_df[[c for c in show_cols if c in targets_df.columns]].head(100)), use_container_width=True, hide_index=True)
+            st.dataframe(format_display_df(targets_df[[c for c in show_cols if c in targets_df.columns]].head(100)), width='stretch', hide_index=True)
         else:
             st.warning("Zero customers selected under current budget/eligibility settings.")
 
@@ -152,10 +152,10 @@ def render() -> None:
         with s4:
             metric_block("Unstable Targets (<50%)", f"{sc.get('Unstable', 0):,}", "Manual review advised", status_cls="rg-status-warn")
 
-        st.plotly_chart(chart_stress_overlap(s_res["scenario_comparison"], theme_mode), use_container_width=True, key="dl_stress_chart")
+        st.plotly_chart(chart_stress_overlap(s_res["scenario_comparison"], theme_mode), width='stretch', key="dl_stress_chart")
         st.dataframe(
             format_display_df(s_res["scenario_comparison"][["scenario_label", "status", "eligible_customers", "selected_customers", "baseline_overlap_pct", "jaccard_similarity"]]),
-            use_container_width=True,
+            width='stretch',
             hide_index=True,
         )
         if ss.get("scenarios_unavailable"):
@@ -194,12 +194,12 @@ def render() -> None:
                 f"- **Max Break-Even Discount (at assumed conv):** {f'{max_d*100:.2f}%' if max_d is not None else 'N/A'}"
             )
         with f_r:
-            st.plotly_chart(chart_discount_sensitivity_heatmap(d_res["sensitivity"], theme_mode), use_container_width=True, key="dl_sens_heat")
+            st.plotly_chart(chart_discount_sensitivity_heatmap(d_res["sensitivity"], theme_mode), width='stretch', key="dl_sens_heat")
 
         st.markdown("**Conservative / Expected / Optimistic Scenarios (Hypothetical — no probabilities assigned)**")
         st.dataframe(
             format_display_df(d_res["scenarios"][["scenario_name", "incremental_conversion_rate", "expected_incremental_buyers", "incremental_sales_gbp", "estimated_contribution_gbp", "financial_safety_status"]]),
-            use_container_width=True,
+            width='stretch',
             hide_index=True,
         )
         st.caption("Disclaimer: Results are hypothetical user-supplied assumptions, not verified profit or predicted campaign lift.")
@@ -212,7 +212,7 @@ def render() -> None:
     if a_res and not a_res["actions"].empty:
         st.dataframe(
             format_display_df(a_res["actions"][["ActionID", "ActionType", "ActionStatus", "Priority", "TriggeringCondition", "RecommendedAction"]].head(12)),
-            use_container_width=True,
+            width='stretch',
             hide_index=True,
         )
 
@@ -230,7 +230,7 @@ def render() -> None:
                 file_name="campaign_targets.csv",
                 mime="text/csv",
                 key="dl_export_targets",
-                use_container_width=True,
+                width='stretch',
             )
     with e2:
         st.download_button(
@@ -239,7 +239,7 @@ def render() -> None:
             file_name="retailguard_decision_report.md",
             mime="text/markdown",
             key="dl_export_md",
-            use_container_width=True,
+            width='stretch',
         )
     with e3:
         st.download_button(
@@ -248,9 +248,9 @@ def render() -> None:
             file_name="retailguard_decision_report.html",
             mime="text/html",
             key="dl_export_html",
-            use_container_width=True,
+            width='stretch',
         )
     with e4:
-        if st.button("Open Action Centre", type="primary", key="dl_open_actions", use_container_width=True):
+        if st.button("Open Action Centre", type="primary", key="dl_open_actions", width='stretch'):
             st.session_state["page"] = "Action Centre"
             st.rerun()

@@ -224,6 +224,24 @@ def test_discount_simulator_math_and_edge_cases():
     assert sim_insuff["targeted_customers"] == 0
     assert sim_insuff["financial_safety_status"] == "Insufficient inputs"
 
+    # Fixed cost exceeding available budget
+    sim_fixed_exceed = simulate_campaign_economics(500.0, 10.0, 50, 100.0, 0.3, 0.1, 0.1, fixed_cost_gbp=600.0)
+    assert sim_fixed_exceed["targeted_customers"] == 0
+    assert sim_fixed_exceed["financial_safety_status"] == "Insufficient inputs"
+
+
+def test_cloud_stress_features_and_timeline_loading():
+    cloud_stress = ROOT / "data" / "cloud" / "stress_scenario_features.parquet"
+    cloud_daily = ROOT / "data" / "cloud" / "customer_daily_purchases.parquet"
+    if cloud_stress.exists():
+        res = run_decision_stress_test(budget_gbp=2000.0, contact_cost_gbp=15.0, write_outputs=False, allow_cloud_cache=True)
+        assert res["summary"]["scenarios_evaluated"] == 7
+        assert res["summary"]["scenarios_unavailable"] == []
+    if cloud_daily.exists():
+        daily = pd.read_parquet(cloud_daily)
+        assert {"CustomerID", "PurchaseDate", "Revenue"}.issubset(set(daily.columns))
+        assert len(daily) > 0
+
 
 def test_action_engine_rules_and_optional_missing():
     df = _synth_risk_df()
@@ -265,6 +283,7 @@ if __name__ == "__main__":
         test_weight_normalization_and_deterministic_ranking,
         test_decision_stress_metrics_and_missing_scenarios,
         test_discount_simulator_math_and_edge_cases,
+        test_cloud_stress_features_and_timeline_loading,
         test_action_engine_rules_and_optional_missing,
     ]
     for fn in tests:

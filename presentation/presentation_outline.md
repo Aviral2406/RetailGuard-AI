@@ -46,3 +46,10 @@
 ## Slide 10: Limitations & Future Scope
 - **Honest Limitations:** No product cost or campaign-response labels in dataset; heuristics ≠ churn probabilities; simulations are hypothetical.
 - **Future Scope:** Uplift modeling with real response logs, survival analysis, automated warehouse sync.
+
+---
+
+## Suggested 3-Member Team Presentation Split
+- **Member 1 (Data & ML):** Slides 1–3, 5–6 (Problem, Dataset, Preprocessing, RFM K-Means, Honest Historical Replay).
+- **Member 2 (Decision Reliability Engine):** Slides 4, 7, 9 (USP, Budget Optimizer, 7-Scenario Stress Test, Discount Simulator, Live Decision Lab Demo).
+- **Member 3 (BI, Architecture & Impact):** Slides 8, 10 (Revenue Leakage, Migration, Market Basket, Forecasting, Cloud Architecture, Limitations & Future Scope).

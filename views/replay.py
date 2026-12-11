@@ -63,15 +63,15 @@ def render() -> None:
     available_ks = sorted(comp_df["actual_k"].dropna().astype(int).unique().tolist())
     sel_k = st.select_slider("Inspect Top-K Flagged Customers", options=available_ks, value=available_ks[-1], key="rep_k_slider")
     k_sub = comp_df.loc[comp_df["actual_k"] == sel_k, ["method", "precision_at_k", "recall_at_k", "lift_at_k", "true_non_return", "false_alarm_returned"]]
-    st.dataframe(format_display_df(k_sub), use_container_width=True, hide_index=True)
+    st.dataframe(format_display_df(k_sub), width='stretch', hide_index=True)
 
     ch1, ch2 = st.columns(2, gap="large")
     with ch1:
-        st.plotly_chart(chart_replay_comparison(comp_df, "precision_at_k", "Precision@K by ranking method", theme_mode), use_container_width=True, key="rep_prec")
+        st.plotly_chart(chart_replay_comparison(comp_df, "precision_at_k", "Precision@K by ranking method", theme_mode), width='stretch', key="rep_prec")
     with ch2:
-        st.plotly_chart(chart_replay_comparison(comp_df, "lift_at_k", "Lift@K vs population non-return rate", theme_mode), use_container_width=True, key="rep_lift")
+        st.plotly_chart(chart_replay_comparison(comp_df, "lift_at_k", "Lift@K vs population non-return rate", theme_mode), width='stretch', key="rep_lift")
 
     if replay_df is not None and not replay_df.empty:
         st.markdown('<hr class="rg-rule">', unsafe_allow_html=True)
         section_header("02 / HISTORICAL CUSTOMER OUTCOMES", "Sample of validated customers")
-        st.dataframe(format_display_df(replay_df.sort_values("PersonalizedRiskRank").head(100)), use_container_width=True, hide_index=True)
+        st.dataframe(format_display_df(replay_df.sort_values("PersonalizedRiskRank").head(100)), width='stretch', hide_index=True)

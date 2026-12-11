@@ -362,11 +362,16 @@ def chart_forecast_holdout(fc_df: pd.DataFrame, theme_mode: str) -> go.Figure:
 
 def chart_customer_timeline(cust_tx: pd.DataFrame, ref_date: str, theme_mode: str) -> go.Figure:
     t = get_tokens(theme_mode)
-    daily = cust_tx.groupby(cust_tx["InvoiceDate"].dt.normalize())["Revenue"].sum().reset_index()
+    if "PurchaseDate" in cust_tx.columns:
+        daily = cust_tx.loc[:, ["PurchaseDate", "Revenue"]].copy()
+        daily["PurchaseDate"] = pd.to_datetime(daily["PurchaseDate"])
+    else:
+        daily = cust_tx.groupby(cust_tx["InvoiceDate"].dt.normalize())["Revenue"].sum().reset_index()
+        daily = daily.rename(columns={"InvoiceDate": "PurchaseDate"})
     fig = go.Figure()
     fig.add_trace(
         go.Bar(
-            x=daily["InvoiceDate"],
+            x=daily["PurchaseDate"],
             y=daily["Revenue"],
             marker_color=t["cobalt"],
             name="Purchase day spend",

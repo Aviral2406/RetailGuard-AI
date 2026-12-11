@@ -29,7 +29,7 @@ sys.path.insert(0, str(ROOT / "src"))
 from action_engine import generate_recommended_actions  # noqa: E402
 from budget_optimizer import DEFAULT_ASSUMPTIONS, _json_dump_strict, run_budget_optimizer  # noqa: E402
 from customer_migration import run_customer_migration  # noqa: E402
-from decision_stress import run_decision_stress_test  # noqa: E402
+from decision_stress import export_cloud_artifacts, run_decision_stress_test  # noqa: E402
 from discount_simulator import DEFAULT_SIMULATION_ASSUMPTIONS, run_discount_simulator  # noqa: E402
 from market_basket import run_market_basket  # noqa: E402
 from retail_analysis import (  # noqa: E402
@@ -196,6 +196,8 @@ def run_advanced(
             contact_cost_gbp=contact_cost_gbp,
         )
         results["decision_stress"] = s_res["summary"]
+        cloud_meta = export_cloud_artifacts(risk_df=risk_df, valid_tx=valid_tx)
+        log.info("Exported compact cloud artifacts: %s", cloud_meta)
 
         log.info("Phase 2.3 — Discount Safety Simulator")
         d_res = run_discount_simulator(

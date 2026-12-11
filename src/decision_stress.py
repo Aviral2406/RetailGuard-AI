@@ -44,6 +44,11 @@ from retail_analysis import (
 
 log = logging.getLogger("retailguard")
 
+CLOUD_DIR = Path(__file__).resolve().parents[1] / "data" / "cloud"
+CLOUD_STRESS_PATH = CLOUD_DIR / "stress_scenario_features.parquet"
+CLOUD_TIMELINE_PATH = CLOUD_DIR / "customer_daily_purchases.parquet"
+CLOUD_META_PATH = CLOUD_DIR / "cloud_meta.json"
+
 STABLE_THRESHOLD = 0.80
 MODERATE_THRESHOLD = 0.50
 
@@ -150,6 +155,81 @@ def _build_s4_outlier_cap_risk(
     return df, cap_val
 
 
+def export_cloud_artifacts(
+    risk_df: pd.DataFrame | None = None,
+    valid_tx: pd.DataFrame | None = None,
+    raw_tx: pd.DataFrame | None = None,
+    cloud_dir: Path = CLOUD_DIR,
+) -> dict[str, Any]:
+    """Export compact Parquet artifacts (<1 MB) for Streamlit Community Cloud.
+
+    Produces:
+    - stress_scenario_features.parquet: customer-level features for S2, S3, S4
+    - customer_daily_purchases.parquet: daily purchase totals per CustomerID
+    - cloud_meta.json: metadata including S4 line-cap threshold
+    """
+    if risk_df is None:
+        risk_df = pd.read_csv(OUT_DIR / "customer_risk.csv")
+    if valid_tx is None:
+        all_tx = read_dataframe(PROCESSED_DIR / "transactions.parquet")
+        valid_tx = all_tx.loc[all_tx["IsValidRecord"]]
+    if raw_tx is None:
+        raw_tx = read_dataframe(PROCESSED_DIR / "transactions_raw.parquet")
+
+    ref_date = pd.Timestamp(risk_df["AnalysisReferenceDate"].iloc[0])
+    keep_cols = [
+        "CustomerID",
+        "RFMSegment",
+        "Recency",
+        "Frequency",
+        "Monetary",
+        "AverageOrderValue",
+        "InactivityRatio",
+        "RiskScore",
+        "RiskCategory",
+        "EvidenceLevel",
+    ]
+
+    s2_risk = _build_s2_alt_duplicates_risk(raw_tx, risk_df, ref_date).loc[:, keep_cols].copy()
+    s2_risk["ScenarioID"] = "S2_alt_duplicates"
+
+    s3_risk = _build_s3_net_spending_risk(valid_tx, risk_df).loc[:, keep_cols].copy()
+    s3_risk["ScenarioID"] = "S3_net_spending"
+
+    s4_risk, cap_val = _build_s4_outlier_cap_risk(valid_tx, risk_df, cap_quantile=0.999)
+    s4_risk = s4_risk.loc[:, keep_cols].copy()
+    s4_risk["ScenarioID"] = "S4_outlier_cap"
+
+    stress_cloud = pd.concat([s2_risk, s3_risk, s4_risk], ignore_index=True)
+    stress_cloud["CustomerID"] = stress_cloud["CustomerID"].astype("int32")
+
+    ident = valid_tx.loc[
+        valid_tx["PositivePurchaseFlag"] & ~valid_tx["IsMissingCustomer"],
+        ["CustomerID", "InvoiceDate", "Revenue"],
+    ].copy()
+    ident["PurchaseDate"] = ident["InvoiceDate"].dt.normalize()
+    daily = ident.groupby(["CustomerID", "PurchaseDate"], as_index=False)["Revenue"].sum()
+    daily["CustomerID"] = daily["CustomerID"].astype("int32")
+
+    cloud_dir.mkdir(parents=True, exist_ok=True)
+    stress_path = cloud_dir / "stress_scenario_features.parquet"
+    timeline_path = cloud_dir / "customer_daily_purchases.parquet"
+    meta_path = cloud_dir / "cloud_meta.json"
+
+    stress_cloud.to_parquet(stress_path, index=False)
+    daily.to_parquet(timeline_path, index=False)
+    meta = {
+        "reference_date": str(ref_date.date()),
+        "s4_line_cap_gbp": float(cap_val),
+        "stress_rows": int(len(stress_cloud)),
+        "timeline_rows": int(len(daily)),
+        "stress_bytes": int(stress_path.stat().st_size),
+        "timeline_bytes": int(timeline_path.stat().st_size),
+    }
+    _json_dump_strict(meta_path, meta)
+    return meta
+
+
 def make_stress_charts(
     scenario_df: pd.DataFrame,
     stability_df: pd.DataFrame,
@@ -215,6 +295,7 @@ def run_decision_stress_test(
     budget_gbp: float = DEFAULT_ASSUMPTIONS["budget_gbp"],
     contact_cost_gbp: float = DEFAULT_ASSUMPTIONS["contact_cost_gbp"],
     write_outputs: bool = True,
+    allow_cloud_cache: bool = True,
 ) -> dict[str, Any]:
     """Run all 7 decision stress-test scenarios and compute customer stability."""
     if risk_df is None:
@@ -223,13 +304,31 @@ def run_decision_stress_test(
             raise FileNotFoundError(f"Missing {risk_path}; run Phase 1 first.")
         risk_df = pd.read_csv(risk_path)
 
-    if valid_tx is None:
+    explicit_empty_tx = (
+        valid_tx is not None and valid_tx.empty and raw_tx is not None and raw_tx.empty
+    )
+
+    cloud_stress_df: pd.DataFrame | None = None
+    cloud_cap_val: float | None = None
+    if allow_cloud_cache and not explicit_empty_tx and CLOUD_STRESS_PATH.exists():
+        try:
+            cloud_stress_df = pd.read_parquet(CLOUD_STRESS_PATH)
+            if CLOUD_META_PATH.exists():
+                import json
+
+                cloud_cap_val = json.loads(CLOUD_META_PATH.read_text(encoding="utf-8")).get("s4_line_cap_gbp")
+        except Exception as exc:
+            log.warning("Could not load cloud stress features: %s", exc)
+            cloud_stress_df = None
+
+    # Only load heavy local transaction caches if cloud features are unavailable
+    if valid_tx is None and cloud_stress_df is None:
         tx_path = PROCESSED_DIR / "transactions.parquet"
         if tx_path.exists() or tx_path.with_suffix(".pkl").exists():
             all_tx = read_dataframe(tx_path)
             valid_tx = all_tx.loc[all_tx["IsValidRecord"]]
 
-    if raw_tx is None:
+    if raw_tx is None and cloud_stress_df is None:
         raw_path = PROCESSED_DIR / "transactions_raw.parquet"
         if raw_path.exists() or raw_path.with_suffix(".pkl").exists():
             try:
@@ -327,6 +426,19 @@ def run_decision_stress_test(
             s2_ids,
             s2_elig_n,
         )
+    elif cloud_stress_df is not None and "S2_alt_duplicates" in set(cloud_stress_df["ScenarioID"]):
+        log.info("Stress test S2: using compact cloud customer features")
+        s2_risk = cloud_stress_df.loc[cloud_stress_df["ScenarioID"] == "S2_alt_duplicates"].copy()
+        _, s2_ids, s2_elig_n = _select_from_risk(s2_risk, budget_gbp=budget_gbp, contact_cost_gbp=contact_cost_gbp)
+        _record(
+            "S2_alt_duplicates",
+            "S2: Keep Exact Duplicates",
+            "data_cleaning",
+            "Retains exact duplicate rows in raw transactions before RFM and risk recalculation",
+            "evaluated",
+            s2_ids,
+            s2_elig_n,
+        )
     else:
         _record(
             "S2_alt_duplicates",
@@ -341,6 +453,19 @@ def run_decision_stress_test(
     if valid_tx is not None and not valid_tx.empty:
         log.info("Stress test S3: recalculating net customer spending")
         s3_risk = _build_s3_net_spending_risk(valid_tx, risk_df)
+        _, s3_ids, s3_elig_n = _select_from_risk(s3_risk, budget_gbp=budget_gbp, contact_cost_gbp=contact_cost_gbp)
+        _record(
+            "S3_net_spending",
+            "S3: Net Signed Spending",
+            "data_cleaning",
+            "Uses signed net customer spending (gross minus cancellations/adjustments) for Monetary & AOV",
+            "evaluated",
+            s3_ids,
+            s3_elig_n,
+        )
+    elif cloud_stress_df is not None and "S3_net_spending" in set(cloud_stress_df["ScenarioID"]):
+        log.info("Stress test S3: using compact cloud customer features")
+        s3_risk = cloud_stress_df.loc[cloud_stress_df["ScenarioID"] == "S3_net_spending"].copy()
         _, s3_ids, s3_elig_n = _select_from_risk(s3_risk, budget_gbp=budget_gbp, contact_cost_gbp=contact_cost_gbp)
         _record(
             "S3_net_spending",
@@ -371,6 +496,20 @@ def run_decision_stress_test(
             "S4: Line Outlier Cap (99.9%)",
             "data_cleaning",
             f"Winsorizes positive line revenue at 99.9th percentile (£{cap_val:,.2f}) without deleting wholesale customers",
+            "evaluated",
+            s4_ids,
+            s4_elig_n,
+        )
+    elif cloud_stress_df is not None and "S4_outlier_cap" in set(cloud_stress_df["ScenarioID"]):
+        log.info("Stress test S4: using compact cloud customer features")
+        s4_risk = cloud_stress_df.loc[cloud_stress_df["ScenarioID"] == "S4_outlier_cap"].copy()
+        _, s4_ids, s4_elig_n = _select_from_risk(s4_risk, budget_gbp=budget_gbp, contact_cost_gbp=contact_cost_gbp)
+        cap_txt = f" (£{cloud_cap_val:,.2f})" if cloud_cap_val is not None else ""
+        _record(
+            "S4_outlier_cap",
+            "S4: Line Outlier Cap (99.9%)",
+            "data_cleaning",
+            f"Winsorizes positive line revenue at 99.9th percentile{cap_txt} without deleting wholesale customers",
             "evaluated",
             s4_ids,
             s4_elig_n,

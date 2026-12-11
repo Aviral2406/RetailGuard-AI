@@ -67,7 +67,7 @@ def top_utility_bar(page_label: str) -> None:
         )
     with c3:
         if st.session_state.get("page") != "Landing":
-            if st.button("Editorial Home", key=f"top_home_{page_label}", use_container_width=True):
+            if st.button("Editorial Home", key=f"top_home_{page_label}", width='stretch'):
                 st.session_state["page"] = "Landing"
                 st.rerun()
     st.markdown('<hr class="rg-rule" style="margin:8px 0 20px 0;">', unsafe_allow_html=True)

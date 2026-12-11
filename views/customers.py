@@ -70,13 +70,13 @@ def render() -> None:
     p1, p2 = st.columns(2, gap="large")
     with p1:
         if eval_df is not None and not eval_df.empty:
-            st.plotly_chart(chart_cluster_eval(eval_df, theme_mode), use_container_width=True, key="ci_eval")
+            st.plotly_chart(chart_cluster_eval(eval_df, theme_mode), width='stretch', key="ci_eval")
     with p2:
-        st.plotly_chart(chart_pca_segments(rfm_df, theme_mode), use_container_width=True, key="ci_pca")
+        st.plotly_chart(chart_pca_segments(rfm_df, theme_mode), width='stretch', key="ci_pca")
 
     if profiles_df is not None and not profiles_df.empty:
         st.markdown("**Customer Segment Profiles**")
-        st.dataframe(format_display_df(profiles_df), use_container_width=True, hide_index=True)
+        st.dataframe(format_display_df(profiles_df), width='stretch', hide_index=True)
 
     st.markdown('<hr class="rg-rule">', unsafe_allow_html=True)
 
@@ -85,7 +85,7 @@ def render() -> None:
     if risk_sum:
         r_l, r_r = st.columns([7, 5], gap="large")
         with r_l:
-            st.plotly_chart(chart_risk_distribution(risk_sum.get("counts", {}), theme_mode), use_container_width=True, key="ci_risk_dist")
+            st.plotly_chart(chart_risk_distribution(risk_sum.get("counts", {}), theme_mode), width='stretch', key="ci_risk_dist")
         with r_r:
             ev_counts = risk_df["EvidenceLevel"].value_counts().to_dict()
             metric_block("Personalized Coverage", f"{risk_sum.get('personalized_scoring_coverage_pct', 0):.1f}%", ">= 3 distinct purchase dates")
@@ -120,7 +120,7 @@ def render() -> None:
     ]
     st.dataframe(
         format_display_df(filt.sort_values("Monetary", ascending=False)[[c for c in disp_cols if c in filt.columns]].head(200)),
-        use_container_width=True,
+        width='stretch',
         hide_index=True,
     )
     st.download_button(
@@ -161,6 +161,6 @@ def render() -> None:
 
     cust_tx = load_customer_purchase_dates(int(chosen_id), processed_cache_mtime())
     if cust_tx is not None and not cust_tx.empty:
-        st.plotly_chart(chart_customer_timeline(cust_tx, raw_ref_date, theme_mode), use_container_width=True, key="ci_cust_timeline")
+        st.plotly_chart(chart_customer_timeline(cust_tx, raw_ref_date, theme_mode), width='stretch', key="ci_cust_timeline")
     else:
         st.caption("Individual transaction timeline unavailable (processed transaction cache not found).")

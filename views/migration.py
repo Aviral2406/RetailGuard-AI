@@ -49,7 +49,7 @@ def render() -> None:
     section_header("01 / MIGRATION FLOW & MATRIX", "Segment transitions across comparable windows")
     s_l, s_r = st.columns([7, 5], gap="large")
     with s_l:
-        st.plotly_chart(chart_migration_sankey(mig_sum.get("sankey", {}), theme_mode), use_container_width=True, key="mig_sankey")
+        st.plotly_chart(chart_migration_sankey(mig_sum.get("sankey", {}), theme_mode), width='stretch', key="mig_sankey")
     with s_r:
         if mat_df is not None and not mat_df.empty:
             t = get_tokens(theme_mode)
@@ -66,7 +66,7 @@ def render() -> None:
                 )
             )
             fig = _apply_editorial_layout(fig, theme_mode, "Migration count matrix", height=380)
-            st.plotly_chart(fig, use_container_width=True, key="mig_heat")
+            st.plotly_chart(fig, width='stretch', key="mig_heat")
 
     st.markdown('<hr class="rg-rule">', unsafe_allow_html=True)
 
@@ -79,4 +79,4 @@ def render() -> None:
         "CustomerID", "EarlierSegment", "LaterSegment", "MigrationDirection",
         "EarlierMonetary", "LaterMonetary", "MonetaryDelta", "EarlierInactivityRatio", "LaterInactivityRatio",
     ]
-    st.dataframe(format_display_df(view_df[[c for c in cols if c in view_df.columns]].head(150)), use_container_width=True, hide_index=True)
+    st.dataframe(format_display_df(view_df[[c for c in cols if c in view_df.columns]].head(150)), width='stretch', hide_index=True)

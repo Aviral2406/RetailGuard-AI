@@ -45,7 +45,7 @@ def render() -> None:
         rec = leak["reconciliation"]
         r_l, r_r = st.columns([8, 4], gap="large")
         with r_l:
-            st.plotly_chart(chart_waterfall_reconciliation(rec, theme_mode), use_container_width=True, key="dt_waterfall")
+            st.plotly_chart(chart_waterfall_reconciliation(rec, theme_mode), width='stretch', key="dt_waterfall")
         with r_r:
             metric_block("Gross Positive Sales", f"£{rec['gross_positive_sales_gbp']:,.2f}", "Positive qty & price, non-C")
             metric_block("Recorded Cancellations", f"£{rec['recorded_cancellations_gbp']:,.2f}", f"{rec['cancellation_share_of_gross_pct']:.2f}% of gross")
@@ -59,7 +59,7 @@ def render() -> None:
     section_header("02 / PREPROCESSING IMPACT AUDIT", "How naive cleaning errors distort owner-facing metrics")
     impacts = dq.get("preprocessing_metric_impacts", [])
     if impacts:
-        st.dataframe(pd.DataFrame(impacts), use_container_width=True, hide_index=True)
+        st.dataframe(pd.DataFrame(impacts), width='stretch', hide_index=True)
 
     with st.expander("View Technical Metric Definitions & Cleaning Rules"):
         for k, v in dq.get("definitions", {}).items():

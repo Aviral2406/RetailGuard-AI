@@ -25,19 +25,19 @@ def render() -> None:
     with m1:
         st.markdown(wordmark_html(theme_mode, compact=False), unsafe_allow_html=True)
     with m2:
-        if st.button("Overview", key="mh_overview", use_container_width=True):
+        if st.button("Overview", key="mh_overview", width='stretch'):
             st.session_state["page"] = "Executive Overview"
             st.rerun()
     with m3:
-        if st.button("Decision Lab", key="mh_lab", use_container_width=True):
+        if st.button("Decision Lab", key="mh_lab", width='stretch'):
             st.session_state["page"] = "Decision Lab"
             st.rerun()
     with m4:
-        if st.button("Methodology", key="mh_meth", use_container_width=True):
+        if st.button("Methodology", key="mh_meth", width='stretch'):
             st.session_state["page"] = "Methodology"
             st.rerun()
     with m5:
-        if st.button("Enter Workspace", type="primary", key="mh_enter", use_container_width=True):
+        if st.button("Enter Workspace", type="primary", key="mh_enter", width='stretch'):
             st.session_state["page"] = "Executive Overview"
             st.rerun()
     st.markdown('<hr class="rg-rule" style="margin:12px 0 32px 0;">', unsafe_allow_html=True)
@@ -57,11 +57,11 @@ def render() -> None:
         )
         b1, b2, _ = st.columns([2.2, 2.2, 3])
         with b1:
-            if st.button("Enter Workspace", type="primary", key="hero_enter", use_container_width=True):
+            if st.button("Enter Workspace", type="primary", key="hero_enter", width='stretch'):
                 st.session_state["page"] = "Executive Overview"
                 st.rerun()
         with b2:
-            if st.button("Explore Methodology", key="hero_meth", use_container_width=True):
+            if st.button("Explore Methodology", key="hero_meth", width='stretch'):
                 st.session_state["page"] = "Methodology"
                 st.rerun()
 
@@ -82,7 +82,7 @@ def render() -> None:
             hero=True,
         )
         if monthly is not None and not monthly.empty:
-            st.plotly_chart(chart_monthly_revenue(monthly, theme_mode), use_container_width=True, key="hero_rev_chart")
+            st.plotly_chart(chart_monthly_revenue(monthly, theme_mode), width='stretch', key="hero_rev_chart")
         st.markdown("</div>", unsafe_allow_html=True)
 
     st.markdown('<hr class="rg-rule">', unsafe_allow_html=True)
@@ -167,7 +167,7 @@ def render() -> None:
         with c_m:
             st.markdown(f'<span class="rg-body">{desc}</span>', unsafe_allow_html=True)
         with c_r:
-            if st.button("Open", key=f"cap_{idx}", use_container_width=True):
+            if st.button("Open", key=f"cap_{idx}", width='stretch'):
                 st.session_state["page"] = target_page
                 st.rerun()
 
@@ -185,6 +185,6 @@ def render() -> None:
     with t_r:
         st.markdown('<div class="rg-kicker">07 / READY TO ANALYZE</div>', unsafe_allow_html=True)
         st.markdown('<h2 class="rg-page-heading">Turn evidence into action.</h2>', unsafe_allow_html=True)
-        if st.button("Open Workspace", type="primary", key="footer_open_ws", use_container_width=True):
+        if st.button("Open Workspace", type="primary", key="footer_open_ws", width='stretch'):
             st.session_state["page"] = "Executive Overview"
             st.rerun()

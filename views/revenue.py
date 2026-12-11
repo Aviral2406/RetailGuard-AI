@@ -52,10 +52,10 @@ def render() -> None:
     section_header("01 / RECONCILIATION & CONCENTRATION", "Gross-to-net waterfall and customer spend concentration")
     w_l, w_r = st.columns([7, 5], gap="large")
     with w_l:
-        st.plotly_chart(chart_waterfall_reconciliation(rec, theme_mode), use_container_width=True, key="rev_water")
+        st.plotly_chart(chart_waterfall_reconciliation(rec, theme_mode), width='stretch', key="rev_water")
     with w_r:
         if conc_df is not None and not conc_df.empty:
-            st.plotly_chart(chart_concentration_curve(conc_df, theme_mode), use_container_width=True, key="rev_conc")
+            st.plotly_chart(chart_concentration_curve(conc_df, theme_mode), width='stretch', key="rev_conc")
 
     if monthly_leak is not None and not monthly_leak.empty:
         section_header("02 / MONTHLY CANCELLATION TRENDS", "Recorded cancellations vs gross sales")
@@ -70,7 +70,7 @@ def render() -> None:
             )
         )
         fig = _apply_editorial_layout(fig, theme_mode, "Monthly recorded cancellations (absolute GBP)", height=320)
-        st.plotly_chart(fig, use_container_width=True, key="rev_canc_m")
+        st.plotly_chart(fig, width='stretch', key="rev_canc_m")
 
     st.markdown('<hr class="rg-rule">', unsafe_allow_html=True)
 
@@ -104,7 +104,7 @@ def render() -> None:
             metric_block("Incomplete Edge Weeks Excluded", f"{len(excl)}", excl_str)
 
         st.info(humanize_text(str(fc_sum.get("summary_note", ""))))
-        st.plotly_chart(chart_forecast_holdout(fc_df, theme_mode), use_container_width=True, key="rev_fc")
+        st.plotly_chart(chart_forecast_holdout(fc_df, theme_mode), width='stretch', key="rev_fc")
         with st.expander("View Technical Forecast Metrics"):
             st.markdown(
                 f"- **Previous Year's Sales Pattern:** MAE = £{bl.get('mae_gbp', 0):,.2f}, RMSE = £{bl.get('rmse_gbp', 0):,.2f}, WAPE = {bl.get('wape_pct', 0):.2f}%\n"

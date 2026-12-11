@@ -117,9 +117,12 @@ python tests/test_frontend.py
 ## Streamlit Community Cloud Deployment
 
 1. Push the `RetailGuard-AI` project directory (including `app.py`, `src/`, `ui/`, `views/`, `assets/`, `.streamlit/config.toml`, `requirements.txt`, `models/rfm_kmeans.joblib`, and precomputed `outputs/` CSV/JSON files totaling ~7.8 MB) to your GitHub repository.
-2. Exclude the raw Excel workbook (`online_retail_II (2)/`) and large binary caches (`data/processed/*.pkl`, `data/processed/*.parquet`) via `.gitignore`.
-3. In Streamlit Community Cloud, create a new app pointing to `app.py` on branch `main`.
-4. **Cloud Behavior:** The app starts immediately from `outputs/` without parsing the 1M-row Excel file. When `data/processed/` is absent in cloud deployment, individual transaction timelines are omitted with a clear notice, and Decision Stress Testing runs scoring/threshold scenarios (`S1`, `S5`, `S6`, `S7`) while honestly marking raw-transaction scenarios (`S2`, `S3`, `S4`) as `unavailable`.
+2. Exclude the raw Excel workbook (`online_retail_II (2)/`) and heavy local caches (`data/processed/*.pkl`, `data/processed/*.parquet`) via `.gitignore`.
+3. Include the compact cloud artifacts in `data/cloud/` (`stress_scenario_features.parquet` ~331 KB, `customer_daily_purchases.parquet` ~281 KB, `cloud_meta.json`), `outputs/` (~7.8 MB), and `models/rfm_kmeans.joblib` (~26 KB).
+4. In Streamlit Community Cloud, deploy `Aviral2406/RetailGuard-AI` (`branch: main`, `main file: app.py`).
+5. **Cloud Behavior:** The app starts immediately from `outputs/` and `data/cloud/` without parsing the 1M-row Excel file or loading untrusted `.pkl` files. **All 7 Decision Stress Testing scenarios** and **all 5,878 individual customer purchase timelines** run dynamically in the cloud in `< 1` second.
+
+See [Architecture Diagrams](documentation/architecture.md) and [QA Report](documentation/qa_report.md) for full details.
 
 ---
 

@@ -16,6 +16,7 @@ import streamlit as st
 ROOT = Path(__file__).resolve().parents[1]
 OUT_DIR = ROOT / "outputs"
 PROCESSED_DIR = ROOT / "data" / "processed"
+CLOUD_DIR = ROOT / "data" / "cloud"
 
 
 def _mtime(path: Path) -> float:
@@ -66,8 +67,29 @@ def get_reference_date() -> str:
 
 
 @st.cache_data(show_spinner=False)
+def _load_cloud_timelines_cached(mtime: float) -> pd.DataFrame | None:
+    if mtime < 0:
+        return None
+    try:
+        return pd.read_parquet(CLOUD_DIR / "customer_daily_purchases.parquet")
+    except Exception:
+        return None
+
+
+@st.cache_data(show_spinner=False)
 def load_customer_purchase_dates(customer_id: int, cache_mtime: float) -> pd.DataFrame | None:
-    """Lazy-load purchase history for a single customer from processed parquet/pickle."""
+    """Lazy-load daily purchase history for a single customer.
+
+    Prefers the compact cloud Parquet table (~33k rows) and falls back to the
+    full processed transaction cache if the cloud file is absent.
+    """
+    cloud_path = CLOUD_DIR / "customer_daily_purchases.parquet"
+    if cloud_path.exists():
+        daily = _load_cloud_timelines_cached(_mtime(cloud_path))
+        if daily is not None:
+            sub = daily.loc[daily["CustomerID"] == int(customer_id)].sort_values("PurchaseDate")
+            return sub.reset_index(drop=True)
+
     if cache_mtime < 0:
         return None
     try:
@@ -84,14 +106,19 @@ def load_customer_purchase_dates(customer_id: int, cache_mtime: float) -> pd.Dat
             & tx["PositivePurchaseFlag"]
             & ~tx["IsMissingCustomer"]
             & (tx["CustomerID"] == int(customer_id)),
-            ["Invoice", "InvoiceDate", "StockCode", "Description", "Quantity", "Price", "Revenue"],
-        ].sort_values("InvoiceDate")
-        return sub.reset_index(drop=True)
+            ["InvoiceDate", "Revenue"],
+        ].copy()
+        sub["PurchaseDate"] = sub["InvoiceDate"].dt.normalize()
+        daily = sub.groupby("PurchaseDate", as_index=False)["Revenue"].sum().sort_values("PurchaseDate")
+        return daily.reset_index(drop=True)
     except Exception:
         return None
 
 
 def processed_cache_mtime() -> float:
+    cp = CLOUD_DIR / "customer_daily_purchases.parquet"
+    if cp.exists():
+        return cp.stat().st_mtime
     p = PROCESSED_DIR / "transactions.parquet"
     if p.exists():
         return p.stat().st_mtime

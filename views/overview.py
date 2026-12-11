@@ -52,7 +52,7 @@ def render() -> None:
     col_chart, col_note = st.columns([8, 4], gap="large")
     with col_chart:
         if monthly is not None and not monthly.empty:
-            st.plotly_chart(chart_monthly_revenue(monthly, theme_mode), use_container_width=True, key="ov_monthly")
+            st.plotly_chart(chart_monthly_revenue(monthly, theme_mode), width='stretch', key="ov_monthly")
         else:
             missing_output_notice("monthly_revenue.csv")
     with col_note:
@@ -77,7 +77,7 @@ def render() -> None:
         counts = risk_sum.get("counts", {})
         h_l, h_r = st.columns([8, 4], gap="large")
         with h_l:
-            st.plotly_chart(chart_risk_distribution(counts, theme_mode), use_container_width=True, key="ov_risk")
+            st.plotly_chart(chart_risk_distribution(counts, theme_mode), width='stretch', key="ov_risk")
         with h_r:
             metric_block(
                 "Personalized Scoring Coverage",

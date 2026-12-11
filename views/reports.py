@@ -37,7 +37,7 @@ def render() -> None:
             file_name="retailguard_decision_report.md",
             mime="text/markdown",
             key="rep_dl_md",
-            use_container_width=True,
+            width='stretch',
         )
     with c2:
         st.download_button(
@@ -46,7 +46,7 @@ def render() -> None:
             file_name="retailguard_decision_report.html",
             mime="text/html",
             key="rep_dl_html",
-            use_container_width=True,
+            width='stretch',
         )
     with c3:
         if b_res and not b_res["targets"].empty:
@@ -56,7 +56,7 @@ def render() -> None:
                 file_name="current_campaign_targets.csv",
                 mime="text/csv",
                 key="rep_dl_targs",
-                use_container_width=True,
+                width='stretch',
             )
 
     with st.expander("Preview Current Decision Report"):
@@ -89,7 +89,7 @@ def render() -> None:
                         file_name=fname,
                         mime=mime,
                         key=f"lib_{fname}",
-                        use_container_width=True,
+                        width='stretch',
                     )
                 else:
                     st.caption(f"{REPORT_FILE_LABELS.get(fname, fname)} (not generated)")

@@ -51,7 +51,7 @@ def render() -> None:
 
     t1, t2 = st.tabs(["Top Performing Products", "Declining Products (Comparable 12 Months)"])
     with t1:
-        st.dataframe(format_display_df(p_view.head(100)), use_container_width=True, hide_index=True)
+        st.dataframe(format_display_df(p_view.head(100)), width='stretch', hide_index=True)
     with t2:
         if dec_df is not None and not dec_df.empty:
             d_view = dec_df
@@ -61,7 +61,7 @@ def render() -> None:
                     dec_df["StockCode"].astype(str).str.lower().str.contains(ql, na=False)
                     | dec_df["Description"].astype(str).str.lower().str.contains(ql, na=False)
                 ]
-            st.dataframe(format_display_df(d_view.head(100)), use_container_width=True, hide_index=True)
+            st.dataframe(format_display_df(d_view.head(100)), width='stretch', hide_index=True)
         else:
             missing_output_notice("declining_products.csv", "python src/run_advanced.py --phase 3")
 
@@ -77,11 +77,11 @@ def render() -> None:
             )
         b_l, b_r = st.columns([6, 6], gap="large")
         with b_l:
-            st.plotly_chart(chart_market_basket_top(rules_df, theme_mode), use_container_width=True, key="mb_top")
+            st.plotly_chart(chart_market_basket_top(rules_df, theme_mode), width='stretch', key="mb_top")
         with b_r:
             st.dataframe(
                 format_display_df(rules_df[["AntecedentStockCode", "AntecedentDescription", "ConsequentStockCode", "ConsequentDescription", "CooccurrenceCount", "Support", "Confidence", "Lift"]].head(50)),
-                use_container_width=True,
+                width='stretch',
                 hide_index=True,
             )
     else:

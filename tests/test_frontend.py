@@ -151,6 +151,24 @@ def test_human_readable_terminology():
     assert "Previous Year's Sales Pattern" in rendered_md
 
 
+def test_fixed_cost_consistency_and_no_deprecated_width():
+    # Ensure no deprecated use_container_width remains in frontend
+    for p in [ROOT / "app.py", *list((ROOT / "ui").glob("*.py")), *list((ROOT / "views").glob("*.py"))]:
+        assert "use_container_width" not in p.read_text(encoding="utf-8"), f"Deprecated use_container_width in {p}"
+
+    at = AppTest.from_file(str(ROOT / "app.py"), default_timeout=30)
+    at.run()
+    next(b for b in at.button if b.key == "nav_Decision Lab").click().run()
+    next(n for n in at.number_input if n.key == "dl_budget").set_value(1000.0)
+    next(n for n in at.number_input if n.key == "dl_fixed").set_value(1200.0)
+    at.run()
+    next(b for b in at.button if b.key == "dl_apply").click().run()
+    assert not at.exception
+    assert at.session_state["budget_result"]["summary"]["population"]["selected_customers"] == 0
+    assert at.session_state["sim_result"]["summary"]["expected_scenario"]["targeted_customers"] == 0
+    assert at.session_state["sim_result"]["summary"]["expected_scenario"]["financial_safety_status"] == "Insufficient inputs"
+
+
 if __name__ == "__main__":
     tests = [
         test_app_startup_and_all_pages,
@@ -159,6 +177,7 @@ if __name__ == "__main__":
         test_stale_stress_invalidation_and_session_isolation,
         test_startup_without_excel_loading,
         test_human_readable_terminology,
+        test_fixed_cost_consistency_and_no_deprecated_width,
     ]
     for fn in tests:
         fn()
